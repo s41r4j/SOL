@@ -1,0 +1,123 @@
+[
+  {
+    "id": "cultures",
+    "title": "Cultures and peoples",
+    "intro": "Peoples, places and civilisations, each with its own history, arts, food and ways of seeing.",
+    "types": [
+      "culture"
+    ]
+  },
+  {
+    "id": "painting",
+    "title": "Painting and drawing",
+    "intro": "Walls, scrolls, cloth, paper and thresholds: pictures made by hand, from gold-leaf icons to rice-flour patterns at dawn.",
+    "tags": [
+      "painting"
+    ]
+  },
+  {
+    "id": "textiles-craft",
+    "title": "Textiles and crafts",
+    "intro": "Silk, wool, cotton, wood, bronze and clay, worked by hands that learned from other hands.",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "instruments",
+    "title": "Musical instruments",
+    "intro": "The instruments themselves: what they are made of, how they are played and how they sound. Press play on a photograph to hear one.",
+    "tags": [
+      "instrument"
+    ]
+  },
+  {
+    "id": "classical-music",
+    "title": "Classical music",
+    "intro": "Formal traditions with their own systems of melody and rhythm, passed from teacher to student over centuries.",
+    "tags": [
+      "classical"
+    ]
+  },
+  {
+    "id": "singing",
+    "title": "Voices and singing",
+    "intro": "Music made first of all by the human voice: polyphony, joik, fado, qawwali and more.",
+    "tags": [
+      "singing"
+    ]
+  },
+  {
+    "id": "dance-theatre",
+    "title": "Dance and theatre",
+    "intro": "Classical, folk and ritual performance, from Bharatanatyam to all-night village theatre.",
+    "tags": [
+      "dance"
+    ]
+  },
+  {
+    "id": "food-drink",
+    "title": "Food and drink",
+    "intro": "Meals, drinks and the cooking that shapes them, at the place they come from.",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "growing",
+    "title": "Growing and harvest",
+    "intro": "Tea, coffee, jasmine, rice and grapes: the fields and gardens behind what we eat, drink and wear.",
+    "tags": [
+      "growing"
+    ]
+  },
+  {
+    "id": "architecture-places",
+    "title": "Architecture and places",
+    "intro": "Temples, ancient cities, sacred groves and merchant houses, and the people who built them.",
+    "types": [
+      "arch"
+    ]
+  },
+  {
+    "id": "festivals",
+    "title": "Festivals and rituals",
+    "intro": "How people mark the seasons, the harvest, the dead and the new year.",
+    "types": [
+      "festival"
+    ]
+  },
+  {
+    "id": "nature",
+    "title": "Nature's wonders",
+    "intro": "Lights in the sky and the sea, migrations, blossoms and salt mirrors.",
+    "types": [
+      "nature"
+    ],
+    "tags": [
+      "nature"
+    ]
+  },
+  {
+    "id": "ways-of-living",
+    "title": "Ways of living",
+    "intro": "Philosophies from many cultures on how to live well and meet what life brings.",
+    "types": [
+      "philosophy"
+    ]
+  },
+  {
+    "id": "experiences",
+    "title": "Experiences of a lifetime",
+    "intro": "Things to do once in a life, from the far north to your own doorstep.",
+    "types": [
+      "experience"
+    ]
+  },
+  {
+    "id": "cost-nothing",
+    "title": "Experiences that cost nothing",
+    "intro": "A meaningful life does not need wealth or a passport. Each of these can begin today, where you are.",
+    "cost": "Free"
+  }
+]

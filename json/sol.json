@@ -1,0 +1,26 @@
+{
+  "_readme": "The main file. SOL reads this first, then every file it names. To plug in a new file, add its path to a list. To unplug one, remove its line. Paths start from the site folder.",
+  "settings": "json/settings.json",
+  "beliefs": "json/beliefs.json",
+  "types": "json/types.json",
+  "periods": "json/periods.json",
+  "regions": "json/regions.json",
+  "collections": [
+    "json/collections.json"
+  ],
+  "entries": [
+    "json/entries/cultures.json",
+    "json/entries/art.json",
+    "json/entries/music.json",
+    "json/entries/food.json",
+    "json/entries/architecture.json",
+    "json/entries/nature.json",
+    "json/entries/festivals.json",
+    "json/entries/philosophy.json",
+    "json/entries/experiences.json"
+  ],
+  "lived": [
+    "json/lived.json",
+    "json/demo.json"
+  ]
+}

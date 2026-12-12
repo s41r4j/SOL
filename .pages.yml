@@ -1,0 +1,1850 @@
+# Pages CMS configuration (https://pagescms.org)
+# Sign in at app.pagescms.org with GitHub and open this repository: every file below gets a form,
+# and the images/ and music/ folders get a media library. Every save is a commit, and
+# GitHub Pages republishes the site by itself.
+#
+# A new entries file (for example json/entries/2027.json) must be added in two places:
+# its path in json/sol.json under "entries", and a block below so the CMS shows it.
+
+media:
+  - name: images
+    label: Photographs
+    input: images
+    output: images
+    categories: [image]
+  - name: music
+    label: Music and recordings
+    input: music
+    output: music
+    extensions: [mp3, m4a, ogg]
+
+content:
+
+  - name: entries-cultures
+    label: "Entries: Cultures"
+    type: file
+    path: json/entries/cultures.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-art
+    label: "Entries: Art and craft"
+    type: file
+    path: json/entries/art.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-music
+    label: "Entries: Music, dance and theatre"
+    type: file
+    path: json/entries/music.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-food
+    label: "Entries: Food, drink and growing"
+    type: file
+    path: json/entries/food.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-architecture
+    label: "Entries: Architecture and history"
+    type: file
+    path: json/entries/architecture.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-nature
+    label: "Entries: Nature"
+    type: file
+    path: json/entries/nature.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-festivals
+    label: "Entries: Festivals and rituals"
+    type: file
+    path: json/entries/festivals.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-philosophy
+    label: "Entries: Philosophies"
+    type: file
+    path: json/entries/philosophy.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: entries-experiences
+    label: "Entries: Experiences"
+    type: file
+    path: json/entries/experiences.json
+    list: true
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        description: Lowercase words joined by hyphens, used in the page address, e.g. kanchipuram-silk. Never change it once published.
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - { value: culture, label: Cultures & traditions }
+            - { value: art, label: Art & craftsmanship }
+            - { value: music, label: Music, dance & theatre }
+            - { value: food, label: Food, drink & growing }
+            - { value: arch, label: Architecture & history }
+            - { value: nature, label: Nature & exploration }
+            - { value: festival, label: Festivals & rituals }
+            - { value: philosophy, label: Philosophy & ways of living }
+            - { value: experience, label: Experiences of a lifetime }
+      - name: title
+        type: string
+        required: true
+      - name: local
+        label: Name in its own language
+        type: string
+      - name: kind
+        label: What it is (cultures), e.g. "a people and their language"
+        type: string
+      - name: also
+        label: Also known as (cultures)
+        type: string
+      - name: culture
+        label: Culture ID
+        type: string
+        description: The ID of a culture entry this belongs to, e.g. tamil or japan. Leave empty if none.
+      - name: tags
+        label: Tags (they place the entry in collections)
+        type: select
+        options:
+          multiple: true
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+      - name: regions
+        type: select
+        options:
+          multiple: true
+          values: [Africa, West & Central Asia, South Asia, East & Southeast Asia, Europe, The Americas, Oceania, The Arctic, Everywhere]
+      - name: places
+        label: Countries or areas
+        type: string
+        list: true
+      - name: lat
+        label: Latitude
+        type: number
+      - name: lng
+        label: Longitude
+        type: number
+      - name: period
+        label: Period of origin
+        type: select
+        options:
+          values:
+            - { value: ancient, label: Ancient, before 500 CE }
+            - { value: medieval, label: Medieval, 500 to 1500 }
+            - { value: early-modern, label: Early modern, 1500 to 1800 }
+            - { value: modern, label: Modern, 1800 to today }
+            - { value: timeless, label: Timeless }
+      - name: when
+        label: When to see it
+        type: string
+      - name: cost
+        label: Approximate cost (experiences)
+        type: select
+        options:
+          values: [Free, Low, Moderate, High]
+      - name: palette
+        label: Colours (cultures, as hex codes)
+        type: string
+        list: true
+      - name: summary
+        label: One or two lines
+        type: text
+        required: true
+      - name: image
+        label: Photograph 1, the tradition
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Photograph 1, description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photograph 1, photographer
+        type: string
+      - name: imageLicense
+        label: Photograph 1, licence
+        type: string
+      - name: imageLicenseUrl
+        label: Photograph 1, licence link
+        type: string
+      - name: imageLink
+        label: Photograph 1, source page
+        type: string
+      - name: audio
+        label: Recording
+        type: object
+        description: An mp3 placed in the music folder, e.g. music/kora.mp3
+        fields:
+          - name: src
+            label: File path
+            type: string
+          - name: title
+            type: string
+          - name: credit
+            label: Performer or recordist
+            type: string
+          - name: license
+            type: string
+          - name: licenseUrl
+            label: Licence link
+            type: string
+          - name: link
+            label: Source page
+            type: string
+          - name: excerpt
+            type: boolean
+      - name: facts
+        label: Facts (Began, Origin, First known, Recognition…)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}: {value}'
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: story
+        label: Read more (leave a blank line between paragraphs)
+        type: text
+      - name: sections
+        label: Read more, extra sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{heading}'
+        fields:
+          - name: heading
+            type: string
+          - name: text
+            type: text
+      - name: folklore
+        label: Fact and folklore
+        type: object
+        fields:
+          - name: told
+            label: The story told
+            type: text
+          - name: record
+            label: What the record shows
+            type: text
+      - name: note
+        label: With respect (cultures)
+        type: text
+      - name: related
+        label: Related entry IDs
+        type: string
+        list: true
+      - name: sources
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide from the site
+        type: boolean
+
+  - name: lived
+    label: "My lifetime: what I have lived"
+    type: file
+    path: json/lived.json
+    list: true
+    fields:
+      - name: entry
+        label: Entry ID
+        type: string
+        required: true
+        description: The id of the entry you lived, e.g. kolam
+      - name: date
+        type: string
+        description: YYYY-MM-DD, or YYYY-MM
+      - name: place
+        type: string
+      - name: note
+        label: A few words
+        type: text
+      - name: image
+        label: My photograph
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photographer (if not me)
+        type: string
+      - name: demo
+        label: Demo placeholder
+        type: boolean
+
+  - name: demo
+    label: "My lifetime: demo placeholders"
+    type: file
+    path: json/demo.json
+    list: true
+    fields:
+      - name: entry
+        label: Entry ID
+        type: string
+        required: true
+        description: The id of the entry you lived, e.g. kolam
+      - name: date
+        type: string
+        description: YYYY-MM-DD, or YYYY-MM
+      - name: place
+        type: string
+      - name: note
+        label: A few words
+        type: text
+      - name: image
+        label: My photograph
+        type: image
+        options:
+          media: images
+      - name: imageAlt
+        label: Description for screen readers
+        type: string
+      - name: imageCredit
+        label: Photographer (if not me)
+        type: string
+      - name: demo
+        label: Demo placeholder
+        type: boolean
+
+  - name: settings
+    label: Site settings and home page
+    type: file
+    path: json/settings.json
+    fields:
+      - { name: name, type: string }
+      - { name: fullName, label: Full name, type: string }
+      - { name: tagline, type: string }
+      - { name: statement, type: text }
+      - { name: closing, label: Closing line, type: text }
+      - { name: beliefsIntro, label: Intro to What SOL believes, type: text }
+      - name: home
+        type: object
+        fields:
+          - { name: leadExperience, label: Lead experience (entry ID), type: string }
+          - { name: experiences, label: More experiences (entry IDs), type: string, list: true }
+      - name: lifetime
+        label: My lifetime page
+        type: object
+        fields:
+          - { name: intro, type: text }
+          - { name: ahead, label: Still ahead (entry IDs), type: string, list: true }
+          - { name: footnote, type: text }
+      - name: music
+        label: Background music
+        type: object
+        fields:
+          - { name: src, label: File in music/, type: string }
+          - { name: title, type: string }
+          - { name: loopSeconds, label: Loop length in seconds (leave empty for the whole file), type: number }
+          - { name: volume, label: Volume from 0 to 1, type: number }
+          - { name: "on", label: Start on the first click or tap, type: boolean }
+      - name: about
+        type: object
+        fields:
+          - { name: lede, type: text }
+          - name: sections
+            type: object
+            list: true
+            fields:
+              - { name: heading, type: string }
+              - { name: text, type: text }
+
+  - name: beliefs
+    label: What SOL believes
+    type: file
+    path: json/beliefs.json
+    list: true
+    fields:
+      - { name: word, type: string, description: One word shown large on the home page }
+      - { name: text, label: The belief, type: text }
+      - { name: example, label: Example entry ID, type: string }
+      - { name: note, label: One line about the example, type: string }
+
+  - name: collections
+    label: Collections
+    type: file
+    path: json/collections.json
+    list: true
+    fields:
+      - { name: id, type: string, required: true }
+      - { name: title, type: string, required: true }
+      - { name: intro, type: text }
+      - { name: types, label: Include every entry of these kinds, type: string, list: true, description: "culture, art, music, food, arch, nature, festival, philosophy, experience" }
+      - { name: tags, label: Include every entry with these tags, type: string, list: true }
+      - { name: cost, label: Include every entry at this cost, type: string, description: "e.g. Free" }
+      - { name: items, label: Add these entry IDs too, type: string, list: true }
+      - { name: exclude, label: Leave out these entry IDs, type: string, list: true }

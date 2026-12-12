@@ -1,0 +1,1309 @@
+[
+  {
+    "id": "northern-lights",
+    "type": "experience",
+    "title": "Witness the northern lights",
+    "tags": [
+      "nature"
+    ],
+    "regions": [
+      "The Arctic"
+    ],
+    "places": [
+      "Norway",
+      "Sweden",
+      "Finland",
+      "Iceland",
+      "Canada",
+      "Alaska"
+    ],
+    "lat": 69.65,
+    "lng": 18.96,
+    "period": "timeless",
+    "cost": "High",
+    "summary": "The aurora: curtains of green, sometimes red and violet light, created when charged particles from the sun meet the upper atmosphere.",
+    "image": "images/northern-lights-1.jpg",
+    "imageAlt": "Witness the northern lights",
+    "imageCredit": "United States Air Force photo by Senior Airman Joshua Strang",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "September to March, on clear, dark nights"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "High. Travel to the far north is the main cost; viewing itself is free."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy, if you can wait outside in the cold"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Possible from a car or a cabin window; cold is the main challenge."
+      },
+      {
+        "label": "Near home",
+        "value": "Rarely. Strong solar storms, such as one in May 2024, can bring aurora far south, so it is worth signing up for alerts."
+      }
+    ],
+    "story": "Few sights make the scale of the universe so personal. People often describe it as the moment they felt smallest and most alive.\n\nMany Arctic peoples have stories about the lights. Some Sámi traditions taught that one should not wave or whistle at them.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Under the auroral oval: Tromsø, Abisko, Rovaniemi, Iceland, Yellowknife, Fairbanks. In the south, Tasmania and Stewart Island. Get away from city light and watch the forecast."
+      }
+    ],
+    "related": [
+      "dark-sky",
+      "total-eclipse",
+      "jokkmokk-market"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Aurora",
+        "url": "https://en.wikipedia.org/wiki/Aurora"
+      },
+      {
+        "label": "Wikipedia: May 2024 solar storms",
+        "url": "https://en.wikipedia.org/wiki/May_2024_solar_storms"
+      }
+    ]
+  },
+  {
+    "id": "dark-sky",
+    "type": "experience",
+    "title": "Stargaze under a naturally dark sky",
+    "tags": [
+      "nature"
+    ],
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere far from city light"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "An hour or more under a sky dark enough to see the Milky Way with your own eyes.",
+    "image": "images/dark-sky-1.jpg",
+    "imageAlt": "Stargaze under a naturally dark sky",
+    "imageCredit": "ESO/Y. Beletsky",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any clear night near the new moon; in the northern hemisphere, the Milky Way's core is best in summer"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Requires only getting to a dark place; many sites have parking near viewing areas."
+      },
+      {
+        "label": "Near home",
+        "value": "Often, within a short drive of home."
+      }
+    ],
+    "story": "Light pollution hides the Milky Way from more than a third of humanity. Seeing it restores a view every ancestor took for granted.\n\nNavigators, farmers and storytellers in every culture read the stars: Polynesian wayfinders, Matariki, the Aboriginal emu in the sky traced in the dark spaces of the Milky Way.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Certified dark-sky places are listed by DarkSky International. Any rural spot an hour from a city may do. Let your eyes adjust for twenty minutes, without a phone screen."
+      }
+    ],
+    "related": [
+      "northern-lights",
+      "matariki",
+      "sunrise"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Light pollution",
+        "url": "https://en.wikipedia.org/wiki/Light_pollution"
+      },
+      {
+        "label": "DarkSky International",
+        "url": "https://darksky.org"
+      }
+    ]
+  },
+  {
+    "id": "handwritten-letter",
+    "type": "experience",
+    "title": "Write a handwritten letter",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "A real letter, on paper, to someone who matters to you, sent by post.",
+    "image": "images/handwritten-letter-1.jpg",
+    "imageAlt": "A 19th-century painting of a man reading a letter",
+    "imageCredit": "James Campbell (1828 - 1893) (British) Born in Liverpool, England. Died in Birkenhead, England. Details on Google Art Pr",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:James_Campbell_-_News_from_My_Lad_-_Google_Art_Project.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free. The price of a stamp."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Anyone can do it; dictate or record it if writing by hand is difficult."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes, from home."
+      }
+    ],
+    "story": "Writing by hand slows thought and makes it personal. A letter can be kept, reread, and found again decades later.\n\nFor most of history, letters were how love, news and ideas crossed distance.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "At a table, with whatever paper you have. Say something you have never said aloud."
+      }
+    ],
+    "related": [
+      "elders-stories",
+      "day-without-technology",
+      "taste-at-origin"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Letter (message)",
+        "url": "https://en.wikipedia.org/wiki/Letter_(message)"
+      }
+    ]
+  },
+  {
+    "id": "plant-a-tree",
+    "type": "experience",
+    "title": "Plant and nurture a tree",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Choose a native tree, plant it, and care for it through its first years.",
+    "image": "images/plant-a-tree-1.jpg",
+    "imageAlt": "Plant and nurture a tree",
+    "imageCredit": "The original uploader was Dombackpack at English Wikipedia.",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Treeplanter.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "In the cool, wet season where you live"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free. Free with community groups; a sapling is inexpensive."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Community plantings often welcome all abilities and ages."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "A tree is a promise to people you will never meet. Its life will likely be longer than yours.\n\nWangari Maathai's Green Belt Movement, founded in Kenya in 1977, has planted tens of millions of trees and won her the Nobel Peace Prize.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "In a garden, a school, or with local community planting groups and councils. Ask which species belong to your area."
+      }
+    ],
+    "related": [
+      "forest-bathing",
+      "make-with-hands",
+      "dawn-chorus"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Green Belt Movement",
+        "url": "https://en.wikipedia.org/wiki/Green_Belt_Movement"
+      },
+      {
+        "label": "Wikipedia: Tree planting",
+        "url": "https://en.wikipedia.org/wiki/Tree_planting"
+      }
+    ]
+  },
+  {
+    "id": "day-without-technology",
+    "type": "experience",
+    "title": "Spend a day without technology",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "One full day without phone, screens or internet.",
+    "image": "images/day-without-technology-1.jpg",
+    "imageAlt": "Spend a day without technology",
+    "imageCredit": "Matt Croxson",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Sanur_Beach.JPG",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate, for most of us"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Adapt to your needs; keep essential devices for health or care."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "Boredom returns, and with it attention. Many people rediscover conversation, walking and how long a day really is.\n\nRest days are ancient: the Jewish Sabbath, and Nyepi in Bali, a day of silence when even the airport closes.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "At home or outdoors. Tell people in advance, and plan for safety needs."
+      }
+    ],
+    "related": [
+      "handwritten-letter",
+      "sunrise",
+      "slow-looking"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Digital detox",
+        "url": "https://en.wikipedia.org/wiki/Digital_detox"
+      },
+      {
+        "label": "Wikipedia: Nyepi",
+        "url": "https://en.wikipedia.org/wiki/Nyepi"
+      }
+    ]
+  },
+  {
+    "id": "learn-traditional-art",
+    "type": "experience",
+    "title": "Learn a traditional art form",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Low",
+    "summary": "Study a craft from a living tradition, such as kintsugi, batik, calligraphy or embroidery, with a teacher from that tradition.",
+    "image": "images/learn-traditional-art-1.jpg",
+    "imageAlt": "Hands shaping a pot on a potter's wheel",
+    "imageCredit": "gurdonark",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/46183897@N00/3492636579",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Low. From free community sessions to paid workshops."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Many crafts can be adapted for limited mobility or eyesight."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes, often online or nearby."
+      }
+    ],
+    "story": "Your hands learn what a book cannot teach, and you understand a culture from the inside.\n\nMost traditional arts survive only because someone keeps teaching them. Paying teachers helps them continue.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Community centres, cultural associations, museums, and artist-led online classes."
+      }
+    ],
+    "related": [
+      "kintsugi",
+      "batik",
+      "chinese-calligraphy",
+      "tatreez",
+      "make-with-hands"
+    ],
+    "sources": [
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "learn-instrument",
+    "type": "experience",
+    "title": "Learn a musical instrument",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Low",
+    "summary": "Begin, or return to, an instrument, and practise a little most days.",
+    "image": "images/learn-instrument-1.jpg",
+    "imageAlt": "A 19th-century trade card showing a music lesson at the piano",
+    "imageCredit": "Boston Public Library",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/24029425@N06/8412092784",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Low. Many instruments can be borrowed or bought second-hand."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate, and endlessly deep"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Adaptive instruments and teaching exist for many disabilities."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "Music is one of the oldest human activities: bone flutes over 40,000 years old have been found in German caves.\n\nEvery culture makes music. Learning one instrument opens many doors, and playing with others is a joy at any level.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Teachers, community bands and choirs, free online lessons; the voice is an instrument too."
+      }
+    ],
+    "related": [
+      "gamelan",
+      "georgian-polyphony",
+      "talking-drum"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Prehistoric music",
+        "url": "https://en.wikipedia.org/wiki/Prehistoric_music"
+      }
+    ]
+  },
+  {
+    "id": "elders-stories",
+    "type": "experience",
+    "title": "Listen to the life stories of an older generation",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Sit with a grandparent, neighbour or elder and ask them about their life. Record it if they agree.",
+    "image": "images/elders-stories-1.jpg",
+    "imageAlt": "An older woman looking out of a train window",
+    "imageCredit": "matwiemann",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/23755911@N02/2892356407",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time, and sooner rather than later"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Open to anyone."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "Every elder carries a world that will vanish unless someone listens.\n\nOral tradition kept history for most of human existence. Projects such as StoryCorps, founded in 2003, preserve such conversations.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "At home, in care homes, in community centres. Ask open questions: what was your childhood home like? What do you want to be remembered for?"
+      }
+    ],
+    "related": [
+      "handwritten-letter",
+      "endangered-language",
+      "taste-at-origin"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Oral history",
+        "url": "https://en.wikipedia.org/wiki/Oral_history"
+      },
+      {
+        "label": "StoryCorps",
+        "url": "https://storycorps.org"
+      }
+    ]
+  },
+  {
+    "id": "another-festival",
+    "type": "experience",
+    "title": "Experience a different culture's festival",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Take part as a guest in a festival from a culture not your own.",
+    "image": "images/another-festival-1.jpg",
+    "imageAlt": "Experience a different culture's festival",
+    "imageCredit": "Subharnab Majumdar",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Through the year"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free. Most community festivals are free."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Varies; large public festivals are usually step-free and family-friendly."
+      },
+      {
+        "label": "Near home",
+        "value": "Often."
+      }
+    ],
+    "story": "A festival shows what a people value, mourn and celebrate, faster than any book.\n\nFestivals are among the most widely shared expressions of human culture; many on this site are recognised by UNESCO.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Many cities hold community Diwali, Lunar New Year, Nowruz or Día de Muertos celebrations. Ask organisers how guests can take part respectfully."
+      }
+    ],
+    "related": [
+      "nowruz",
+      "holi",
+      "day-of-the-dead",
+      "yennayer"
+    ],
+    "sources": [
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "make-with-hands",
+    "type": "experience",
+    "title": "Create something with your own hands",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Make a loaf, a pot, a spoon, a garment or a chair: something useful, from raw materials.",
+    "image": "images/make-with-hands-1.jpg",
+    "imageAlt": "Hands turning wood on a lathe",
+    "imageCredit": "Jordanhill School D&T Dept",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/42042252@N02/4112363445",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free. Free to low: flour, water and salt make bread."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy to start"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Choose a craft that suits your body and space."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "Making restores the link between effort and result, and leaves an object that carries your time.\n\nFor most of history, nearly everything people owned was handmade by someone they knew.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "A kitchen table is enough to begin. Pottery studios, makerspaces and libraries often lend tools."
+      }
+    ],
+    "related": [
+      "learn-traditional-art",
+      "taste-at-origin",
+      "plant-a-tree"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Handicraft",
+        "url": "https://en.wikipedia.org/wiki/Handicraft"
+      }
+    ]
+  },
+  {
+    "id": "total-eclipse",
+    "type": "experience",
+    "title": "Stand in the shadow of a total solar eclipse",
+    "tags": [
+      "nature"
+    ],
+    "regions": [
+      "Africa",
+      "Europe",
+      "Oceania"
+    ],
+    "places": [
+      "Spain",
+      "Morocco",
+      "Egypt",
+      "Australia",
+      "New Zealand"
+    ],
+    "lat": 25.69,
+    "lng": 32.64,
+    "period": "timeless",
+    "cost": "Moderate",
+    "summary": "For a few minutes the moon covers the sun completely; day turns to twilight and the corona appears.",
+    "image": "images/total-eclipse-1.jpg",
+    "imageAlt": "Stand in the shadow of a total solar eclipse",
+    "imageCredit": "Luc Viatour",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "2 August 2027, 22 July 2028"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Moderate. Travel to the path of totality; book early."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Viewing needs only eclipse glasses for the partial phases. Remove them only during totality."
+      },
+      {
+        "label": "Near home",
+        "value": "Only if the path passes near you."
+      }
+    ],
+    "story": "People who have seen totality describe it as unlike anything else, and many chase eclipses for the rest of their lives.\n\nEclipses were predicted by Babylonian astronomers and feared, celebrated and recorded in every culture.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "On 2 August 2027 totality crosses southern Spain, North Africa and Egypt, lasting over six minutes near Luxor. On 22 July 2028 it crosses Australia, including Sydney, and New Zealand."
+      }
+    ],
+    "related": [
+      "dark-sky",
+      "northern-lights",
+      "sunrise"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Solar eclipse of August 2, 2027",
+        "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_2,_2027"
+      },
+      {
+        "label": "NASA: Eclipses",
+        "url": "https://science.nasa.gov/eclipses/"
+      }
+    ]
+  },
+  {
+    "id": "long-walk",
+    "type": "experience",
+    "title": "Walk a pilgrimage route",
+    "regions": [
+      "Europe",
+      "East & Southeast Asia",
+      "Everywhere"
+    ],
+    "places": [
+      "Spain",
+      "Japan"
+    ],
+    "lat": 33.84,
+    "lng": 135.77,
+    "period": "timeless",
+    "cost": "Moderate",
+    "summary": "Walk for days along an old route, carrying little, sleeping in simple lodgings.",
+    "image": "images/long-walk-1.jpg",
+    "imageAlt": "A path of the Camino de Santiago across open hills",
+    "imageCredit": "Fresco Tours",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/72303220@N00/2506038144",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Spring and autumn"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Moderate. Pilgrim hostels on the Camino are inexpensive."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate to hard"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Sections can be shortened; luggage transfer helps."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes: any long walk from home, done with intention, counts."
+      }
+    ],
+    "story": "The slow pace dissolves ordinary worries; meetings with strangers become the point.\n\nThe Camino de Santiago and the Kumano Kodō in Japan, both World Heritage routes, have been walked for a thousand years.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "The Camino Francés is about 780 km; walking the last 100 km earns a Compostela. The Kumano Kodō's Nakahechi route takes three to four days."
+      }
+    ],
+    "related": [
+      "forest-bathing",
+      "day-without-technology",
+      "sunrise"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Camino de Santiago",
+        "url": "https://en.wikipedia.org/wiki/Camino_de_Santiago"
+      },
+      {
+        "label": "Wikipedia: Kumano Kodō",
+        "url": "https://en.wikipedia.org/wiki/Kumano_Kodō"
+      }
+    ]
+  },
+  {
+    "id": "tea-ceremony",
+    "type": "experience",
+    "title": "Share a ceremony of tea or coffee",
+    "regions": [
+      "East & Southeast Asia",
+      "Africa",
+      "Everywhere"
+    ],
+    "places": [
+      "Japan",
+      "Ethiopia",
+      "Anywhere"
+    ],
+    "lat": 35.01,
+    "lng": 135.77,
+    "period": "timeless",
+    "cost": "Low",
+    "summary": "Take part in a slow, ritual preparation of tea or coffee: a Japanese chanoyu, an Ethiopian buna.",
+    "image": "images/tea-ceremony-1.jpg",
+    "imageAlt": "A Japanese tea ceremony demonstration",
+    "imageCredit": "JoshBerglund19",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/79877212@N00/2941414606",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Low"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Seated on the floor is traditional; chairs are usually available."
+      },
+      {
+        "label": "Near home",
+        "value": "Often."
+      }
+    ],
+    "story": "Ritual makes ordinary gestures meaningful, and the slowness is the gift.\n\nJapanese tea masters speak of ichigo ichie, one time, one meeting: this gathering will never happen again.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Tea schools and cultural centres offer demonstrations; Ethiopian community centres and restaurants hold coffee ceremonies."
+      }
+    ],
+    "related": [
+      "coffee-ceremony",
+      "wabi-sabi",
+      "slow-looking"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Japanese tea ceremony",
+        "url": "https://en.wikipedia.org/wiki/Japanese_tea_ceremony"
+      },
+      {
+        "label": "Wikipedia: Ichi-go ichi-e",
+        "url": "https://en.wikipedia.org/wiki/Ichi-go_ichi-e"
+      }
+    ]
+  },
+  {
+    "id": "bioluminescence",
+    "type": "experience",
+    "title": "See water glow with living light",
+    "tags": [
+      "nature"
+    ],
+    "regions": [
+      "The Americas",
+      "Everywhere"
+    ],
+    "places": [
+      "Puerto Rico",
+      "Australia",
+      "Maldives",
+      "many coasts"
+    ],
+    "lat": 18.1,
+    "lng": -65.44,
+    "period": "timeless",
+    "cost": "Moderate",
+    "summary": "In a few bays, microscopic plankton called dinoflagellates glow blue when the water moves.",
+    "image": "images/bioluminescence-1.jpg",
+    "imageAlt": "Blue bioluminescent waves on a shore at night",
+    "imageCredit": "catalano82",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/95165469@N00/2947970860",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Nights near the new moon"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Moderate"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Some tours use clear-bottomed or electric boats."
+      },
+      {
+        "label": "Near home",
+        "value": "Sometimes, if you live near a coast with blooms."
+      }
+    ],
+    "story": "Every paddle stroke lights up the dark: it feels like swimming through stars.\n\nMosquito Bay on Vieques is considered one of the brightest bioluminescent bays in the world.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Mosquito Bay is protected: visits are by guided kayak, and swimming is not allowed. Blooms also appear on many coasts unpredictably."
+      }
+    ],
+    "related": [
+      "dark-sky",
+      "fireflies"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Mosquito Bay",
+        "url": "https://en.wikipedia.org/wiki/Mosquito_Bay"
+      },
+      {
+        "label": "Wikipedia: Bioluminescence",
+        "url": "https://en.wikipedia.org/wiki/Bioluminescence"
+      }
+    ]
+  },
+  {
+    "id": "sunrise",
+    "type": "experience",
+    "title": "Watch the sun rise",
+    "tags": [
+      "nature"
+    ],
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Be awake and outside, facing east, from first light until the sun clears the horizon.",
+    "image": "images/sunrise-1.jpg",
+    "imageAlt": "Watch the sun rise",
+    "imageCredit": "Nick Harris",
+    "imageLicense": "CC BY 2.5",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Spring_Lake,_New_Jersey_Beach_at_Sunrise.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any day"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy, apart from the alarm"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Possible from home."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "It happens every day and most of us rarely see it. Watching it marks a day as new.\n\nMany traditions greet the sun: surya namaskar in India, hatsuhinode, the first sunrise of the year in Japan.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "A hill, a beach, a rooftop or a window. Arrive half an hour early; the sky changes most before the sun appears."
+      }
+    ],
+    "related": [
+      "dawn-chorus",
+      "day-without-technology",
+      "chhath"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Sunrise",
+        "url": "https://en.wikipedia.org/wiki/Sunrise"
+      }
+    ]
+  },
+  {
+    "id": "endangered-language",
+    "type": "experience",
+    "title": "Learn words in a language that is disappearing",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Learn greetings, songs or a few phrases in an endangered language, ideally from a speaker.",
+    "image": "images/endangered-language-1.jpg",
+    "imageAlt": "Crafts and a sign at a children's language camp",
+    "imageCredit": "US Embassy Canada",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageLink": "https://www.flickr.com/photos/38144472@N04/6919845992",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Online and in person."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes, from home."
+      }
+    ],
+    "story": "About 40 percent of the world's roughly 7,000 languages are endangered. Each holds a way of seeing the world.\n\nThe United Nations has declared 2022 to 2032 the International Decade of Indigenous Languages.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Community language programmes, Wikitongues' recordings, and revival projects for languages such as Sámi, te reo Māori and Tamazight."
+      }
+    ],
+    "related": [
+      "elders-stories",
+      "joik",
+      "matariki"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Endangered language",
+        "url": "https://en.wikipedia.org/wiki/Endangered_language"
+      },
+      {
+        "label": "Wikitongues",
+        "url": "https://wikitongues.org"
+      }
+    ]
+  },
+  {
+    "id": "slow-looking",
+    "type": "experience",
+    "title": "Spend an hour with one work of art",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere with a museum or public art"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Choose one painting, sculpture or object and look at it, without a phone, for an hour.",
+    "image": "images/slow-looking-1.jpg",
+    "imageAlt": "Spend an hour with one work of art",
+    "imageCredit": "Benh LIEU SONG (Flickr)",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Choose a work near a bench."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "Studies of museum visitors suggest people look at an artwork for well under a minute. Slow looking reveals what quick looking misses.\n\nSlow Art Day, held each April, invites people to look at a few works slowly and talk about them.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Many museums are free or have free days; public sculptures, murals and buildings count too."
+      }
+    ],
+    "related": [
+      "persian-miniature",
+      "mexican-muralism",
+      "day-without-technology"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Slow Art Day",
+        "url": "https://en.wikipedia.org/wiki/Slow_Art_Day"
+      }
+    ]
+  },
+  {
+    "id": "forest-bathing",
+    "type": "experience",
+    "title": "Spend unhurried time in a forest",
+    "tags": [
+      "nature"
+    ],
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere with trees"
+    ],
+    "period": "timeless",
+    "cost": "Free",
+    "summary": "Shinrin-yoku, forest bathing: walking slowly among trees, with no destination, using all the senses.",
+    "image": "images/forest-bathing-1.jpg",
+    "imageAlt": "Sunlight through a misty forest",
+    "imageCredit": "J a s o n B o l d e r o",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/140077762@N04/50402764797",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Any time"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Free"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Many parks have level, accessible paths."
+      },
+      {
+        "label": "Near home",
+        "value": "Yes."
+      }
+    ],
+    "story": "It is restful and grounding; some studies associate time in forests with lower stress.\n\nThe term was coined in Japan in 1982 by the Forestry Agency, but people have sought out woods for calm forever.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Any wood or park with trees. Turn your phone off and walk at half your usual pace."
+      }
+    ],
+    "related": [
+      "plant-a-tree",
+      "dawn-chorus",
+      "long-walk"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Forest bathing",
+        "url": "https://en.wikipedia.org/wiki/Forest_bathing"
+      }
+    ]
+  },
+  {
+    "id": "migration",
+    "type": "experience",
+    "title": "Watch a great animal migration",
+    "tags": [
+      "nature"
+    ],
+    "regions": [
+      "Africa",
+      "Europe",
+      "The Americas",
+      "Everywhere"
+    ],
+    "places": [
+      "Tanzania",
+      "Kenya",
+      "Sweden",
+      "United States"
+    ],
+    "lat": -2.33,
+    "lng": 34.83,
+    "period": "timeless",
+    "cost": "Moderate",
+    "summary": "See animals on the move in their thousands: wildebeest crossing rivers, cranes filling a sky.",
+    "image": "images/migration-1.jpg",
+    "imageAlt": "A herd of wildebeest on the move",
+    "imageCredit": "JULIAN MASON",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/30937273@N06/3521039144",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Depends on the species and place"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Moderate. From free birdwatching nearby to a costly safari."
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Many bird reserves have accessible hides."
+      },
+      {
+        "label": "Near home",
+        "value": "Often: bird migrations pass almost everywhere."
+      }
+    ],
+    "story": "Migration is the planet's pulse, and witnessing it changes how you see the seasons.\n\nIn the Serengeti and Maasai Mara, well over a million wildebeest follow the rains each year.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Mara River crossings usually from July to October. Closer to home: sandhill cranes on the Platte River in March, common cranes at Lake Hornborga in April, or geese over any wetland."
+      }
+    ],
+    "related": [
+      "monarchs",
+      "dawn-chorus",
+      "northern-lights"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Serengeti",
+        "url": "https://en.wikipedia.org/wiki/Serengeti"
+      },
+      {
+        "label": "Wikipedia: Bird migration",
+        "url": "https://en.wikipedia.org/wiki/Bird_migration"
+      }
+    ]
+  },
+  {
+    "id": "taste-at-origin",
+    "type": "experience",
+    "title": "Taste a dish where it was born",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "period": "timeless",
+    "cost": "Low",
+    "summary": "Eat a regional dish in its own town, cooked by people who have made it for generations, and let all your senses take part.",
+    "facts": [
+      {
+        "label": "Best time",
+        "value": "Mealtimes; festivals bring out special dishes"
+      },
+      {
+        "label": "Approximate cost",
+        "value": "Low. Street food and markets are often the best"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "label": "Accessibility",
+        "value": "Open to anyone; ask about ingredients if you have allergies"
+      },
+      {
+        "label": "Near home",
+        "value": "Yes: the regional cooking of your own area counts"
+      }
+    ],
+    "story": "A dish tastes different at its source. The smell of the spices being roasted, the noise of the kitchen, the heat of the street and the way people eat it around you are part of the recipe, and none of them travel.\n\nBiryani in an old Hyderabad kitchen, jigarthanda on a Madurai evening, kimchi made in a Korean home: food is one of the most direct ways into a culture, because it is shared, everyday and made with care.",
+    "sections": [
+      {
+        "heading": "Where and how",
+        "text": "Look for places locals queue at, markets and family-run kitchens rather than restaurants for visitors. Ask what to order and how it is eaten. Many cities have food walks run by local cooks."
+      }
+    ],
+    "related": [
+      "hyderabadi-biryani",
+      "jigarthanda",
+      "kimjang",
+      "sadya"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Regional cuisine",
+        "url": "https://en.wikipedia.org/wiki/Regional_cuisine"
+      }
+    ],
+    "image": "images/taste-at-origin-1.jpg",
+    "imageAlt": "Taste a dish where it was born",
+    "imageCredit": "PattayaPatrol",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:DFC_1637_Night_market_street_food_stall_serving_diners_at_outdoor_tables_as_evening_traffic_passes_by.jpg"
+  }
+]

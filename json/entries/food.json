@@ -1,0 +1,857 @@
+[
+  {
+    "id": "washoku",
+    "type": "food",
+    "title": "Washoku",
+    "culture": "japan",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.01,
+    "lng": 135.77,
+    "period": "early-modern",
+    "summary": "Traditional Japanese dietary culture, recognised by UNESCO in 2013, especially as practised at New Year.",
+    "image": "images/washoku-1.jpg",
+    "imageAlt": "Washoku",
+    "imageCredit": "No machine-readable author provided. Sixgimic assumed (based on copyright claims).",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Oseti.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Shaped over many centuries"
+      },
+      {
+        "label": "Origin",
+        "value": "Japan"
+      },
+      {
+        "label": "Key figure",
+        "value": "Kikunae Ikeda named umami in 1908"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2013"
+      }
+    ],
+    "story": "Respect for nature and season: dishes are chosen for shun, the moment each ingredient is at its best. Umami was identified in dashi by the chemist Kikunae Ikeda in 1908.",
+    "sections": [
+      {
+        "heading": "On the table",
+        "text": "Ichijū sansai, one soup and three dishes with rice; tableware chosen to match the season."
+      },
+      {
+        "heading": "How to taste or cook it",
+        "text": "Learn to make dashi from kombu and katsuobushi at home; it takes twenty minutes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Washoku",
+        "url": "https://en.wikipedia.org/wiki/Washoku"
+      },
+      {
+        "label": "Wikipedia: Umami",
+        "url": "https://en.wikipedia.org/wiki/Umami"
+      }
+    ]
+  },
+  {
+    "id": "qvevri",
+    "type": "food",
+    "title": "Qvevri winemaking",
+    "culture": "georgia",
+    "tags": [
+      "food",
+      "growing"
+    ],
+    "regions": [
+      "Europe",
+      "West & Central Asia"
+    ],
+    "places": [
+      "Georgia"
+    ],
+    "lat": 41.9,
+    "lng": 45.8,
+    "period": "ancient",
+    "summary": "Wine fermented and aged in large egg-shaped clay vessels buried in the earth.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "About 6000 BCE"
+      },
+      {
+        "label": "Origin",
+        "value": "Georgia; earliest finds at Gadachrili Gora and Shulaveris Gora"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2013"
+      }
+    ],
+    "story": "UNESCO listed the method in 2013.\n\nEvidence of winemaking from about 6000 BCE makes Georgia one of the oldest wine cultures known.",
+    "sections": [
+      {
+        "heading": "On the table",
+        "text": "White grapes fermented with their skins become amber wine, tannic and aromatic."
+      },
+      {
+        "heading": "How to taste or cook it",
+        "text": "Kakheti's family wineries welcome visitors at the autumn harvest, Rtveli."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Qvevri",
+        "url": "https://en.wikipedia.org/wiki/Qvevri"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ],
+    "image": "images/qvevri-1.jpg",
+    "imageAlt": "Qvevri winemaking",
+    "imageCredit": "Levan Totosashvili",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Georgian_Kvevri.jpg"
+  },
+  {
+    "id": "kimjang",
+    "type": "food",
+    "title": "Kimjang, making kimchi together",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "South Korea",
+      "North Korea"
+    ],
+    "lat": 37.57,
+    "lng": 126.98,
+    "period": "early-modern",
+    "summary": "In late autumn, families and neighbours gather to make large batches of kimchi to last the winter.",
+    "image": "images/kimjang-1.jpg",
+    "imageAlt": "Kimjang, making kimchi together",
+    "imageCredit": "by Caroline Knox at flickr",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Gimjang-Preparation_for_making_kimchi-01.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old; chilli arrived in Korea around the 17th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Korea"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2013 (South Korea) and 2015 (North Korea)"
+      }
+    ],
+    "story": "Recognised by UNESCO for both Koreas.\n\nIt is as much about sharing as preserving; households exchange kimchi and recipes pass from mother-in-law to daughter-in-law.",
+    "sections": [
+      {
+        "heading": "On the table",
+        "text": "Salted cabbage rubbed with chilli, garlic, ginger and fermented seafood paste, packed in jars."
+      },
+      {
+        "heading": "How to taste or cook it",
+        "text": "Community kimjang events in Seoul and Korean cultural centres abroad; or make a small batch at home."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Kimjang",
+        "url": "https://en.wikipedia.org/wiki/Kimjang"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "coffee-ceremony",
+    "type": "food",
+    "title": "Ethiopian coffee ceremony",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Ethiopia",
+      "Eritrea"
+    ],
+    "lat": 9.03,
+    "lng": 38.74,
+    "period": "early-modern",
+    "summary": "Green coffee beans are roasted in a pan, ground by hand and brewed in a clay pot called a jebena, with frankincense burning nearby.",
+    "image": "images/coffee-ceremony-1.jpg",
+    "imageAlt": "Ethiopian coffee ceremony",
+    "imageCredit": "sameffron",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Ethcofcerm.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Ethiopian highlands"
+      },
+      {
+        "label": "First known",
+        "value": "Legend credits the goatherd Kaldi"
+      }
+    ],
+    "story": "An hour or more of conversation: guests traditionally stay for three rounds, abol, tona and baraka, the last a blessing.",
+    "sections": [
+      {
+        "heading": "On the table",
+        "text": "Grass strewn on the floor, small handleless cups, popcorn served alongside."
+      },
+      {
+        "heading": "How to taste or cook it",
+        "text": "Ethiopian restaurants and community centres in many cities hold ceremonies; ask, and you may be invited."
+      }
+    ],
+    "folklore": {
+      "told": "The goatherd Kaldi is said to have discovered coffee when his goats danced after eating the berries.",
+      "record": "The Kaldi story first appears in writing in 1671, centuries after coffee was in use. Coffee's origin in the Ethiopian highlands is well supported."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Coffee ceremony",
+        "url": "https://en.wikipedia.org/wiki/Coffee_ceremony"
+      },
+      {
+        "label": "Wikipedia: History of coffee",
+        "url": "https://en.wikipedia.org/wiki/History_of_coffee"
+      }
+    ]
+  },
+  {
+    "id": "mexican-cuisine",
+    "type": "food",
+    "title": "Traditional Mexican cuisine",
+    "culture": "mexico",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Mexico"
+    ],
+    "lat": 19.7,
+    "lng": -101.19,
+    "period": "ancient",
+    "summary": "Recognised by UNESCO in 2010 through the cooks of Michoacán, it rests on maize, beans and chilli grown together in the milpa.",
+    "image": "images/mexican-cuisine-1.jpg",
+    "imageAlt": "Traditional Mexican cuisine",
+    "imageCredit": "El Mono Español",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Collage_Mexican_Cuisine_by_User-EME.png",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Maize was domesticated in southern Mexico about 9,000 years ago"
+      },
+      {
+        "label": "Origin",
+        "value": "Mexico"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2010"
+      }
+    ],
+    "story": "Nixtamalisation, cooking maize with lime, makes it more nutritious and turns it into masa for tortillas and tamales. It is thousands of years old.",
+    "sections": [
+      {
+        "heading": "On the table",
+        "text": "Comal-cooked tortillas, moles with dozens of ingredients, regional dishes that differ from valley to valley."
+      },
+      {
+        "heading": "How to taste or cook it",
+        "text": "Cook with masa from nixtamalised corn, visit markets, and learn from the cocineras tradicionales who keep regional recipes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Mexican cuisine",
+        "url": "https://en.wikipedia.org/wiki/Mexican_cuisine"
+      },
+      {
+        "label": "Wikipedia: Nixtamalization",
+        "url": "https://en.wikipedia.org/wiki/Nixtamalization"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "flatbread",
+    "type": "food",
+    "title": "Lavash and the culture of flatbread",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Armenia",
+      "Iran",
+      "Azerbaijan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Türkiye"
+    ],
+    "lat": 40.18,
+    "lng": 44.51,
+    "period": "ancient",
+    "summary": "Thin bread slapped onto the hot walls of a clay oven (tonir or tandoor), often baked by groups of women together.",
+    "image": "images/flatbread-1.jpg",
+    "imageAlt": "Lavash and the culture of flatbread",
+    "imageCredit": "Wiquijote",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Pan_armenio_en_el_mercado_de_Yerevan.JPG",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Thousands of years ago, in clay ovens"
+      },
+      {
+        "label": "Origin",
+        "value": "Armenia and West and Central Asia"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO: Armenian lavash 2014; flatbread culture 2016"
+      }
+    ],
+    "story": "Lavash in Armenia and flatbread culture across five other countries are both on UNESCO's lists.\n\nIn Armenian weddings, lavash is laid on the shoulders of the newlyweds to wish them prosperity.",
+    "sections": [
+      {
+        "heading": "On the table",
+        "text": "Sheets of bread that dry and keep for months, softened with a sprinkle of water."
+      },
+      {
+        "heading": "How to taste or cook it",
+        "text": "Bake flatbread at home in a hot pan; the essence is the shared work and the shared meal."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Lavash",
+        "url": "https://en.wikipedia.org/wiki/Lavash"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "filter-coffee",
+    "type": "food",
+    "title": "Filter coffee",
+    "local": "காபி",
+    "culture": "tamil",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.9617,
+    "lng": 79.3881,
+    "period": "modern",
+    "summary": "Coffee and chicory dripped through a brass filter, frothed by pouring between tumbler and davara.",
+    "image": "images/filter-coffee-1.jpg",
+    "imageAlt": "Filter coffee",
+    "imageCredit": "Vallari.a",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Filter_kaapi.JPG",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Kumbakonam, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chola Nadu, The Kaveri delta, around Thanjavur and Tiruchirappalli"
+      },
+      {
+        "label": "Began",
+        "value": "Coffee spread across South India from the 17th century; filter coffee became daily life in the 20th"
+      },
+      {
+        "label": "Origin",
+        "value": "Tamil Nadu and Karnataka"
+      },
+      {
+        "label": "Famous for",
+        "value": "Kumbakonam 'degree' coffee"
+      }
+    ],
+    "story": "Coffee reached South India in the 17th century, and by the 20th century it had become a daily ritual in Tamil homes. Dark-roasted coffee, often blended with chicory, sits in the upper chamber of a two-part brass or steel filter and drips slowly overnight or through the morning.\n\nThe strong decoction is mixed with hot milk and sugar, then poured from height between a tumbler and a wide bowl called a davara to cool it and raise a froth. Kumbakonam is famous for its version, known as 'degree' coffee.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_filter_coffee"
+      }
+    ]
+  },
+  {
+    "id": "madurai-malli",
+    "type": "food",
+    "title": "Madurai jasmine",
+    "local": "மதுரை மல்லி",
+    "culture": "tamil",
+    "tags": [
+      "growing"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 9.95,
+    "lng": 78.15,
+    "period": "early-modern",
+    "summary": "Thick-petalled, strongly scented jasmine, strung by hand into garlands for hair and temples.",
+    "image": "images/madurai-malli-1.jpg",
+    "imageAlt": "Madurai jasmine",
+    "imageCredit": "எஸ்ஸார்",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:A_bunch_of_Madurai_Malligai_-_Jasmine_flower_of_Madurai.JPG",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Madurai, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Pandya Nadu, south Tamil Nadu, around Madurai, Tirunelveli and Ramanathapuram"
+      },
+      {
+        "label": "Began",
+        "value": "Grown around Madurai for generations"
+      },
+      {
+        "label": "Origin",
+        "value": "Madurai and nearby districts"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag, 2013"
+      }
+    ],
+    "story": "Madurai is called the city of jasmine. The variety grown in its surrounding villages has thick petals and a strong, lasting fragrance, and it was given a GI tag in 2013.\n\nFlowers are picked as buds before dawn and sold in the Mattuthavani flower market, then strung by hand into dense garlands for women's hair, for temple offerings and for weddings. Much of the harvest is sent across India and abroad.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Malli"
+      }
+    ]
+  },
+  {
+    "id": "jigarthanda",
+    "type": "food",
+    "title": "Jigarthanda",
+    "local": "ஜிகர்தண்டா",
+    "culture": "tamil",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 9.925,
+    "lng": 78.12,
+    "period": "modern",
+    "summary": "A cold drink of milk, almond gum, nannari syrup and ice cream. The name means 'cool heart'.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Madurai, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Pandya Nadu, south Tamil Nadu, around Madurai, Tirunelveli and Ramanathapuram"
+      },
+      {
+        "label": "Began",
+        "value": "A Madurai street drink for decades"
+      },
+      {
+        "label": "Origin",
+        "value": "Madurai"
+      },
+      {
+        "label": "Name",
+        "value": "From Hindi and Urdu, 'cool heart'"
+      }
+    ],
+    "story": "Jigarthanda is Madurai's signature cold drink, sold at street stalls and small shops across the city. Its name comes from Hindi and Urdu and means 'cool heart'.\n\nIt combines reduced milk, soaked almond gum, nannari (sarsaparilla) syrup and sugar, topped with a scoop of ice cream. It is a welcome refuge from Madurai's heat.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jigarthanda_(beverage)"
+      }
+    ],
+    "image": "images/jigarthanda-1.jpg",
+    "imageAlt": "Jigarthanda",
+    "imageCredit": "Srini297",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Madurai_Jigarthanda.jpg"
+  },
+  {
+    "id": "chettinad-cuisine",
+    "type": "food",
+    "title": "Chettinad cuisine",
+    "culture": "tamil",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.0731,
+    "lng": 78.7732,
+    "period": "early-modern",
+    "summary": "Fiery, freshly ground masalas with kalpasi (stone flower), star anise and sun-dried vegetables.",
+    "image": "images/chettinad-cuisine-1.jpg",
+    "imageAlt": "Chettinad cuisine",
+    "imageCredit": "Maccess Corporation",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:ChickenChettinad.JPG",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Karaikudi, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chettinad, The Nattukottai Chettiar heartland around Karaikudi, within the old Pandya country"
+      },
+      {
+        "label": "Began",
+        "value": "Shaped by a trading community over centuries"
+      },
+      {
+        "label": "Origin",
+        "value": "The Nattukottai Chettiars of Chettinad"
+      },
+      {
+        "label": "Signature",
+        "value": "Kalpasi, marathi mokku, star anise, fresh-ground masala"
+      }
+    ],
+    "story": "Chettinad cooking comes from the Nattukottai Chettiars, a community of merchants and bankers whose trade reached Burma and Southeast Asia. Their kitchens combined local produce with spices they encountered on their travels.\n\nMasalas are ground fresh and roasted, built on black pepper, dried red chillies, kalpasi (stone flower), marathi mokku and star anise. Sun-dried vegetables and salted meats were made to keep in the dry climate. A Chettinad feast is served on a banana leaf in a set order.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chettinad_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nilgiri-tea",
+    "type": "food",
+    "title": "Nilgiri tea",
+    "culture": "tamil",
+    "tags": [
+      "growing"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 11.353,
+    "lng": 76.7959,
+    "period": "modern",
+    "summary": "Fragrant, brisk tea from high gardens where bushes are plucked almost all year.",
+    "image": "images/nilgiri-tea-1.jpg",
+    "imageAlt": "Nilgiri tea",
+    "imageCredit": "Badagnani",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Nilgiritea.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Coonoor, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "The Nilgiris, The Blue Mountains, home of the Toda, Kota, Badaga and other peoples"
+      },
+      {
+        "label": "Began",
+        "value": "Trial plantings from 1835"
+      },
+      {
+        "label": "Origin",
+        "value": "The Nilgiri hills"
+      },
+      {
+        "label": "Season",
+        "value": "Plucked almost all year"
+      }
+    ],
+    "story": "Tea was first tried in the Nilgiri hills in the 1830s, and gardens spread across the slopes in the following decades. The high altitude and two monsoons let bushes be plucked nearly all year.\n\nNilgiri tea is fragrant and brisk, and it stays clear when iced. Coonoor and Kotagiri are surrounded by gardens and small growers, many of them from the Badaga community.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nilgiri_tea"
+      }
+    ]
+  },
+  {
+    "id": "sadya",
+    "type": "food",
+    "title": "Sadya",
+    "local": "സദ്യ",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.5276,
+    "lng": 76.2144,
+    "period": "medieval",
+    "summary": "Twenty or more vegetarian dishes served in order on a banana leaf, eaten by hand.",
+    "image": "images/sadya-1.jpg",
+    "imageAlt": "Sadya",
+    "imageCredit": "Augustus Binu",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Sadhya_DSW.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Thrissur and across Kerala, Kerala"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Kerala"
+      },
+      {
+        "label": "When",
+        "value": "Onam, weddings and festivals"
+      }
+    ],
+    "story": "A sadya is Kerala's traditional vegetarian feast, served on a banana leaf at Onam, weddings and festivals. Diners sit in rows, and the dishes arrive in a set order and are placed in set positions on the leaf.\n\nThere can be more than twenty: rice, sambar, avial, thoran, olan, kalan, pickles, banana chips and pappadam, followed by sweet payasam. It is eaten by hand, and folding the leaf at the end tells the host the meal was good.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sadhya"
+      }
+    ]
+  },
+  {
+    "id": "coffee-chikmagalur",
+    "type": "food",
+    "title": "Shade-grown coffee",
+    "tags": [
+      "growing"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 13.4167,
+    "lng": 75.75,
+    "period": "early-modern",
+    "summary": "Coffee bushes under silver oak and forest trees, often with pepper vines climbing alongside.",
+    "image": "images/coffee-chikmagalur-1.jpg",
+    "imageAlt": "Shade-grown coffee",
+    "imageCredit": "Michael Allen Smith, INeedCoffee",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:India_coffee_forests.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Baba Budan Giri, Chikkamagaluru, Karnataka"
+      },
+      {
+        "label": "Region",
+        "value": "Malnad, The rainy Western Ghats country of Karnataka: forests, coffee and areca"
+      },
+      {
+        "label": "Began",
+        "value": "About 1670"
+      },
+      {
+        "label": "First known",
+        "value": "By tradition, the Sufi saint Baba Budan"
+      },
+      {
+        "label": "Where",
+        "value": "Baba Budan Giri, Chikkamagaluru"
+      }
+    ],
+    "story": "By tradition, the Sufi saint Baba Budan carried seven coffee beans from Yemen around 1670 and planted them in the hills of Chikkamagaluru, which now bear his name. Coffee spread from here across the Western Ghats of South India.\n\nMuch Indian coffee is grown under shade: silver oak, jackfruit and native forest trees cover the bushes, and pepper vines climb the trunks. The estates harvest from November to February, and the forest canopy shelters birds and wildlife.",
+    "folklore": {
+      "told": "The Sufi saint Baba Budan is said to have carried seven coffee beans from Yemen.",
+      "record": "The story of the seven beans is tradition; that coffee cultivation in India began in these hills is well documented."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coffee_production_in_India"
+      }
+    ]
+  },
+  {
+    "id": "darjeeling-tea",
+    "type": "food",
+    "title": "Darjeeling tea",
+    "tags": [
+      "growing"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 27.041,
+    "lng": 88.2663,
+    "period": "modern",
+    "summary": "Delicate, muscatel tea from steep gardens in the Himalayan foothills.",
+    "image": "images/darjeeling-tea-1.jpg",
+    "imageAlt": "Darjeeling tea",
+    "imageCredit": "Vyacheslav Argenberg",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_tea_in_variety,_Black_tea.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Darjeeling, West Bengal"
+      },
+      {
+        "label": "Began",
+        "value": "1841 trial by Dr Arthur Campbell; gardens from the 1850s"
+      },
+      {
+        "label": "Origin",
+        "value": "The Darjeeling hills"
+      },
+      {
+        "label": "Recognition",
+        "value": "India's first GI tag, 2004"
+      }
+    ],
+    "story": "Tea was first planted in Darjeeling in 1841, and commercial gardens followed in the 1850s on the steep slopes of the Himalayan foothills. The altitude, mist and cool nights produce a light, fragrant tea.\n\nThe first flush in spring is delicate and floral; the second flush in early summer develops the 'muscatel' flavour Darjeeling is known for. In 2004 Darjeeling tea became India's first product with a Geographical Indication.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Darjeeling_tea"
+      }
+    ]
+  },
+  {
+    "id": "hyderabadi-biryani",
+    "type": "food",
+    "title": "Hyderabadi biryani",
+    "tags": [
+      "food"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 17.385,
+    "lng": 78.4867,
+    "period": "early-modern",
+    "summary": "Rice and meat layered and slow-cooked in a pot sealed with dough.",
+    "image": "images/hyderabadi-biryani-1.jpg",
+    "imageAlt": "Hyderabadi biryani",
+    "imageCredit": "Garrett Ziegler from New York, United States",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Hyderabadi_Chicken_Biryani.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Hyderabad, Telangana"
+      },
+      {
+        "label": "Began",
+        "value": "18th century, in the Nizams' kitchens"
+      },
+      {
+        "label": "Origin",
+        "value": "Hyderabad"
+      },
+      {
+        "label": "Method",
+        "value": "Dum: sealed with dough and slow-cooked"
+      }
+    ],
+    "story": "Hyderabadi biryani was shaped in the kitchens of the Nizams, the rulers of Hyderabad, from the 18th century. It brought together Mughal, Persian and Deccani traditions.\n\nIn the kacchi style, raw marinated meat and partly cooked rice are layered in a heavy pot, sealed with dough and cooked slowly over low heat in the dum method. Saffron, fried onions, mint and spices perfume the rice. It is often served with mirchi ka salan and raita.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyderabadi_biryani"
+      }
+    ]
+  }
+]

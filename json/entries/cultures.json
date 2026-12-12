@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "japan",
+    "type": "culture",
+    "title": "Japan",
+    "kind": "a country",
+    "also": "Nihon, Nippon",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 36.2,
+    "lng": 138.3,
+    "period": "ancient",
+    "palette": [
+      "#1F2A44",
+      "#F3EDE0",
+      "#B9573B",
+      "#8FA3B8"
+    ],
+    "summary": "An island country where attention to season, craft and ritual runs through ordinary life, from the way a meal is arranged to the way a broken bowl is mended.",
+    "image": "images/japan-1.jpg",
+    "imageAlt": "Japan",
+    "imageCredit": "Jordy Meow",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Japan"
+      },
+      {
+        "label": "Also known as",
+        "value": "Nihon, Nippon"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "People have lived on the archipelago for tens of thousands of years; Jōmon pottery is among the oldest known in the world. The Heian court (794 to 1185) produced The Tale of Genji in the early eleventh century, and the long Edo period (1603 to 1868) nurtured an urban culture of theatre, prints and books."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Seasonal awareness shapes poetry, food and festivals; haiku traditionally carries a season word. Japan is also not a single culture: the Ainu of Hokkaido and the peoples of the Ryukyu Islands have their own languages, beliefs and arts."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Woodblock prints, ceramics, lacquer, paper-making and the repair art of kintsugi each prize the visible trace of the maker's hand."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Gagaku, the imperial court music, is among the oldest orchestral traditions still performed. The shamisen, koto and shakuhachi carry folk and theatrical repertoires."
+      },
+      {
+        "heading": "Food",
+        "text": "Washoku balances rice, soup and small seasonal dishes, built on dashi broth and the idea of shun, eating each ingredient at its best moment."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "Hōryū-ji holds some of the oldest surviving wooden buildings in the world, and the Grand Shrine at Ise is rebuilt every twenty years."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Cherry-blossom viewing in spring, Obon in summer to welcome ancestors home, and Kyoto's Gion Matsuri each July, first held in 869."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Wabi-sabi finds beauty in impermanence and imperfection; mono no aware names the gentle sadness of things passing."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Culture of Japan",
+        "url": "https://en.wikipedia.org/wiki/Culture_of_Japan"
+      },
+      {
+        "label": "Wikipedia: Ainu people",
+        "url": "https://en.wikipedia.org/wiki/Ainu_people"
+      },
+      {
+        "label": "Wikipedia: Gagaku",
+        "url": "https://en.wikipedia.org/wiki/Gagaku"
+      },
+      {
+        "label": "UNESCO World Heritage: Historic Monuments of Ancient Kyoto",
+        "url": "https://whc.unesco.org/en/list/688"
+      }
+    ]
+  },
+  {
+    "id": "sami",
+    "type": "culture",
+    "title": "Sámi people",
+    "kind": "an Indigenous people",
+    "also": "Sápmi, the Sámi homeland",
+    "regions": [
+      "The Arctic",
+      "Europe"
+    ],
+    "places": [
+      "Norway",
+      "Sweden",
+      "Finland",
+      "Russia"
+    ],
+    "lat": 68.6,
+    "lng": 22.5,
+    "period": "ancient",
+    "palette": [
+      "#26354F",
+      "#F3EDE0",
+      "#C23B33",
+      "#E2B33C",
+      "#3D7A52"
+    ],
+    "summary": "The Indigenous people of Sápmi, a homeland that stretches across the north of four countries and predates every border drawn through it.",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Norway, Sweden, Finland, Russia"
+      },
+      {
+        "label": "Also known as",
+        "value": "Sápmi, the Sámi homeland"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Sámi communities have lived from fishing, hunting and later reindeer herding for thousands of years. In the nineteenth and twentieth centuries, assimilation policies suppressed Sámi languages and beliefs. Sámi parliaments were founded in Norway (1989), Sweden (1993) and Finland (1996)."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Several Sámi languages are still spoken. Gákti, the traditional dress, signals region and family through its colours, cuts and details. Sámi National Day, 6 February, marks the first Sámi congress in Trondheim in 1917."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Duodji, Sámi handicraft, turns antler, birch, leather and wool into knives, cups, bags and belts made to be used."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Joik is one of the oldest living song traditions in Europe. A joik does not describe a person or place; it is said to call them into presence."
+      },
+      {
+        "heading": "Food",
+        "text": "Reindeer, Arctic char, cloudberries and dried and smoked foods made for long winters and seasonal migration."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "The lávvu tent and the turf-covered goahti suit a life that follows the reindeer. The Laponian Area in Sweden is protected as a living Sámi landscape."
+      },
+      {
+        "heading": "Festivals",
+        "text": "The Jokkmokk Winter Market has been held every February since 1605; Easter gatherings in Kautokeino bring weddings, joik and reindeer racing."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Land is understood through use and kinship rather than ownership, a view that shapes Sámi land-rights struggles today."
+      }
+    ],
+    "note": "Gákti is a living marker of identity, not a costume. Sámi people have repeatedly asked outsiders not to wear it as fancy dress.",
+    "sources": [
+      {
+        "label": "Wikipedia: Sámi people",
+        "url": "https://en.wikipedia.org/wiki/Sámi_people"
+      },
+      {
+        "label": "Wikipedia: Joik",
+        "url": "https://en.wikipedia.org/wiki/Joik"
+      },
+      {
+        "label": "Wikipedia: Gákti",
+        "url": "https://en.wikipedia.org/wiki/Gákti"
+      },
+      {
+        "label": "UNESCO World Heritage: Laponian Area",
+        "url": "https://whc.unesco.org/en/list/774"
+      }
+    ],
+    "image": "images/sami-1.jpg",
+    "imageAlt": "Sámi people",
+    "imageCredit": "T. Høegh",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:1928_Lyngen_Troms_Norway_group_Mountain_Sami_people_Photo_pcard.jpg"
+  },
+  {
+    "id": "mithila",
+    "type": "culture",
+    "title": "Mithila region",
+    "kind": "a region and its people",
+    "also": "The Maithili-speaking land",
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India (Bihar)",
+      "Nepal (Madhesh)"
+    ],
+    "lat": 26.3,
+    "lng": 86.1,
+    "period": "ancient",
+    "palette": [
+      "#8C1F1A",
+      "#F7ECD2",
+      "#E5AE38",
+      "#1E1A17"
+    ],
+    "summary": "A region on the plains between the Ganges and the Himalayan foothills, divided today by the India–Nepal border, famous for women's wall painting and the poetry of Vidyapati.",
+    "image": "images/mithila-1.jpg",
+    "imageAlt": "Janaki Mandir in Janakpur, Nepal",
+    "imageCredit": "Abhishek Dutta (http://abhishekdutta.org), fix chromatic aberration by uploader",
+    "imageLicense": "CC BY 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Janki_Mandir_alt_version.jpg",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "India (Bihar), Nepal (Madhesh)"
+      },
+      {
+        "label": "Also known as",
+        "value": "The Maithili-speaking land"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Mithila is named in ancient texts as the kingdom of Videha. In the Ramayana it is the birthplace of Sita, which is why Janakpur in Nepal remains a pilgrimage city."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Ritual life marks weddings, births and the seasons with songs, clay figures and painted walls. The language, Maithili, has its own literature and was added to India's official languages in 2003."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Mithila painting, often called Madhubani after a district in Bihar, began on the walls and floors of homes and is still largely a women's art."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "The fourteenth-century poet Vidyapati wrote love songs and devotional songs in Maithili that are still sung at weddings."
+      },
+      {
+        "heading": "Food",
+        "text": "Makhana, the fox nut harvested from ponds, is a regional speciality; fish, rice and curd appear in celebrations as signs of good fortune."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Chhath, devoted to the sun, brings families into the rivers at dusk and dawn; in winter, Sama-Chakeva celebrates the bond between sisters and brothers with clay birds."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Mithila (region)",
+        "url": "https://en.wikipedia.org/wiki/Mithila_(region)"
+      },
+      {
+        "label": "Wikipedia: Madhubani art",
+        "url": "https://en.wikipedia.org/wiki/Madhubani_art"
+      },
+      {
+        "label": "Wikipedia: Vidyapati",
+        "url": "https://en.wikipedia.org/wiki/Vidyapati"
+      }
+    ]
+  },
+  {
+    "id": "warli",
+    "type": "culture",
+    "title": "Warli people",
+    "kind": "an Adivasi people",
+    "also": "Varli Adivasi community",
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India (Maharashtra)",
+      "India (Gujarat)",
+      "Dadra and Nagar Haveli"
+    ],
+    "lat": 19.95,
+    "lng": 72.95,
+    "period": "ancient",
+    "palette": [
+      "#6E3A22",
+      "#F4EFE3",
+      "#E3D2AE",
+      "#2C1D15"
+    ],
+    "summary": "An Adivasi (Indigenous) community of the hills and coast north of Mumbai, whose white-on-earth paintings record a life lived with fields, forests and one another.",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "India (Maharashtra), India (Gujarat), Dadra and Nagar Haveli"
+      },
+      {
+        "label": "Also known as",
+        "value": "Varli Adivasi community"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Warli communities have long farmed and gathered in the Sahyadri foothills. Their painting was little known outside until the 1970s, when artists such as Jivya Soma Mashe began painting on paper and canvas."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Paintings were made for weddings and harvests; the wedding chauk, a square enclosing a mother goddess, is painted inside the home."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Rice paste on mud walls, built from circles, triangles and lines: two triangles make a person, a ring of figures makes a dance."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "The tarpa, a long wind instrument made from a dried gourd, leads dancers who link arms and turn in a spiral around the player."
+      },
+      {
+        "heading": "Food",
+        "text": "Rice and millets such as nagli (finger millet), with forest greens gathered in the monsoon."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "The paintings place people inside the cycle of seasons and animals, not above it."
+      }
+    ],
+    "note": "Warli motifs are widely printed on products without credit or payment. Where you can, buy from Warli artists or their cooperatives.",
+    "sources": [
+      {
+        "label": "Wikipedia: Warli",
+        "url": "https://en.wikipedia.org/wiki/Warli"
+      },
+      {
+        "label": "Wikipedia: Warli painting",
+        "url": "https://en.wikipedia.org/wiki/Warli_painting"
+      },
+      {
+        "label": "Wikipedia: Jivya Soma Mashe",
+        "url": "https://en.wikipedia.org/wiki/Jivya_Soma_Mashe"
+      }
+    ],
+    "image": "images/warli-1.jpg",
+    "imageAlt": "Warli people",
+    "imageCredit": "Prof tpms",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Warli_Paintings%2C_Mysore.jpg"
+  },
+  {
+    "id": "persian",
+    "type": "culture",
+    "title": "Persian culture",
+    "kind": "a civilisation",
+    "also": "Iran and the lands of the Persian language",
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Iran",
+      "Afghanistan",
+      "Tajikistan",
+      "Uzbekistan",
+      "Azerbaijan"
+    ],
+    "lat": 32.6,
+    "lng": 53.6,
+    "period": "ancient",
+    "palette": [
+      "#123E4A",
+      "#F3EDE0",
+      "#C9A24D",
+      "#3A8F8C",
+      "#7A2E2A"
+    ],
+    "summary": "A civilisation of poets, gardens and geometry whose language, Persian (Farsi, Dari, Tajik), carried art and ideas from Anatolia to India.",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Iran, Afghanistan, Tajikistan, Uzbekistan, Azerbaijan"
+      },
+      {
+        "label": "Also known as",
+        "value": "Iran and the lands of the Persian language"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Cyrus the Great founded the Achaemenid Empire in the sixth century BCE. Later dynasties, including the Sasanians and, after Islam arrived, the Safavids, who made Isfahan their capital in 1598, shaped the art and architecture of a vast region."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Poetry is everyday life: Ferdowsi's Shahnameh, completed around 1010, and the verses of Rumi, Sa'di and Hafez are quoted at dinner tables. Iran itself is home to many peoples, including Azerbaijanis, Kurds, Lurs, Baloch and Arabs."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Miniature painting, carpet weaving and glazed tilework turned pattern into a language of paradise."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "The radif, a body of melodies passed from master to student, is the foundation of Persian classical music on the tar, setar and kamancheh."
+      },
+      {
+        "heading": "Food",
+        "text": "Saffron rice with a crisp golden tahdig, slow stews, herbs eaten by the handful, and the sofreh, a cloth spread on the floor for shared meals."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "Walled Persian gardens, qanat water channels, and the windcatchers of Yazd that cool houses without machines."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Nowruz at the spring equinox; Yalda on the longest night of the year, when families stay up eating pomegranates and reading Hafez."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Sufi poetry describes love as the path by which a person loses the self and finds something larger."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Culture of Iran",
+        "url": "https://en.wikipedia.org/wiki/Culture_of_Iran"
+      },
+      {
+        "label": "Wikipedia: Persian garden",
+        "url": "https://en.wikipedia.org/wiki/Persian_garden"
+      },
+      {
+        "label": "Wikipedia: Shahnameh",
+        "url": "https://en.wikipedia.org/wiki/Shahnameh"
+      },
+      {
+        "label": "Wikipedia: Yalda Night",
+        "url": "https://en.wikipedia.org/wiki/Yalda_Night"
+      }
+    ],
+    "image": "images/persian-1.jpg",
+    "imageAlt": "Persian culture",
+    "imageCredit": "احمد جمالی مقدم",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Naqsh-i_Jahan_Square%2C_Jan._2018.jpg"
+  },
+  {
+    "id": "andean",
+    "type": "culture",
+    "title": "Andean Quechua peoples",
+    "kind": "Indigenous peoples",
+    "also": "Runakuna",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Peru",
+      "Bolivia",
+      "Ecuador",
+      "Argentina",
+      "Chile",
+      "Colombia"
+    ],
+    "lat": -13.5,
+    "lng": -72,
+    "period": "ancient",
+    "palette": [
+      "#7A1E3A",
+      "#F6ECDD",
+      "#E09A2B",
+      "#2F6B5E",
+      "#1F2238"
+    ],
+    "summary": "Millions of people across the Andes speak Quechua, the most widely spoken Indigenous language family in the Americas, and keep traditions far older than the Inca.",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Peru, Bolivia, Ecuador, Argentina, Chile, Colombia"
+      },
+      {
+        "label": "Also known as",
+        "value": "Runakuna"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "The Inca state, Tawantinsuyu, grew in the fifteenth century on foundations laid by earlier cultures such as Chavín, Tiwanaku and Wari. It kept records with quipu, knotted cords, and was conquered by Spain in the sixteenth century."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Ayni, reciprocal help between households, and minka, communal work, still organise village life. Offerings to Pachamama, the earth, accompany planting and travel."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Weaving is one of the great textile traditions of the world. On Taquile Island in Lake Titicaca, men knit and women weave, and clothing signals marital status."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Panpipes (siku), the quena flute and the small stringed charango carry songs for harvests, pilgrimages and saints' days."
+      },
+      {
+        "heading": "Food",
+        "text": "Thousands of potato varieties, freeze-dried chuño, quinoa, maize and guinea pig for feasts."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "Stone walls fitted without mortar at Cusco and Sacsayhuamán, and the Qhapaq Ñan, a road network of some 30,000 km."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Inti Raymi at the June solstice, and the Qoyllur Rit'i pilgrimage to a glacier below Ausangate."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Sumak kawsay, living well in balance with community and nature."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Quechua people",
+        "url": "https://en.wikipedia.org/wiki/Quechua_people"
+      },
+      {
+        "label": "Wikipedia: Quipu",
+        "url": "https://en.wikipedia.org/wiki/Quipu"
+      },
+      {
+        "label": "Wikipedia: Qhapaq Ñan",
+        "url": "https://en.wikipedia.org/wiki/Qhapaq_Ñan"
+      },
+      {
+        "label": "Wikipedia: Andean textiles",
+        "url": "https://en.wikipedia.org/wiki/Andean_textiles"
+      }
+    ],
+    "image": "images/andean-1.jpg",
+    "imageAlt": "Andean Quechua peoples",
+    "imageCredit": "McKay Savage from London, UK",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Peru_-_Cusco_084_-_traditional_Andean_dance_fiesta_%286997039776%29.jpg"
+  },
+  {
+    "id": "yoruba",
+    "type": "culture",
+    "title": "Yoruba people",
+    "kind": "a people",
+    "also": "Ọmọ Oòduà",
+    "regions": [
+      "Africa",
+      "The Americas"
+    ],
+    "places": [
+      "Nigeria",
+      "Benin",
+      "Togo",
+      "Brazil",
+      "Cuba"
+    ],
+    "lat": 7.5,
+    "lng": 4.2,
+    "period": "medieval",
+    "palette": [
+      "#1B2A52",
+      "#F2EBDD",
+      "#C98E2B",
+      "#8C2F2B"
+    ],
+    "summary": "One of Africa's largest peoples, whose cities, sculpture, drumming and philosophy crossed the Atlantic and shaped culture in Brazil, Cuba and beyond.",
+    "image": "images/yoruba-1.jpg",
+    "imageAlt": "Yoruba",
+    "imageCredit": "fatherlandgazette",
+    "imageLicense": "CC BY 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Gelede.jpg",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Nigeria, Benin, Togo, Brazil, Cuba"
+      },
+      {
+        "label": "Also known as",
+        "value": "Ọmọ Oòduà"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Ile-Ife is the sacred city of origin. Its naturalistic bronze and terracotta heads, made between the twelfth and fifteenth centuries, are among the masterpieces of world sculpture. The Oyo Empire later became a major power. The transatlantic slave trade carried Yoruba people and beliefs to the Americas."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Ifá, a system of divination and a vast body of verse, is recognised by UNESCO. Oríkì, praise poetry, honours people, families and towns."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Adire, indigo cloth patterned by resist-dyeing, from Abeokuta; beaded crowns; and Gẹlẹdẹ masks that honour mothers."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "The dùndún talking drum imitates the tones of Yoruba speech; jùjú and Afrobeat grew from Yoruba roots."
+      },
+      {
+        "heading": "Food",
+        "text": "Pounded yam with ẹ̀fọ́ rírò stew, àmàlà with ewédú soup, and the jollof rice that West Africa argues about lovingly."
+      },
+      {
+        "heading": "Festivals",
+        "text": "The Ọ̀ṣun-Òṣogbo festival each August in a sacred grove; the white-robed Eyo masquerade in Lagos."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Ìwà l'ẹwà: character is beauty."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Yoruba people",
+        "url": "https://en.wikipedia.org/wiki/Yoruba_people"
+      },
+      {
+        "label": "Wikipedia: Ifá",
+        "url": "https://en.wikipedia.org/wiki/Ifá"
+      },
+      {
+        "label": "Wikipedia: Gelede",
+        "url": "https://en.wikipedia.org/wiki/Gelede"
+      },
+      {
+        "label": "UNESCO World Heritage: Osun-Osogbo Sacred Grove",
+        "url": "https://whc.unesco.org/en/list/1118"
+      }
+    ]
+  },
+  {
+    "id": "mexico",
+    "type": "culture",
+    "title": "Mexico",
+    "kind": "a country",
+    "also": "Many peoples, one country",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Mexico"
+    ],
+    "lat": 19.4,
+    "lng": -99.1,
+    "period": "ancient",
+    "palette": [
+      "#A3214F",
+      "#FFF3E0",
+      "#F2A23A",
+      "#1F6F78",
+      "#3B2A2A"
+    ],
+    "summary": "A country of 68 recognised Indigenous languages, where Nahua, Maya, Zapotec, Mixtec and many other traditions meet Spanish and African heritage.",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Mexico"
+      },
+      {
+        "label": "Also known as",
+        "value": "Many peoples, one country"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Olmec, Maya, Teotihuacan and Zapotec civilisations came long before the Mexica founded Tenochtitlan in 1325. Spanish conquest followed in 1521, and the Revolution of 1910 to 1920 reshaped the nation's idea of itself."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Community fiestas for patron saints, markets that have run for centuries, and a close, unsentimental relationship with death."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Murals, Talavera pottery from Puebla and Tlaxcala, Otomí embroidery, and the fantastical painted alebrijes first made in Mexico City in the 1930s."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Mariachi, son jarocho from Veracruz, and regional dances gathered each July at Oaxaca's Guelaguetza."
+      },
+      {
+        "heading": "Food",
+        "text": "Built on the milpa of maize, beans and squash, and on nixtamalisation, cooking maize with lime to make masa."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "The pyramids of Teotihuacan, the Maya cities of the Yucatán, and colonial towns built over older foundations."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Día de Muertos on 1 and 2 November, when the dead are welcomed home."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Octavio Paz wrote that Mexicans jest with death and sleep with it; the culture treats remembrance as celebration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Culture of Mexico",
+        "url": "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+      },
+      {
+        "label": "Wikipedia: Mexican cuisine",
+        "url": "https://en.wikipedia.org/wiki/Mexican_cuisine"
+      },
+      {
+        "label": "Wikipedia: Alebrije",
+        "url": "https://en.wikipedia.org/wiki/Alebrije"
+      },
+      {
+        "label": "Wikipedia: Guelaguetza",
+        "url": "https://en.wikipedia.org/wiki/Guelaguetza"
+      }
+    ],
+    "image": "images/mexico-1.jpg",
+    "imageAlt": "Mexico",
+    "imageCredit": "Malkowo",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Sun_Front.jpg"
+  },
+  {
+    "id": "first-australians",
+    "type": "culture",
+    "title": "Aboriginal and Torres Strait Islander peoples",
+    "kind": "Indigenous peoples",
+    "also": "Hundreds of nations, one continent",
+    "regions": [
+      "Oceania"
+    ],
+    "places": [
+      "Australia"
+    ],
+    "lat": -24,
+    "lng": 134,
+    "period": "ancient",
+    "palette": [
+      "#6B3A22",
+      "#F4EADA",
+      "#D39A45",
+      "#2B2420"
+    ],
+    "summary": "The oldest continuous living cultures on Earth, kept for more than 60,000 years by hundreds of distinct nations, each with its own language, law and Country.",
+    "image": "images/first-australians-1.jpg",
+    "imageAlt": "Escarpment country in Kakadu National Park",
+    "imageCredit": "Tourism NT",
+    "imageLicense": "Attribution",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kakadu_2431.jpg",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Australia"
+      },
+      {
+        "label": "Also known as",
+        "value": "Hundreds of nations, one continent"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "More than 250 languages were spoken when British colonisation began in 1788. Dispossession followed, along with resistance and survival. In 1992 the High Court's Mabo decision, brought by Torres Strait Islander Eddie Mabo, overturned the fiction that the land had belonged to no one."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Country is more than land: it is kin, law and responsibility. Songlines carry knowledge of routes, water and stories across vast distances. Torres Strait Islanders, a Melanesian people, have their own distinct island culture."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Rock art reaching back tens of thousands of years, bark painting in Arnhem Land, and the Western Desert painting movement that began at Papunya in 1971."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "The yidaki (didgeridoo) comes from northern Australia, where in many communities it is played by men. Song and dance carry law and story."
+      },
+      {
+        "heading": "Food",
+        "text": "Bush foods such as wattleseed, finger lime, quandong and kangaroo, gathered with deep knowledge of season and fire."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "At Budj Bim, the Gunditjmara built eel traps and channels more than 6,600 years ago, one of the oldest aquaculture systems known."
+      },
+      {
+        "heading": "Festivals",
+        "text": "NAIDOC Week each July, and Garma in Arnhem Land each August."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Dadirri, described by Ngan'gikurunggurr elder Miriam-Rose Ungunmerr-Baumann, is deep, quiet listening."
+      }
+    ],
+    "note": "SOL does not reproduce Aboriginal or Torres Strait Islander designs, which belong to particular people and Country. Some knowledge is restricted. Uluru was closed to climbers in 2019 at the request of its Anangu owners. To buy art, look for galleries that follow the Indigenous Art Code.",
+    "sources": [
+      {
+        "label": "Wikipedia: Aboriginal Australians",
+        "url": "https://en.wikipedia.org/wiki/Aboriginal_Australians"
+      },
+      {
+        "label": "Wikipedia: Torres Strait Islanders",
+        "url": "https://en.wikipedia.org/wiki/Torres_Strait_Islanders"
+      },
+      {
+        "label": "Wikipedia: Budj Bim Cultural Landscape",
+        "url": "https://en.wikipedia.org/wiki/Budj_Bim_Cultural_Landscape"
+      },
+      {
+        "label": "Indigenous Art Code",
+        "url": "https://indigenousartcode.org"
+      }
+    ]
+  },
+  {
+    "id": "maori",
+    "type": "culture",
+    "title": "Māori people",
+    "kind": "an Indigenous people",
+    "also": "Tangata whenua of Aotearoa",
+    "regions": [
+      "Oceania"
+    ],
+    "places": [
+      "New Zealand"
+    ],
+    "lat": -39,
+    "lng": 175.8,
+    "period": "medieval",
+    "palette": [
+      "#1E1B18",
+      "#F2EADC",
+      "#A8322A",
+      "#D9CDB8"
+    ],
+    "summary": "The Indigenous people of Aotearoa New Zealand, descendants of Polynesian voyagers who navigated by stars, swells and birds.",
+    "image": "images/maori-1.jpg",
+    "imageAlt": "A marae, a Māori meeting ground",
+    "imageCredit": "Michel-georges bernard",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Marae,_Raiatea_2.jpg",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "New Zealand"
+      },
+      {
+        "label": "Also known as",
+        "value": "Tangata whenua of Aotearoa"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Ancestors arrived from East Polynesia by waka around 1250 to 1300 CE. Te Tiriti o Waitangi was signed in 1840; its promises were widely broken, and their redress continues. Te reo Māori became an official language in 1987."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Life centres on the marae. Whakapapa, genealogy, links people to ancestors, land and one another; manaakitanga is the duty of care to guests."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Whakairo (carving), tukutuku lattice panels and raranga (weaving) with harakeke flax. Tā moko, the facial and body tattoo, is sacred and personal."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Haka take many forms, for welcome, grief and challenge; waiata are sung; taonga pūoro, traditional instruments, have been revived."
+      },
+      {
+        "heading": "Food",
+        "text": "The hāngī, food cooked slowly in an earth oven over heated stones."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "The wharenui, the meeting house, is an ancestor: the ridgepole is the backbone, the rafters the ribs."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Matariki, the Māori New Year, has been a public holiday since 2022."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "Kaitiakitanga, guardianship of the natural world. In 2017 the Whanganui River became a legal person."
+      }
+    ],
+    "note": "Tā moko designs carry whakapapa and are not decoration to copy. SOL uses no Māori design motifs.",
+    "sources": [
+      {
+        "label": "Wikipedia: Māori people",
+        "url": "https://en.wikipedia.org/wiki/Māori_people"
+      },
+      {
+        "label": "Wikipedia: Treaty of Waitangi",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+      },
+      {
+        "label": "Wikipedia: Māori art",
+        "url": "https://en.wikipedia.org/wiki/Māori_art"
+      }
+    ]
+  },
+  {
+    "id": "georgia",
+    "type": "culture",
+    "title": "Georgia",
+    "kind": "a country",
+    "also": "Sakartvelo",
+    "regions": [
+      "Europe",
+      "West & Central Asia"
+    ],
+    "places": [
+      "Georgia"
+    ],
+    "lat": 42,
+    "lng": 43.5,
+    "period": "ancient",
+    "palette": [
+      "#5A1E2B",
+      "#F2EADF",
+      "#B9965B",
+      "#3D4A3A"
+    ],
+    "summary": "A small mountain country of the Caucasus with its own alphabet, its own polyphony, and the oldest known evidence of winemaking.",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Georgia"
+      },
+      {
+        "label": "Also known as",
+        "value": "Sakartvelo"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Traces of wine about 8,000 years old have been found in clay jars south of Tbilisi. Christianity became the state religion in the fourth century, and the twelfth-century reign of Queen Tamar is remembered as a golden age, when Shota Rustaveli wrote The Knight in the Panther's Skin."
+      },
+      {
+        "heading": "Traditions",
+        "text": "The supra, a feast led by a tamada (toastmaster), moves through a sequence of toasts to peace, the dead, parents and friendship. Georgia's three scripts are recognised by UNESCO."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Cloisonné enamel, carved stone churches, and the naive paintings of Niko Pirosmani."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Three-part polyphonic singing, and dances that are fast, proud and precise."
+      },
+      {
+        "heading": "Food",
+        "text": "Khachapuri, khinkali dumplings, walnut sauces and churchkhela, strings of nuts dipped in grape must."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "The stone defensive towers of Svaneti and monasteries such as Gelati."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Rtveli, the grape harvest, each autumn; Tbilisoba in October."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "A proverb says a guest is a gift from God, and hospitality is taken accordingly seriously."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Culture of Georgia (country)",
+        "url": "https://en.wikipedia.org/wiki/Culture_of_Georgia_(country)"
+      },
+      {
+        "label": "Wikipedia: Supra (feast)",
+        "url": "https://en.wikipedia.org/wiki/Supra_(feast)"
+      },
+      {
+        "label": "Wikipedia: Georgian scripts",
+        "url": "https://en.wikipedia.org/wiki/Georgian_scripts"
+      },
+      {
+        "label": "Wikipedia: Svaneti",
+        "url": "https://en.wikipedia.org/wiki/Svaneti"
+      }
+    ],
+    "image": "images/georgia-1.jpg",
+    "imageAlt": "Georgia",
+    "imageCredit": "Florian Pinel",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Ushguli_Svaneti_Georgia.JPG"
+  },
+  {
+    "id": "amazigh",
+    "type": "culture",
+    "title": "Amazigh peoples",
+    "kind": "Indigenous peoples",
+    "also": "Imazighen",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt (Siwa)",
+      "Mali",
+      "Niger",
+      "Mauritania"
+    ],
+    "lat": 31.1,
+    "lng": -7.9,
+    "period": "ancient",
+    "palette": [
+      "#2F3E58",
+      "#F3EADA",
+      "#D9A23B",
+      "#9C3B2A"
+    ],
+    "summary": "The Indigenous peoples of North Africa, from the Atlas mountains to the Tuareg of the Sahara, whose languages and calendar long predate the region's borders.",
+    "facts": [
+      {
+        "label": "Rooted in",
+        "value": "Morocco, Algeria, Tunisia, Libya, Egypt (Siwa), Mali, Niger, Mauritania"
+      },
+      {
+        "label": "Also known as",
+        "value": "Imazighen"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Amazigh kingdoms such as Numidia were powers of the ancient Mediterranean. Tamazight, long marginalised, became an official language in Morocco in 2011 and in Algeria in 2016."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Tifinagh, a script with ancient roots, has been revived for modern use. Tiwizi, collective work for a neighbour's harvest or house, binds villages."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Women's carpet and textile weaving, silver jewellery including the Tuareg cross of Agadez, pottery and henna."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Ahidus and ahwash, circle dances with drums and call-and-response singing; the imzad of the Tuareg; desert blues."
+      },
+      {
+        "heading": "Food",
+        "text": "Couscous, recognised by UNESCO as shared heritage of the Maghreb; tagines; argan oil from southwest Morocco."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "Earthen ksour and kasbahs such as Aït Benhaddou, and fortified hilltop granaries called agadir."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Yennayer, the Amazigh new year in mid-January, now a national holiday in Algeria and Morocco."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "The name Amazigh is often translated as free person."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Berbers",
+        "url": "https://en.wikipedia.org/wiki/Berbers"
+      },
+      {
+        "label": "Wikipedia: Tifinagh",
+        "url": "https://en.wikipedia.org/wiki/Tifinagh"
+      },
+      {
+        "label": "Wikipedia: Couscous",
+        "url": "https://en.wikipedia.org/wiki/Couscous"
+      },
+      {
+        "label": "Wikipedia: Yennayer",
+        "url": "https://en.wikipedia.org/wiki/Yennayer"
+      }
+    ],
+    "image": "images/amazigh-1.jpg",
+    "imageAlt": "Amazigh peoples",
+    "imageCredit": "jjmusgrove from Glen Allen, VA, United States",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Ait_Ben_Haddou_%2816112394620%29.jpg"
+  },
+  {
+    "id": "tamil",
+    "type": "culture",
+    "title": "Tamil people",
+    "local": "தமிழ்",
+    "kind": "a people and their language",
+    "also": "Tamizhar, speakers of one of the world's oldest living classical languages",
+    "regions": [
+      "South Asia",
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "India (Tamil Nadu, Puducherry)",
+      "Sri Lanka",
+      "Singapore",
+      "Malaysia",
+      "and a worldwide diaspora"
+    ],
+    "lat": 10.79,
+    "lng": 78.7,
+    "period": "ancient",
+    "palette": [
+      "#5A1F1A",
+      "#F5EAD6",
+      "#D99A2B",
+      "#2E5D4A"
+    ],
+    "summary": "A people whose language has a literature reaching back two thousand years, and whose temples, music, dance, food and daily rituals form one of the great living cultures of the world.",
+    "image": "images/tamil-1.jpg",
+    "imageAlt": "Tamil",
+    "imageCredit": "Original: Rainer Halama Derivative work: UnpetitproleX",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg",
+    "facts": [
+      {
+        "label": "Language",
+        "value": "Tamil, a Dravidian language; classical status since 2004"
+      },
+      {
+        "label": "Oldest literature",
+        "value": "Sangam poetry, about 300 BCE to 300 CE"
+      },
+      {
+        "label": "Rooted in",
+        "value": "Tamil Nadu, Puducherry and northern and eastern Sri Lanka"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History",
+        "text": "Tamil poetry of the Sangam age, roughly 300 BCE to 300 CE, is among the oldest literature in any living language. The Chera, Chola and Pandya kingdoms, and later the Pallavas, ruled the south; the Cholas built the great Brihadisvara Temple at Thanjavur, completed in 1010, and carried Tamil culture across the sea to Southeast Asia. India declared Tamil a classical language in 2004."
+      },
+      {
+        "heading": "Traditions",
+        "text": "Kolam drawn at the threshold each dawn, jasmine in the hair, meals on banana leaves and the month of Margazhi given to music and devotion. Tamil Nadu itself holds distinct regions: Tondai Nadu in the north, Chola Nadu in the Kaveri delta, Pandya Nadu in the south, Kongu Nadu in the west, and Chettinad and the Nilgiris with their own ways of life."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "Gold-leaf Tanjore painting, lost-wax bronzes from Swamimalai, Kanchipuram silk, Athangudi tiles and Toda embroidery."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Carnatic music, Bharatanatyam, the nadaswaram and thavil at every auspicious moment, and the all-night village theatre of Therukoothu."
+      },
+      {
+        "heading": "Food",
+        "text": "Rice, sambar and rasam, crisp dosai and soft idli, the fiery cooking of Chettinad, Madurai's jigarthanda, and filter coffee poured between tumbler and davara."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "Towering gopurams such as Madurai's, the Great Living Chola Temples (World Heritage, 1987), the shore temples of Mamallapuram and the merchant mansions of Chettinad."
+      },
+      {
+        "heading": "Festivals",
+        "text": "Pongal at the harvest in January, Karthigai Deepam with its lamps, and Thyagaraja Aradhana on the Kaveri bank."
+      },
+      {
+        "heading": "Ways of seeing",
+        "text": "The Thirukkural, 1,330 couplets attributed to Thiruvalluvar, sets out an ethics of virtue, wealth and love that is still quoted in daily life."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Tamils",
+        "url": "https://en.wikipedia.org/wiki/Tamils"
+      },
+      {
+        "label": "Wikipedia: Sangam literature",
+        "url": "https://en.wikipedia.org/wiki/Sangam_literature"
+      },
+      {
+        "label": "UNESCO World Heritage: Great Living Chola Temples",
+        "url": "https://whc.unesco.org/en/list/250"
+      }
+    ]
+  }
+]

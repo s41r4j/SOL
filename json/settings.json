@@ -1,0 +1,60 @@
+{
+  "name": "SOL",
+  "fullName": "Salt of Life",
+  "tagline": "A world to experience. A life to live.",
+  "statement": "You have one life, but an entire world to experience. SOL is a slowly growing atlas of the cultures, arts, places and small human acts that make that life worth living.",
+  "closing": "The aim is not to finish a list before we die. It is to discover more reasons to live.",
+  "beliefsIntro": "The ideas the whole atlas is built on, each with something from these pages that shows it.",
+  "home": {
+    "leadExperience": "dark-sky",
+    "experiences": [
+      "handwritten-letter",
+      "elders-stories",
+      "northern-lights",
+      "plant-a-tree",
+      "taste-at-origin"
+    ]
+  },
+  "lifetime": {
+    "intro": "What I have lived so far, in my own photographs and words, beside what is still ahead. No scores and no streaks: a quiet record of a life being experienced.",
+    "ahead": [
+      "northern-lights",
+      "total-eclipse",
+      "long-walk",
+      "dark-sky",
+      "theyyam",
+      "hanami",
+      "machu-picchu",
+      "tea-ceremony"
+    ],
+    "footnote": "Entries marked demo are placeholders that show how this page will look. Add your own in json/lived.json, and remove the json/demo.json line from json/sol.json to hide the demos."
+  },
+  "about": {
+    "lede": "SOL, Salt of Life, is a digital atlas of what makes human existence beautiful and worth experiencing.",
+    "sections": [
+      {
+        "heading": "The idea",
+        "text": "The world is richer than any one life can hold. SOL gathers cultures, arts, music, food, places, festivals, philosophies and experiences, and presents them the way a museum would: with context, care and credit.\n\nMany of the most meaningful experiences need no wealth or travel: a letter, a tree, a sunrise, an hour with an elder."
+      },
+      {
+        "heading": "Two photographs",
+        "text": "Every entry has room for two photographs. The first shows the tradition itself and is credited to its photographer. The second is mine, added only once I have lived it."
+      },
+      {
+        "heading": "How it is made",
+        "text": "Every entry lists its sources. Legends are marked as legends and set beside what the record shows. Cultures are placed where they are rooted, not boxed by modern borders. Where a community has asked that its designs or knowledge not be reproduced, SOL respects that."
+      },
+      {
+        "heading": "What SOL is not",
+        "text": "Not a booking platform, a tourism blog, a social network, a habit tracker, a luxury lifestyle site, a competitive bucket list or a content farm."
+      }
+    ]
+  },
+  "music": {
+    "src": "music/sol-ambient.mp3",
+    "title": "Salt of Life, an ambient piano piece",
+    "loopSeconds": 185.806463,
+    "volume": 0.32,
+    "on": true
+  }
+}

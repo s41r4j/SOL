@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ancient",
+    "label": "Ancient, before 500 CE"
+  },
+  {
+    "id": "medieval",
+    "label": "Medieval, 500 to 1500"
+  },
+  {
+    "id": "early-modern",
+    "label": "Early modern, 1500 to 1800"
+  },
+  {
+    "id": "modern",
+    "label": "Modern, 1800 to today"
+  },
+  {
+    "id": "timeless",
+    "label": "Timeless"
+  }
+]

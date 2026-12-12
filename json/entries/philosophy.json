@@ -1,0 +1,332 @@
+[
+  {
+    "id": "stoicism",
+    "type": "philosophy",
+    "title": "Stoicism",
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "Greece",
+      "Italy"
+    ],
+    "lat": 37.98,
+    "lng": 23.72,
+    "period": "ancient",
+    "summary": "Founded by Zeno of Citium in Athens around 300 BCE and named after the Stoa Poikile, the painted porch where he taught.",
+    "image": "images/stoicism-1.jpg",
+    "imageAlt": "Stoicism",
+    "imageCredit": "A.Savin",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_22_View_from_Acropolis_Hill_-_Museum_of_Ancient_Agora.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "About 300 BCE"
+      },
+      {
+        "label": "Founder",
+        "value": "Zeno of Citium"
+      },
+      {
+        "label": "Famous teachers",
+        "value": "Seneca, Epictetus, Marcus Aurelius"
+      }
+    ],
+    "story": "Focus on what is in your control, your judgements and actions, and accept the rest. Epictetus, a former slave, and the emperor Marcus Aurelius both taught it.",
+    "sections": [
+      {
+        "heading": "In practice",
+        "text": "Memento mori, remember you will die, as a reason to live well now."
+      },
+      {
+        "heading": "Try it",
+        "text": "Read Marcus Aurelius's Meditations, notes he wrote for himself, a few lines a day."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Stoicism",
+        "url": "https://en.wikipedia.org/wiki/Stoicism"
+      },
+      {
+        "label": "Wikipedia: Meditations",
+        "url": "https://en.wikipedia.org/wiki/Meditations"
+      }
+    ]
+  },
+  {
+    "id": "ikigai",
+    "type": "philosophy",
+    "title": "Ikigai",
+    "culture": "japan",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 26.33,
+    "lng": 127.8,
+    "period": "modern",
+    "summary": "A Japanese word for what makes life worth living.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "An everyday Japanese word for centuries"
+      },
+      {
+        "label": "Key figure",
+        "value": "Psychiatrist Mieko Kamiya, whose book On Ikigai appeared in 1966"
+      }
+    ],
+    "story": "The psychiatrist Mieko Kamiya wrote a classic book about it in 1966.\n\nIn Japanese use, ikigai can be small: a morning walk, a grandchild, a garden. It need not be a career.",
+    "sections": [
+      {
+        "heading": "In practice",
+        "text": "Joy in daily things, and a sense of being needed."
+      },
+      {
+        "heading": "Try it",
+        "text": "Ask yourself what you look forward to on an ordinary morning."
+      }
+    ],
+    "folklore": {
+      "told": "Ikigai is often shown as a Venn diagram of passion, mission, profession and vocation.",
+      "record": "That diagram was combined with the word in a 2014 blog post by Marc Winn. It is a Western addition, not the Japanese concept."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Ikigai",
+        "url": "https://en.wikipedia.org/wiki/Ikigai"
+      }
+    ],
+    "image": "images/ikigai-1.jpg",
+    "imageAlt": "Ikigai",
+    "imageCredit": "U.S. Air Force photo by Airman 1st Class Zachary Kee",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Japanese_potter.JPG"
+  },
+  {
+    "id": "ubuntu",
+    "type": "philosophy",
+    "title": "Ubuntu",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "South Africa",
+      "and across Southern Africa"
+    ],
+    "lat": -29,
+    "lng": 26,
+    "period": "timeless",
+    "summary": "A Nguni Bantu idea, summed up in the Zulu saying umuntu ngumuntu ngabantu: a person is a person through other people.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient, in Nguni Bantu languages"
+      },
+      {
+        "label": "Key figures",
+        "value": "Desmond Tutu and Nelson Mandela carried it worldwide"
+      },
+      {
+        "label": "Origin",
+        "value": "Southern Africa"
+      }
+    ],
+    "story": "Similar ideas include botho in Sotho and Tswana.\n\nDesmond Tutu drew on ubuntu during South Africa's Truth and Reconciliation Commission.",
+    "sections": [
+      {
+        "heading": "In practice",
+        "text": "Humanity as something we make together, through generosity and mutual recognition."
+      },
+      {
+        "heading": "Try it",
+        "text": "Practise it locally: greet, share, and notice who has been left out."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ubuntu philosophy",
+        "url": "https://en.wikipedia.org/wiki/Ubuntu_philosophy"
+      }
+    ],
+    "image": "images/ubuntu-1.jpg",
+    "imageAlt": "Ubuntu",
+    "imageCredit": "Namibaxab",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:The_Baobab_Tree.jpg"
+  },
+  {
+    "id": "wabi-sabi",
+    "type": "philosophy",
+    "title": "Wabi-sabi",
+    "culture": "japan",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 34.99,
+    "lng": 135.76,
+    "period": "early-modern",
+    "summary": "An aesthetic rooted in Zen and the tea ceremony.",
+    "image": "images/wabi-sabi-1.jpg",
+    "imageAlt": "Wabi-sabi",
+    "imageCredit": "663highland",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:250201_Ryoan-ji_Kyoto_Japan06s3.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "15th and 16th century tea culture"
+      },
+      {
+        "label": "Key figures",
+        "value": "Tea masters Murata Jukō and Sen no Rikyū"
+      },
+      {
+        "label": "Origin",
+        "value": "Japan"
+      }
+    ],
+    "story": "Wabi suggests rustic simplicity; sabi, the patina of age. The tea master Sen no Rikyū (1522 to 1591) shaped it.\n\nIt finds beauty in the impermanent, imperfect and incomplete.",
+    "sections": [
+      {
+        "heading": "In practice",
+        "text": "Asymmetric tea bowls, moss on stone, weathered wood."
+      },
+      {
+        "heading": "Try it",
+        "text": "Keep and use something old instead of replacing it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Wabi-sabi",
+        "url": "https://en.wikipedia.org/wiki/Wabi-sabi"
+      },
+      {
+        "label": "Wikipedia: Sen no Rikyū",
+        "url": "https://en.wikipedia.org/wiki/Sen_no_Rikyū"
+      }
+    ]
+  },
+  {
+    "id": "sumak-kawsay",
+    "type": "philosophy",
+    "title": "Sumak kawsay",
+    "culture": "andean",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Ecuador",
+      "Bolivia",
+      "Peru"
+    ],
+    "lat": -0.22,
+    "lng": -78.51,
+    "period": "timeless",
+    "summary": "A Quechua phrase usually translated as good living: a life in balance with community and nature, rather than endless accumulation.",
+    "image": "images/sumak-kawsay-1.jpg",
+    "imageAlt": "Sumak kawsay",
+    "imageCredit": "Dick Culbert from Gibsons, B.C., Canada",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Chimborazo,_aspecto_norte,_Ecuador._(26354503702).jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient Andean thought"
+      },
+      {
+        "label": "In law",
+        "value": "Ecuador's constitution, 2008; Bolivia's, 2009"
+      },
+      {
+        "label": "Origin",
+        "value": "Quechua communities of the Andes"
+      }
+    ],
+    "story": "It entered Ecuador's 2008 constitution, which also recognised rights of nature; Bolivia adopted the Aymara counterpart, suma qamaña.",
+    "sections": [
+      {
+        "heading": "In practice",
+        "text": "Reciprocity, enough rather than more, the earth as a relative."
+      },
+      {
+        "heading": "Try it",
+        "text": "Consider what enough would look like in your own life."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Sumak kawsay",
+        "url": "https://en.wikipedia.org/wiki/Sumak_kawsay"
+      }
+    ]
+  },
+  {
+    "id": "wu-wei",
+    "type": "philosophy",
+    "title": "Wu wei",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "China"
+    ],
+    "lat": 34.6,
+    "lng": 112.4,
+    "period": "ancient",
+    "summary": "A Daoist idea from the Daodejing and the Zhuangzi, often translated as effortless action.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "4th century BCE"
+      },
+      {
+        "label": "Key texts",
+        "value": "The Daodejing (attributed to Laozi) and the Zhuangzi"
+      },
+      {
+        "label": "Origin",
+        "value": "China"
+      }
+    ],
+    "story": "Acting in harmony with the way of things, like water finding its course, instead of forcing.",
+    "sections": [
+      {
+        "heading": "In practice",
+        "text": "In the Zhuangzi, Cook Ding carves an ox so skilfully that his knife never dulls: he follows the natural joints."
+      },
+      {
+        "heading": "Try it",
+        "text": "Notice where you are forcing something that would go better if you followed its grain."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Wu wei",
+        "url": "https://en.wikipedia.org/wiki/Wu_wei"
+      },
+      {
+        "label": "Wikipedia: Zhuangzi (book)",
+        "url": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"
+      }
+    ],
+    "image": "images/wu-wei-1.jpg",
+    "imageAlt": "Wu wei",
+    "imageCredit": "Dcrjsr",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Li_River_8_hills_in_mist_near_Guilin.jpg"
+  }
+]

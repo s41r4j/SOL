@@ -1,0 +1,624 @@
+[
+  {
+    "id": "persepolis",
+    "type": "arch",
+    "title": "Persepolis",
+    "culture": "persian",
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Iran"
+    ],
+    "lat": 29.93,
+    "lng": 52.89,
+    "period": "ancient",
+    "summary": "The ceremonial capital of the Achaemenid Empire, begun by Darius I around 518 BCE and burned by Alexander's army in 330 BCE.",
+    "image": "images/persepolis-1.jpg",
+    "imageAlt": "Persepolis",
+    "imageCredit": "Laurens R. Krol",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "About 518 BCE"
+      },
+      {
+        "label": "Founder",
+        "value": "Darius I"
+      },
+      {
+        "label": "Ended",
+        "value": "Burned by Alexander's army, 330 BCE"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1979"
+      }
+    ],
+    "story": "Stone reliefs on the Apadana staircase show delegations from across the empire bringing gifts, a portrait of a world of many peoples.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Column capitals carved as twin bulls, processions of figures in profile, the great terrace against the mountain."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Near Shiraz, best visited in spring or autumn and early in the day. Pair it with the tombs at Naqsh-e Rostam."
+      }
+    ],
+    "folklore": {
+      "told": "It is often said that Persepolis was built for Nowruz receptions.",
+      "record": "This is a plausible hypothesis, but no inscription confirms which ceremonies were held there."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Persepolis",
+        "url": "https://en.wikipedia.org/wiki/Persepolis"
+      },
+      {
+        "label": "UNESCO World Heritage: Persepolis",
+        "url": "https://whc.unesco.org/en/list/114"
+      }
+    ]
+  },
+  {
+    "id": "machu-picchu",
+    "type": "arch",
+    "title": "Machu Picchu",
+    "culture": "andean",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Peru"
+    ],
+    "lat": -13.16,
+    "lng": -72.54,
+    "period": "medieval",
+    "summary": "An Inca estate built around 1450, probably for the ruler Pachacuti, on a ridge above the Urubamba river.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "About 1450"
+      },
+      {
+        "label": "Founder",
+        "value": "Probably the Inca ruler Pachacuti"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1983"
+      }
+    ],
+    "story": "Its terraces, temples and water channels fit the mountain so closely that architecture and landscape seem one.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Fine ashlar walls at the Temple of the Sun, the Intihuatana stone, agricultural terraces stepping down the slope."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Entry is by timed ticket with daily limits; the classic Inca Trail needs a permit and closes each February for maintenance."
+      }
+    ],
+    "folklore": {
+      "told": "Machu Picchu is often called a lost city discovered in 1911.",
+      "record": "Local farmers knew it and lived nearby. Hiram Bingham's 1911 visit brought it to international attention."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      {
+        "label": "UNESCO World Heritage: Historic Sanctuary of Machu Picchu",
+        "url": "https://whc.unesco.org/en/list/274"
+      }
+    ],
+    "image": "images/machu-picchu-1.jpg",
+    "imageAlt": "Machu Picchu",
+    "imageCredit": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG"
+  },
+  {
+    "id": "djenne",
+    "type": "arch",
+    "title": "The Great Mosque of Djenné",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Mali"
+    ],
+    "lat": 13.91,
+    "lng": -4.55,
+    "period": "medieval",
+    "summary": "The present building dates from 1907, on the site of a mosque first built in the thirteenth century.",
+    "image": "images/djenne-1.jpg",
+    "imageAlt": "The Great Mosque of Djenné",
+    "imageCredit": "Ruud Zwart",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "First mosque in the 13th century; present building 1907"
+      },
+      {
+        "label": "Builders",
+        "value": "Djenné's masons' guild, led by Ismaila Traoré"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1988"
+      }
+    ],
+    "story": "It is the largest mud-brick building in the world.\n\nEvery year the whole town takes part in the crépissage, replastering the walls with fresh mud before the rains: a monument kept alive by festival.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Rodier palm-wood beams projecting from the walls, used as scaffolding; three great towers crowned with ostrich-egg finials."
+      },
+      {
+        "heading": "How to visit",
+        "text": "The Old Towns of Djenné are on UNESCO's List in Danger. Check travel advice before considering a visit; documentaries record the crépissage."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Great Mosque of Djenné",
+        "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenné"
+      },
+      {
+        "label": "UNESCO World Heritage: Old Towns of Djenné",
+        "url": "https://whc.unesco.org/en/list/116"
+      }
+    ]
+  },
+  {
+    "id": "angkor",
+    "type": "arch",
+    "title": "Angkor",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Cambodia"
+    ],
+    "lat": 13.41,
+    "lng": 103.87,
+    "period": "medieval",
+    "summary": "The capital of the Khmer Empire from the ninth to the fifteenth century.",
+    "image": "images/angkor-1.jpg",
+    "imageAlt": "Angkor",
+    "imageCredit": "Bjørn Christian Tørrissen",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Khmer capital from the 9th century; Angkor Wat in the early 12th"
+      },
+      {
+        "label": "Founder",
+        "value": "Angkor Wat: King Suryavarman II"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1992"
+      }
+    ],
+    "story": "Angkor Wat was built in the early twelfth century under Suryavarman II, dedicated to Vishnu, and later became Buddhist.\n\nA city sustained by a vast system of reservoirs and canals; Angkor Wat remains a living place of worship.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Towers shaped like lotus buds, kilometres of bas-relief, faces at the Bayon, trees growing through Ta Prohm."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Siem Reap is the base. Go at dawn, take several days, and dress respectfully in active temples."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      {
+        "label": "UNESCO World Heritage: Angkor",
+        "url": "https://whc.unesco.org/en/list/668"
+      }
+    ]
+  },
+  {
+    "id": "petra",
+    "type": "arch",
+    "title": "Petra",
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Jordan"
+    ],
+    "lat": 30.33,
+    "lng": 35.44,
+    "period": "ancient",
+    "summary": "The capital of the Nabataeans, carved into rose-coloured sandstone and prosperous from the incense trade around the first century CE.",
+    "image": "images/petra-1.jpg",
+    "imageAlt": "Petra",
+    "imageCredit": "Azurfrog",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Nabataean capital by the 1st century BCE"
+      },
+      {
+        "label": "Builders",
+        "value": "The Nabataeans"
+      },
+      {
+        "label": "First European account",
+        "value": "Johann Ludwig Burckhardt, 1812"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1985"
+      }
+    ],
+    "story": "A desert city that thrived through ingenious water management: cisterns, dams and channels.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "The narrow Siq gorge opening onto Al-Khazneh, the Treasury; the Monastery above a long stair."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Walk early, take two days if you can, and hire local Bdoul guides, whose families lived in Petra's caves until 1985."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      {
+        "label": "UNESCO World Heritage: Petra",
+        "url": "https://whc.unesco.org/en/list/326"
+      }
+    ]
+  },
+  {
+    "id": "great-zimbabwe",
+    "type": "arch",
+    "title": "Great Zimbabwe",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Zimbabwe"
+    ],
+    "lat": -20.27,
+    "lng": 30.93,
+    "period": "medieval",
+    "summary": "A stone city built from the eleventh to the fifteenth century by ancestors of the Shona people, a centre of trade reaching the Indian Ocean.",
+    "image": "images/great-zimbabwe-1.jpg",
+    "imageAlt": "Great Zimbabwe",
+    "imageCredit": "Andrew Moore from Johannesburg, South Africa",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "11th century; at its height in the 13th to 15th"
+      },
+      {
+        "label": "Builders",
+        "value": "Ancestors of the Shona people"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1986"
+      }
+    ],
+    "story": "The Great Enclosure is often described as the largest ancient structure south of the Sahara. The country took its name from the site.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Curving dry-stone walls without mortar, chevron patterns, a conical tower; carved soapstone birds, now a national emblem."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Near Masvingo, with a site museum holding the soapstone birds. Spring (August to October) is dry and pleasant."
+      }
+    ],
+    "folklore": {
+      "told": "Colonial-era writers claimed Great Zimbabwe was built by Phoenicians or other outsiders.",
+      "record": "Archaeology established long ago that it was built by Africans, ancestors of the Shona. The myth served colonial politics."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Great Zimbabwe",
+        "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+      },
+      {
+        "label": "UNESCO World Heritage: Great Zimbabwe National Monument",
+        "url": "https://whc.unesco.org/en/list/364"
+      }
+    ]
+  },
+  {
+    "id": "timbuktu-manuscripts",
+    "type": "arch",
+    "title": "The manuscripts of Timbuktu",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Mali"
+    ],
+    "lat": 16.77,
+    "lng": -3,
+    "period": "medieval",
+    "summary": "Hundreds of thousands of manuscripts, many kept in family libraries, on astronomy, medicine, law, mathematics and poetry, from Timbuktu's centuries as a centre of learning.",
+    "image": "images/timbuktu-manuscripts-1.jpg",
+    "imageAlt": "The manuscripts of Timbuktu",
+    "imageCredit": "Elias Altmimi",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Timbuktu-manuscripts-astronomy-mathematics.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Heyday of learning, 13th to 16th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Timbuktu, Mali"
+      },
+      {
+        "label": "Saved by",
+        "value": "Librarians and families led by Abdel Kader Haidara, 2012 to 2013"
+      }
+    ],
+    "story": "In 2012 and 2013, librarians and families smuggled hundreds of thousands of manuscripts to Bamako to save them from destruction.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Arabic and Ajami scripts in black and red ink, leather bindings, marginal notes by generations of readers."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Digitisation projects make many manuscripts viewable online; the mosques of Timbuktu are on UNESCO's List in Danger."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Timbuktu manuscripts",
+        "url": "https://en.wikipedia.org/wiki/Timbuktu_manuscripts"
+      },
+      {
+        "label": "UNESCO World Heritage: Timbuktu",
+        "url": "https://whc.unesco.org/en/list/119"
+      }
+    ]
+  },
+  {
+    "id": "ise",
+    "type": "arch",
+    "title": "The Grand Shrine at Ise",
+    "culture": "japan",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 34.45,
+    "lng": 136.72,
+    "period": "ancient",
+    "summary": "Japan's most sacred Shinto shrine, dedicated to the sun goddess Amaterasu.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Rebuilding cycle since 690 CE"
+      },
+      {
+        "label": "Dedicated to",
+        "value": "Amaterasu, the sun goddess"
+      },
+      {
+        "label": "Next rebuilding",
+        "value": "2033"
+      }
+    ],
+    "story": "The main halls are rebuilt every twenty years in the Shikinen Sengū, a practice dating to the seventh century. The 62nd rebuilding took place in 2013; the next is due in 2033. The building is new; the knowledge is ancient.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Unpainted cypress, thatched roofs, an empty site beside each hall waiting for the next rebuilding."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Open to visitors; the inner sanctuaries are seen only from outside. The forest approach is part of the experience."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ise Grand Shrine",
+        "url": "https://en.wikipedia.org/wiki/Ise_Grand_Shrine"
+      }
+    ],
+    "image": "images/ise-1.jpg",
+    "imageAlt": "The Grand Shrine at Ise",
+    "imageCredit": "N yotarou",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg"
+  },
+  {
+    "id": "budj-bim",
+    "type": "arch",
+    "title": "Budj Bim",
+    "culture": "first-australians",
+    "regions": [
+      "Oceania"
+    ],
+    "places": [
+      "Australia (Victoria)"
+    ],
+    "lat": -38.08,
+    "lng": 141.92,
+    "period": "ancient",
+    "summary": "In the lava flows of western Victoria, the Gunditjmara built channels, weirs and ponds to trap and keep kooyang, short-finned eels, more than 6,600 years ago.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "At least 6,600 years ago"
+      },
+      {
+        "label": "Builders",
+        "value": "The Gunditjmara people"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 2019"
+      }
+    ],
+    "story": "One of the oldest aquaculture systems known, and evidence of settled life that overturns the old myth of a continent of wanderers. A World Heritage site since 2019.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Stone-lined channels, the bases of stone houses, the volcano Budj Bim on the horizon."
+      },
+      {
+        "heading": "How to visit",
+        "text": "Guided tours led by Gunditjmara people start at Tae Rak (Lake Condah)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Budj Bim Cultural Landscape",
+        "url": "https://en.wikipedia.org/wiki/Budj_Bim_Cultural_Landscape"
+      }
+    ],
+    "image": "images/budj-bim-1.jpg",
+    "imageAlt": "Budj Bim",
+    "imageCredit": "Dhx1",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Budj_Bim_%E2%80%90_Mt_Eccles_National_Park%2C_Victoria%2C_Australia_28.jpg"
+  },
+  {
+    "id": "meenakshi-temple",
+    "type": "arch",
+    "title": "Meenakshi Temple",
+    "local": "மீனாட்சி அம்மன் கோயில்",
+    "culture": "tamil",
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 9.9195,
+    "lng": 78.1193,
+    "period": "medieval",
+    "summary": "Fourteen gateway towers covered in thousands of painted figures.",
+    "image": "images/meenakshi-temple-1.jpg",
+    "imageAlt": "Meenakshi Temple",
+    "imageCredit": "Kumar Appaiah",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Madurai_Meenakshi_temple_2.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Madurai, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Pandya Nadu, south Tamil Nadu, around Madurai, Tirunelveli and Ramanathapuram"
+      },
+      {
+        "label": "Began",
+        "value": "An ancient shrine; rebuilt from the 16th century"
+      },
+      {
+        "label": "Builders",
+        "value": "The Nayak rulers, above all Thirumalai Nayak (1623 to 1659)"
+      },
+      {
+        "label": "Where",
+        "value": "Madurai"
+      }
+    ],
+    "story": "The Meenakshi Temple at the heart of Madurai is dedicated to the goddess Meenakshi and her consort Sundareswarar. A shrine stood here in ancient times, but most of what we see was built from the 16th century under the Nayak rulers, especially Thirumalai Nayak.\n\nFourteen gopurams, gateway towers, rise above the city, covered in thousands of brightly painted figures of gods, demons and animals. Inside are pillared halls, including the Hall of a Thousand Pillars, and the sacred Golden Lotus Tank. The temple is the centre of Madurai's life and festivals.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+      }
+    ]
+  },
+  {
+    "id": "chettinad-mansions",
+    "type": "arch",
+    "title": "Chettinad mansions",
+    "culture": "tamil",
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.1726,
+    "lng": 78.7778,
+    "period": "modern",
+    "summary": "Courtyard mansions of Burma teak pillars, Italian marble and local handmade tiles.",
+    "image": "images/chettinad-mansions-1.jpg",
+    "imageAlt": "Chettinad mansions",
+    "imageCredit": "Karthick jack",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:The_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Kanadukathan and Karaikudi, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chettinad, The Nattukottai Chettiar heartland around Karaikudi, within the old Pandya country"
+      },
+      {
+        "label": "Began",
+        "value": "About 1850 to 1940"
+      },
+      {
+        "label": "Builders",
+        "value": "Nattukottai Chettiar merchant families"
+      },
+      {
+        "label": "Where",
+        "value": "73 villages around Karaikudi"
+      }
+    ],
+    "story": "Between about 1850 and 1940, wealthy Chettiar families built grand mansions across Chettinad. They imported Burma teak, Italian marble, Belgian glass and English tiles, and combined them with local lime plaster, Athangudi tiles and Tamil temple carving.\n\nEach house is organised around a series of courtyards, with a long hall for family ceremonies. Many now stand empty as families have moved away; some have become heritage hotels, and the area is on UNESCO's tentative list.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chettinad"
+      }
+    ]
+  }
+]

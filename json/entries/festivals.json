@@ -1,0 +1,862 @@
+[
+  {
+    "id": "day-of-the-dead",
+    "type": "festival",
+    "title": "Día de Muertos",
+    "culture": "mexico",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Mexico"
+    ],
+    "lat": 17.07,
+    "lng": -96.72,
+    "period": "early-modern",
+    "when": "1 and 2 November",
+    "summary": "On 1 and 2 November, families welcome the souls of the dead home with altars (ofrendas) and vigils at the graves.",
+    "image": "images/day-of-the-dead-1.jpg",
+    "imageAlt": "Día de Muertos",
+    "imageCredit": "Paolaricaurte",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Catrina_3.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Indigenous traditions joined with Catholic All Saints after 1521"
+      },
+      {
+        "label": "Icon",
+        "value": "La Catrina, drawn by José Guadalupe Posada around 1910"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2008"
+      }
+    ],
+    "story": "UNESCO recognised it in 2008.\n\nDeath is met with memory, food and colour rather than fear.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Marigolds (cempasúchil) whose scent guides the dead, pan de muerto, sugar skulls, photographs and favourite foods on the ofrenda."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Oaxaca, Pátzcuaro and Mixquic are known for their vigils; be a respectful guest at cemeteries. At home, make an ofrenda for someone you have lost."
+      }
+    ],
+    "folklore": {
+      "told": "Día de Muertos is often called Mexican Halloween, or a purely Aztec survival.",
+      "record": "It blends Indigenous traditions with the Catholic All Saints and All Souls days. Mexico City's large parade was first held in 2016, inspired by a scene in a James Bond film."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Day of the Dead",
+        "url": "https://en.wikipedia.org/wiki/Day_of_the_Dead"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "holi",
+    "type": "festival",
+    "title": "Holi",
+    "regions": [
+      "South Asia",
+      "Everywhere"
+    ],
+    "places": [
+      "India",
+      "Nepal",
+      "and the diaspora"
+    ],
+    "lat": 27.49,
+    "lng": 77.67,
+    "period": "ancient",
+    "when": "Full moon of Phalguna, February or March",
+    "summary": "The spring festival of colours, on the full moon of the month of Phalguna (February or March).",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient; described in the 7th-century play Ratnavali"
+      },
+      {
+        "label": "Origin",
+        "value": "North India, especially Braj"
+      },
+      {
+        "label": "When",
+        "value": "Phalguna full moon"
+      }
+    ],
+    "story": "For a day, social distinctions loosen as everyone is coloured alike. The night before, Holika Dahan bonfires mark the triumph of good over evil.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Clouds of coloured powder, water, music and sweets such as gujiya."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Mathura, Vrindavan and Barsana in the Braj region, linked with Krishna, hold the most famous celebrations; many cities worldwide hold community Holi."
+      }
+    ],
+    "folklore": {
+      "told": "The bonfire recalls the demoness Holika, who burned while the devotee Prahlad survived.",
+      "record": "Holi is an old spring festival mentioned in Sanskrit literature, with meanings that differ by region."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Holi",
+        "url": "https://en.wikipedia.org/wiki/Holi"
+      }
+    ],
+    "image": "images/holi-1.jpg",
+    "imageAlt": "Holi",
+    "imageCredit": "Kamalakanta777",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Holi_shop.jpg"
+  },
+  {
+    "id": "chhath",
+    "type": "festival",
+    "title": "Chhath",
+    "culture": "mithila",
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India (Bihar, Jharkhand)",
+      "Nepal"
+    ],
+    "lat": 25.6,
+    "lng": 85.14,
+    "period": "ancient",
+    "when": "October or November",
+    "summary": "A four-day festival devoted to the sun god Surya and Chhathi Maiya, held six days after Diwali.",
+    "image": "images/chhath-1.jpg",
+    "imageAlt": "Chhath",
+    "imageCredit": "Steffen Gauger",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:JanakpurChhathParvaFestival.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient, rooted in sun worship"
+      },
+      {
+        "label": "Origin",
+        "value": "Bihar and the Nepal Terai"
+      },
+      {
+        "label": "When",
+        "value": "Six days after Diwali"
+      }
+    ],
+    "story": "Devotees fast, many without water, and stand in rivers to make offerings to the setting and then the rising sun, surrounded by family and song.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Thousands of people at the ghats at dusk, baskets of fruit and thekua, lamps on the water."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Patna's riverbanks and towns across Bihar and the Nepal Terai; diaspora communities hold it by lakes and rivers worldwide."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Chhath",
+        "url": "https://en.wikipedia.org/wiki/Chhath"
+      }
+    ]
+  },
+  {
+    "id": "nowruz",
+    "type": "festival",
+    "title": "Nowruz",
+    "culture": "persian",
+    "regions": [
+      "West & Central Asia",
+      "South Asia",
+      "Europe"
+    ],
+    "places": [
+      "Iran",
+      "Afghanistan",
+      "Azerbaijan",
+      "Central Asia",
+      "Kurdish regions",
+      "and beyond"
+    ],
+    "lat": 35.7,
+    "lng": 51.4,
+    "period": "ancient",
+    "when": "Spring equinox, about 20 or 21 March",
+    "summary": "New Year at the spring equinox, celebrated for some 3,000 years by many peoples, not one nation.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "About 3,000 years ago"
+      },
+      {
+        "label": "Origin",
+        "value": "The Iranian plateau"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2009; UN International Day of Nowruz, 2010"
+      }
+    ],
+    "story": "Recognised by UNESCO and celebrated by twelve countries on its list.\n\nRenewal: houses are cleaned, families visit, and the last Wednesday before is marked by jumping over fires.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "The haft-sin table of seven items beginning with the letter s; sprouted wheat; on the thirteenth day, everyone picnics outdoors."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Join diaspora celebrations in many cities, or set a small table of new growth at home."
+      }
+    ],
+    "folklore": {
+      "told": "The Shahnameh credits the legendary king Jamshid with founding Nowruz.",
+      "record": "Nowruz has pre-Islamic, Zoroastrian-era roots; its exact origin is unknown."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Nowruz",
+        "url": "https://en.wikipedia.org/wiki/Nowruz"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ],
+    "image": "images/nowruz-1.jpg",
+    "imageAlt": "Nowruz",
+    "imageCredit": "Babak Habibi",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:HaftSin-Iran.jpg"
+  },
+  {
+    "id": "inti-raymi",
+    "type": "festival",
+    "title": "Inti Raymi",
+    "culture": "andean",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Peru"
+    ],
+    "lat": -13.51,
+    "lng": -71.98,
+    "period": "medieval",
+    "when": "24 June",
+    "summary": "The Inca festival of the sun at the June (winter) solstice.",
+    "image": "images/inti-raymi-1.jpg",
+    "imageAlt": "Inti Raymi",
+    "imageCredit": "Cyntia Motta",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Inti_Raymi.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Under the Inca"
+      },
+      {
+        "label": "Revived",
+        "value": "1944, by Faustino Espinoza Navarro"
+      },
+      {
+        "label": "Where",
+        "value": "Cusco, Peru"
+      }
+    ],
+    "story": "Banned under Spanish rule, it was revived in 1944 and is now staged each 24 June in Cusco, with Quechua-language ceremony.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Processions from Qorikancha to the main square and up to Sacsayhuamán; costumes in Inca style."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Book early; many people in Cusco celebrate in the streets without paid seating."
+      }
+    ],
+    "folklore": {
+      "told": "The ceremony is sometimes presented as an unbroken Inca ritual.",
+      "record": "The modern staging, from 1944, is a reconstruction based largely on colonial chronicles such as those of Garcilaso de la Vega."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Inti Raymi",
+        "url": "https://en.wikipedia.org/wiki/Inti_Raymi"
+      }
+    ]
+  },
+  {
+    "id": "jokkmokk-market",
+    "type": "festival",
+    "title": "Jokkmokk Winter Market",
+    "culture": "sami",
+    "regions": [
+      "The Arctic",
+      "Europe"
+    ],
+    "places": [
+      "Sweden"
+    ],
+    "lat": 66.61,
+    "lng": 19.82,
+    "period": "early-modern",
+    "when": "First weekend of February",
+    "summary": "A market held on the Arctic Circle every February since 1605.",
+    "image": "images/jokkmokk-market-1.jpg",
+    "imageAlt": "Jokkmokk, the market town on the Arctic Circle",
+    "imageCredit": "Archeopteryx",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Jokkmokks_kyrka.JPG",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "1605"
+      },
+      {
+        "label": "Founder",
+        "value": "Decree of King Charles IX of Sweden"
+      },
+      {
+        "label": "Where",
+        "value": "Jokkmokk, on the Arctic Circle"
+      }
+    ],
+    "story": "A Sámi meeting place for trade, news and reunions, with duodji, reindeer caravans and races.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Snow, campfires, reindeer, and the colours of gákti from across Sápmi."
+      },
+      {
+        "heading": "How to take part",
+        "text": "The first weekend of February in Jokkmokk, Sweden. Pack for temperatures that can drop below minus 30 °C."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Jokkmokk",
+        "url": "https://en.wikipedia.org/wiki/Jokkmokk"
+      }
+    ]
+  },
+  {
+    "id": "timkat",
+    "type": "festival",
+    "title": "Timkat",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Ethiopia"
+    ],
+    "lat": 12.61,
+    "lng": 37.46,
+    "period": "medieval",
+    "when": "19 January (20 in leap years)",
+    "summary": "The Ethiopian Orthodox celebration of Epiphany, recognised by UNESCO in 2019.",
+    "image": "images/timkat-1.jpg",
+    "imageAlt": "Timkat",
+    "imageCredit": "Jialiang Gao www.peace-on-earth.org",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Medieval Ethiopian Orthodox tradition"
+      },
+      {
+        "label": "Where",
+        "value": "Gondar, Lalibela and all of Ethiopia"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2019"
+      }
+    ],
+    "story": "Replicas of the Ark of the Covenant (tabot), wrapped in cloth, are carried in procession to water, and the faithful renew their baptism.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "White shawls, embroidered umbrellas, singing priests; in Gondar, the pool of Fasilides' Bath is filled for the occasion."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Gondar and Lalibela hold the largest celebrations. Check travel advice and book well ahead."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Timkat",
+        "url": "https://en.wikipedia.org/wiki/Timkat"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "osun-osogbo",
+    "type": "festival",
+    "title": "Ọ̀ṣun-Òṣogbo Festival",
+    "culture": "yoruba",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Nigeria"
+    ],
+    "lat": 7.76,
+    "lng": 4.56,
+    "period": "early-modern",
+    "when": "August",
+    "summary": "An annual festival honouring the river goddess Ọ̀ṣun in her sacred grove at Osogbo, one of the last primary forests of southern Nigeria.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Key figure",
+        "value": "The artist Susanne Wenger (1915 to 2009) renewed the grove's shrines"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 2005"
+      }
+    ],
+    "story": "A votary maiden, the Arugba, leads the procession carrying a calabash of offerings to the river. The grove is a World Heritage site, its shrines renewed by the artist Susanne Wenger and the New Sacred Art movement.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Drumming, praise songs and processions; sculptures rising from the forest."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Held over about two weeks in August. Go with local guidance and respect the sacred spaces."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Osun-Osogbo",
+        "url": "https://en.wikipedia.org/wiki/Osun-Osogbo"
+      },
+      {
+        "label": "UNESCO World Heritage: Osun-Osogbo Sacred Grove",
+        "url": "https://whc.unesco.org/en/list/1118"
+      }
+    ],
+    "image": "images/osun-osogbo-1.jpg",
+    "imageAlt": "Ọ̀ṣun-Òṣogbo Festival",
+    "imageCredit": "Obibillion1",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Osun-Osogbo_Sacred_shrine_07.jpg"
+  },
+  {
+    "id": "yennayer",
+    "type": "festival",
+    "title": "Yennayer",
+    "culture": "amazigh",
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Algeria",
+      "Morocco",
+      "Tunisia",
+      "Libya",
+      "and beyond"
+    ],
+    "lat": 36.7,
+    "lng": 4.05,
+    "period": "ancient",
+    "when": "12 to 14 January",
+    "summary": "The first day of the Amazigh agrarian calendar, around 12 to 14 January depending on region.",
+    "image": "images/yennayer-1.jpg",
+    "imageAlt": "An Amazigh calendar for the year 2945",
+    "imageCredit": "Vermondo",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Berber_Calendars.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "An ancient agrarian new year"
+      },
+      {
+        "label": "Year count",
+        "value": "Proposed in 1980 by Ammar Negadi, counting from 950 BCE"
+      },
+      {
+        "label": "Holiday",
+        "value": "Algeria since 2018, Morocco since 2024"
+      }
+    ],
+    "story": "A celebration of the land and the new agricultural year. It is a national holiday in Algeria since 2018 and in Morocco since 2024.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "A shared meal, often couscous; a date stone or almond hidden in the food brings luck to whoever finds it."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Celebrations in Kabylie, the Atlas and in Amazigh communities in Europe."
+      }
+    ],
+    "folklore": {
+      "told": "The year count is said to begin with an Amazigh king's victory over a pharaoh.",
+      "record": "The count, starting in 950 BCE, refers to the accession of the Libyan pharaoh Shoshenq I. It was proposed in the twentieth century."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Yennayer",
+        "url": "https://en.wikipedia.org/wiki/Yennayer"
+      }
+    ]
+  },
+  {
+    "id": "matariki",
+    "type": "festival",
+    "title": "Matariki",
+    "culture": "maori",
+    "regions": [
+      "Oceania"
+    ],
+    "places": [
+      "New Zealand"
+    ],
+    "lat": -41.29,
+    "lng": 174.78,
+    "period": "medieval",
+    "when": "June or July",
+    "summary": "The Māori New Year, marked by the pre-dawn rising of the Matariki star cluster (the Pleiades) in midwinter.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient Polynesian star knowledge"
+      },
+      {
+        "label": "Star",
+        "value": "The Pleiades"
+      },
+      {
+        "label": "Holiday",
+        "value": "New Zealand public holiday since 2022"
+      }
+    ],
+    "story": "A time to remember the dead, celebrate the present and plan for the year ahead. Some iwi mark the new year by the star Puanga instead. A public holiday since 2022, its date set by the maramataka, the lunar calendar.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Gatherings before dawn to greet the stars, feasting, and offerings of food to the sky."
+      },
+      {
+        "heading": "How to take part",
+        "text": "Find Matariki low in the east before sunrise in late June or July, anywhere in the southern hemisphere."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Matariki",
+        "url": "https://en.wikipedia.org/wiki/Matariki"
+      }
+    ],
+    "image": "images/matariki-1.jpg",
+    "imageAlt": "Matariki",
+    "imageCredit": "Yaumgui24",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:The_Pleiades_Epsilon-180ED_extender_1.5x_ASI2600MC_Pro.png"
+  },
+  {
+    "id": "thyagaraja-aradhana",
+    "type": "festival",
+    "title": "Thyagaraja Aradhana",
+    "local": "தியாகராஜ ஆராதனை",
+    "culture": "tamil",
+    "tags": [
+      "classical"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.8806,
+    "lng": 79.1036,
+    "period": "modern",
+    "when": "January",
+    "summary": "Musicians gather on the Kaveri bank to sing his five Pancharatna kritis together.",
+    "image": "images/thyagaraja-aradhana-1.jpg",
+    "imageAlt": "Thyagaraja Aradhana",
+    "imageCredit": "Msvamsi",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Sri_Tyagaraja_Swamy_Idol_at_samadhi_mandir_in_Tiruvaiyaru.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Thiruvaiyaru, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chola Nadu, The Kaveri delta, around Thanjavur and Tiruchirappalli"
+      },
+      {
+        "label": "Began",
+        "value": "Commemorations after Thyagaraja's death in 1847"
+      },
+      {
+        "label": "Where",
+        "value": "Thiruvaiyaru, on the Kaveri"
+      },
+      {
+        "label": "Key figure",
+        "value": "Bangalore Nagarathnamma built the shrine and opened the festival to women"
+      }
+    ],
+    "story": "Thyagaraja, one of the great composers of Carnatic music, lived and died in Thiruvaiyaru on the Kaveri. After his death in 1847 his disciples gathered each year on the anniversary to sing his songs.\n\nThe gathering grew into one of the largest music festivals in India. In the 1920s the singer Bangalore Nagarathnamma built a shrine at his resting place and fought for women to perform there. Today hundreds of musicians sit together on the river bank and sing his five Pancharatna kritis in unison.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thyagaraja_Aradhana"
+      }
+    ]
+  },
+  {
+    "id": "pongal",
+    "type": "festival",
+    "title": "Pongal",
+    "local": "பொங்கல்",
+    "culture": "tamil",
+    "tags": [
+      "growing"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.86,
+    "lng": 79.48,
+    "period": "ancient",
+    "when": "Mid-January",
+    "summary": "New rice boiled in milk until it overflows the pot, to the cry of 'Pongalo Pongal!'",
+    "image": "images/pongal-1.jpg",
+    "imageAlt": "Pongal",
+    "imageCredit": "Saral Shots",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Pongal_fest.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "The Kaveri delta and all of Tamil Nadu, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chola Nadu, The Kaveri delta, around Thanjavur and Tiruchirappalli"
+      },
+      {
+        "label": "Began",
+        "value": "Ancient Tamil harvest festival"
+      },
+      {
+        "label": "Days",
+        "value": "Bhogi, Thai Pongal, Mattu Pongal, Kaanum Pongal"
+      },
+      {
+        "label": "When",
+        "value": "Mid-January"
+      }
+    ],
+    "story": "Pongal marks the end of the harvest and the start of the Tamil month of Thai, usually on 14 or 15 January. The word means 'to boil over'. New rice is cooked with milk and jaggery in a new pot, outdoors and facing the sun, and everyone cries 'Pongalo Pongal!' as it overflows.\n\nThe festival runs over four days. Bhogi clears out the old, Thai Pongal thanks the sun, Mattu Pongal honours the cattle with painted horns and garlands, and Kaanum Pongal is for visiting family and friends. Homes are washed and decorated with large kolams.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pongal_(festival)"
+      }
+    ]
+  },
+  {
+    "id": "kolam",
+    "type": "festival",
+    "title": "Kolam",
+    "local": "கோலம்",
+    "culture": "tamil",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 13.0339,
+    "lng": 80.2676,
+    "period": "ancient",
+    "when": "Every dawn; larger during the month of Margazhi",
+    "summary": "Patterns drawn at the threshold each morning in rice flour, which also feeds ants and birds.",
+    "image": "images/kolam-1.jpg",
+    "imageAlt": "Kolam",
+    "imageCredit": "SKsiddhartthan",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Traditional_kolam.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Mylapore, Chennai, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Tondai Nadu, north Tamil Nadu, around Chennai, Kanchipuram and Vellore"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Tamil Nadu"
+      },
+      {
+        "label": "Made by",
+        "value": "Women of each household, at dawn"
+      }
+    ],
+    "story": "Every morning across Tamil Nadu, women sweep and wash the threshold and draw a kolam with rice flour. A grid of dots is laid first, and lines loop around them in continuous patterns, often without lifting the hand.\n\nThe rice flour feeds ants and birds, a daily act of generosity. The patterns grow larger and more elaborate in the month of Margazhi (December to January), when streets such as those of Mylapore in Chennai fill with kolams. Mathematicians have studied the patterns for their symmetry and logic.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kolam"
+      }
+    ]
+  },
+  {
+    "id": "theyyam",
+    "type": "festival",
+    "title": "Theyyam",
+    "local": "തെയ്യം",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 11.8745,
+    "lng": 75.3704,
+    "period": "medieval",
+    "when": "Roughly October to May",
+    "summary": "Performers become deities by firelight, in towering headdresses and painted faces.",
+    "image": "images/theyyam-1.jpg",
+    "imageAlt": "Theyyam",
+    "imageCredit": "Uajith",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Kannur, Kerala"
+      },
+      {
+        "label": "Region",
+        "value": "North Malabar, Kannur and Kasaragod, the heartland of Theyyam"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "North Malabar, Kerala"
+      },
+      {
+        "label": "Performed by",
+        "value": "Hereditary communities of performers"
+      }
+    ],
+    "story": "Theyyam is a ritual performance of North Malabar in which a performer becomes a deity for the duration of the ceremony. There are hundreds of theyyams, gods, goddesses, ancestors and heroes, each with its own costume, make-up and songs.\n\nPerformances take place in village shrines, often by night and around fire, from roughly October to May. Performers come from hereditary communities, and for those hours people of every caste come to the deity for blessing and counsel.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Theyyam"
+      }
+    ]
+  },
+  {
+    "id": "durga-puja",
+    "type": "festival",
+    "title": "Durga Puja",
+    "local": "দুর্গাপূজা",
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 22.5726,
+    "lng": 88.3639,
+    "period": "early-modern",
+    "when": "September or October",
+    "summary": "The whole city becomes a gallery of pandals and sculpted images for five days.",
+    "image": "images/durga-puja-1.jpg",
+    "imageAlt": "Durga Puja",
+    "imageCredit": "Subhrajyoti07",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Kolkata, West Bengal"
+      },
+      {
+        "label": "Began",
+        "value": "Household pujas from the 16th century; the first community puja in 1790 at Guptipara"
+      },
+      {
+        "label": "Origin",
+        "value": "Bengal"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2021"
+      }
+    ],
+    "story": "Durga Puja celebrates the goddess Durga's victory over the buffalo demon Mahishasura. Grand household celebrations began in Bengal from the 16th century; the first community puja is said to have been held in 1790 at Guptipara.\n\nToday Kolkata transforms for five days. Neighbourhoods build pandals, temporary structures that are often works of art, to house clay images made by the artisans of Kumartuli. Crowds visit through the night, and on the last day the images are immersed in the river. UNESCO recognised Durga Puja in Kolkata in 2021.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Durga_Puja"
+      }
+    ]
+  }
+]

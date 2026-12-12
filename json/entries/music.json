@@ -1,0 +1,1729 @@
+[
+  {
+    "id": "georgian-polyphony",
+    "type": "music",
+    "title": "Georgian polyphonic singing",
+    "culture": "georgia",
+    "tags": [
+      "singing"
+    ],
+    "regions": [
+      "Europe",
+      "West & Central Asia"
+    ],
+    "places": [
+      "Georgia"
+    ],
+    "lat": 41.72,
+    "lng": 44.79,
+    "period": "medieval",
+    "summary": "Three-part singing found across Georgia, in work songs, feast songs and church chant.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Older than written records"
+      },
+      {
+        "label": "Origin",
+        "value": "Georgia, with distinct regional styles"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO masterpiece, 2001; Chakrulo flew on Voyager in 1977"
+      }
+    ],
+    "story": "UNESCO proclaimed it a masterpiece of intangible heritage in 2001.\n\nVoices weave independent lines with dissonances that sound startling and then inevitable. Chakrulo, a feast song, was sent into space on the Voyager Golden Record in 1977.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "The yodel-like krimanchuli of Guria, the drone-based songs of Kakheti, the ancient songs of Svaneti."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "Join a Georgian choir; many cities abroad have one. In Georgia, a supra often ends in song."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Georgian polyphony",
+        "url": "https://en.wikipedia.org/wiki/Georgian_polyphony"
+      },
+      {
+        "label": "Wikipedia: Voyager Golden Record",
+        "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+      }
+    ],
+    "image": "images/georgian-polyphony-1.jpg",
+    "imageAlt": "Georgian polyphonic singing",
+    "imageCredit": "Anukitskvito",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Ensemble_Basiani.jpg",
+    "audioToFetch": {
+      "src": "music/georgian-polyphony.mp3",
+      "title": "Shen khar venakhi (Thou art a vineyard), a medieval Georgian hymn",
+      "credit": "Sosomk",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Shen_khar_venakhi1.ogg"
+    }
+  },
+  {
+    "id": "joik",
+    "type": "music",
+    "title": "Joik",
+    "culture": "sami",
+    "tags": [
+      "singing"
+    ],
+    "regions": [
+      "The Arctic",
+      "Europe"
+    ],
+    "places": [
+      "Norway",
+      "Sweden",
+      "Finland",
+      "Russia"
+    ],
+    "lat": 69.3,
+    "lng": 24.6,
+    "period": "ancient",
+    "summary": "The traditional Sámi song form, among the oldest living vocal traditions in Europe.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Among Europe's oldest living song traditions"
+      },
+      {
+        "label": "Origin",
+        "value": "Sápmi"
+      },
+      {
+        "label": "Key figures",
+        "value": "Nils-Aslak Valkeapää and Mari Boine brought joik to modern stages"
+      }
+    ],
+    "story": "You joik a person, an animal or a place, rather than singing about them. Missionaries condemned it as sinful, and it survived despite suppression.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "Short repeated melodies, often without words or with few, sung with a free, open voice."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "Listen to Mari Boine, Wimme Saari and Sofia Jannok, or attend Riddu Riđđu and other Sámi festivals."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Joik",
+        "url": "https://en.wikipedia.org/wiki/Joik"
+      },
+      {
+        "label": "Wikipedia: Mari Boine",
+        "url": "https://en.wikipedia.org/wiki/Mari_Boine"
+      }
+    ],
+    "image": "images/joik-1.jpg",
+    "imageAlt": "Joik",
+    "imageCredit": "John Sears",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Marja_Mortensson_at_2025_Riddu_Ri%C4%91%C4%91u.jpg"
+  },
+  {
+    "id": "talking-drum",
+    "type": "music",
+    "title": "Dùndún, the talking drum",
+    "culture": "yoruba",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Nigeria",
+      "Benin"
+    ],
+    "lat": 7.38,
+    "lng": 3.93,
+    "period": "medieval",
+    "summary": "An hourglass-shaped drum whose two heads are linked by cords.",
+    "image": "images/talking-drum-1.jpg",
+    "imageAlt": "Dùndún, the talking drum",
+    "imageCredit": "Unknown",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:TalkingDrum.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Yoruba towns of Nigeria and Benin"
+      },
+      {
+        "label": "Kept by",
+        "value": "Hereditary drumming families"
+      }
+    ],
+    "story": "Squeezing the cords under the arm changes the pitch.\n\nYoruba is a tonal language, so the drum can follow the tones of speech: drummers recite praise names, proverbs and messages.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "Gliding pitches that rise and fall like a voice, played in ensembles with drums of different sizes."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "Hear it at Yoruba festivals and in jùjú music. Related hourglass drums are found across West Africa."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Talking drum",
+        "url": "https://en.wikipedia.org/wiki/Talking_drum"
+      }
+    ],
+    "audioToFetch": {
+      "src": "music/talking-drum.mp3",
+      "title": "A talking drum being played",
+      "credit": "Bamidele S. Ajayi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:The_sound_of_the_talking_drum_when_its_been_played.ogg"
+    }
+  },
+  {
+    "id": "gnawa",
+    "type": "music",
+    "title": "Gnawa",
+    "tags": [
+      "singing"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Morocco"
+    ],
+    "lat": 31.51,
+    "lng": -9.77,
+    "period": "early-modern",
+    "summary": "Music and ritual of Moroccan communities descended in part from sub-Saharan Africans, many brought north as enslaved people.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "From the 16th century, with Sub-Saharan Africans brought to Morocco"
+      },
+      {
+        "label": "Origin",
+        "value": "Morocco"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2019; Essaouira festival since 1998"
+      }
+    ],
+    "story": "Recognised by UNESCO in 2019.\n\nThe lila is an all-night ceremony of music, colour and trance meant for healing.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "The three-stringed guembri bass lute, the clatter of iron castanets (qraqeb), call-and-response singing."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "The Gnaoua World Music Festival in Essaouira each June, or concerts in Marrakech and Essaouira year round."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gnawa music",
+        "url": "https://en.wikipedia.org/wiki/Gnawa_music"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ],
+    "image": "images/gnawa-1.jpg",
+    "imageAlt": "Gnawa",
+    "imageCredit": "Sguastevi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Guinbri%2C_Marroc%2C_s._XIX.jpg",
+    "audio": {
+      "title": "Guembri riffs",
+      "credit": "thomprim",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "link": "https://freesound.org/people/thomprim/sounds/403969",
+      "excerpt": true,
+      "src": "music/gnawa.mp3"
+    }
+  },
+  {
+    "id": "imzad",
+    "type": "music",
+    "title": "Imzad",
+    "culture": "amazigh",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Algeria",
+      "Mali",
+      "Niger"
+    ],
+    "lat": 22.79,
+    "lng": 5.52,
+    "period": "medieval",
+    "summary": "A one-stringed bowed instrument of the Tuareg, made from a gourd covered in skin with a string of horsehair.",
+    "image": "images/imzad-1.jpg",
+    "imageAlt": "Imzad",
+    "imageCredit": "Terry Ballard from Merrick, New York, USA",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Imzad_(bowd_spike_lute,_20th_century,_Tuareg_people,_Ahaggar_Region,_Algeria)_-_MIM_PHX_(2022-04-06_02.20.56_by_Terry_Ballard).jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Tuareg of Algeria, Mali and Niger"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2013"
+      }
+    ],
+    "story": "It is played by women.\n\nIts music accompanies poetry and is said to give courage. Near disappearance in the late twentieth century prompted revival efforts; UNESCO recognised it in 2013.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "A single, singing line, slow and ornamented, often with a poet's voice."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "Recordings and revival festivals in southern Algeria; listen alongside Tuareg desert blues."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Imzad",
+        "url": "https://en.wikipedia.org/wiki/Imzad"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "flamenco",
+    "type": "music",
+    "title": "Flamenco",
+    "tags": [
+      "singing",
+      "dance"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "Spain (Andalusia)"
+    ],
+    "lat": 37.39,
+    "lng": -5.98,
+    "period": "modern",
+    "summary": "Song (cante), guitar (toque) and dance (baile) from Andalusia, shaped above all by its Gitano (Roma) communities among many influences.",
+    "image": "images/flamenco-1.jpg",
+    "imageAlt": "Flamenco",
+    "imageCredit": "Unknown",
+    "imageLicense": "Attribution",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Belen_maya.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Late 18th century as a named art, with older roots"
+      },
+      {
+        "label": "Origin",
+        "value": "Andalusia, Spain"
+      },
+      {
+        "label": "First known",
+        "value": "Tío Luis el de la Juliana, the earliest singer on record"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2010"
+      }
+    ],
+    "story": "UNESCO listed it in 2010.\n\nFlamenco gives form to grief, pride and joy, and it lives in families and neighbourhoods as much as on stages.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "Rhythmic families called palos, from the solemn soleá to the fast bulerías; handclaps (palmas) and shouts of encouragement (jaleo)."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "Peñas flamencas, local clubs in Seville, Jerez and Granada, offer intimate performances; many cities have dance and guitar classes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Flamenco",
+        "url": "https://en.wikipedia.org/wiki/Flamenco"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ],
+    "audio": {
+      "title": "La Carbonería, a flamenco bar in Seville",
+      "credit": "RTB45",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/RTB45/sounds/329628",
+      "excerpt": true,
+      "src": "music/flamenco.mp3"
+    }
+  },
+  {
+    "id": "khoomei",
+    "type": "music",
+    "title": "Throat singing of Mongolia and Tuva",
+    "tags": [
+      "singing"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Mongolia",
+      "Russia (Tuva)"
+    ],
+    "lat": 51.7,
+    "lng": 94.4,
+    "period": "medieval",
+    "summary": "Khöömei, a technique in which a single singer produces a low drone and a whistling melody of overtones at the same time.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Western Mongolia and Tuva"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2010 (Mongolia)"
+      }
+    ],
+    "story": "Mongolian khöömei is recognised by UNESCO.\n\nSingers describe imitating wind, water and animals of the steppe.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "Styles such as the flute-like sygyt and the growling kargyraa."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "Listen to Huun-Huur-Tu; teachers offer online lessons, and the basic overtone technique can be practised anywhere."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Tuvan throat singing",
+        "url": "https://en.wikipedia.org/wiki/Tuvan_throat_singing"
+      },
+      {
+        "label": "Wikipedia: Throat singing",
+        "url": "https://en.wikipedia.org/wiki/Throat_singing"
+      }
+    ],
+    "image": "images/khoomei-1.jpg",
+    "imageAlt": "Throat singing of Mongolia and Tuva",
+    "imageCredit": "Johanna Kovitz",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Alash-5x5-300dpi.jpg"
+  },
+  {
+    "id": "gamelan",
+    "type": "music",
+    "title": "Gamelan",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Indonesia"
+    ],
+    "lat": -7.8,
+    "lng": 110.36,
+    "period": "medieval",
+    "summary": "Ensembles of bronze gongs and metallophones with drums, flute and voice, from Java and Bali.",
+    "image": "images/gamelan-1.jpg",
+    "imageAlt": "Gamelan",
+    "imageCredit": "Gunawan Kartapranata",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Gamelan_Player_1.JPG",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "By the 9th century; instruments appear on Borobudur's reliefs"
+      },
+      {
+        "label": "Origin",
+        "value": "Java and Bali"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2021"
+      }
+    ],
+    "story": "Inscribed by UNESCO in 2021.\n\nGamelan is communal: no instrument is the star, and the music is a single interlocking whole. Debussy heard it at the 1889 Paris Exposition and never forgot it.",
+    "sections": [
+      {
+        "heading": "What to listen for",
+        "text": "The tuning systems slendro and pelog, layered cycles marked by the great gong, the shimmering interlocking of Balinese kotekan."
+      },
+      {
+        "heading": "How to hear or learn it",
+        "text": "Many universities and cultural centres worldwide have gamelan groups that welcome beginners."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Gamelan",
+        "url": "https://en.wikipedia.org/wiki/Gamelan"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ],
+    "audio": {
+      "title": "Javanese court gamelan, Royal Palace of Yogyakarta",
+      "credit": "RTB45",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/RTB45/sounds/255543",
+      "excerpt": true,
+      "src": "music/gamelan.mp3"
+    }
+  },
+  {
+    "id": "bharatanatyam",
+    "type": "music",
+    "title": "Bharatanatyam",
+    "local": "பரதநாட்டியம்",
+    "culture": "tamil",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.7828,
+    "lng": 79.1318,
+    "period": "early-modern",
+    "summary": "Precise geometry, rhythmic footwork, and stories told with hands and eyes.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Thanjavur, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chola Nadu, The Kaveri delta, around Thanjavur and Tiruchirappalli"
+      },
+      {
+        "label": "Began",
+        "value": "Rooted in ancient temple dance; repertoire set in the early 19th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Tamil Nadu"
+      },
+      {
+        "label": "Key figures",
+        "value": "The Thanjavur Quartet; Rukmini Devi Arundale, who founded Kalakshetra in 1936"
+      }
+    ],
+    "story": "Bharatanatyam descends from the dance of devadasis, women dedicated to temples, and from the court of Thanjavur. In the early 19th century four brothers, the Thanjavur Quartet, arranged its repertoire into the order still used in recitals, from the opening alarippu to the closing tillana.\n\nIn the 1930s, as the devadasi system was abolished, the dance was renamed Bharatanatyam and moved to the concert stage. Rukmini Devi Arundale founded the Kalakshetra school in Chennai in 1936, and the form spread worldwide, keeping its precise footwork, sculptural poses and storytelling through hand gestures and expression.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bharatanatyam"
+      }
+    ],
+    "image": "images/bharatanatyam-1.jpg",
+    "imageAlt": "Bharatanatyam",
+    "imageCredit": "User:Sivavkm",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Rajasree_warrier_IMG_7539.JPG"
+  },
+  {
+    "id": "nadaswaram",
+    "type": "music",
+    "title": "Nadaswaram",
+    "local": "நாதஸ்வரம்",
+    "culture": "tamil",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 11.0168,
+    "lng": 79.4446,
+    "period": "early-modern",
+    "summary": "A long double-reed wind instrument, played with the thavil drum at every auspicious moment.",
+    "image": "images/nadaswaram-1.jpg",
+    "imageAlt": "Nadaswaram",
+    "imageCredit": "Thamizhpparithi Maari",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:A_Nadaswaram_with_seevali.JPG",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Narasinganpettai, near Kumbakonam, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chola Nadu, The Kaveri delta, around Thanjavur and Tiruchirappalli"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Tamil Nadu"
+      },
+      {
+        "label": "Key figure",
+        "value": "T. N. Rajarathinam Pillai (1898 to 1956), its most celebrated master"
+      }
+    ],
+    "story": "The nadaswaram is a double-reed wind instrument with a long wooden body and a flared bell, among the loudest acoustic instruments without brass. In Tamil Nadu it is considered auspicious: it opens temple processions and accompanies the tying of the wedding thali, always paired with the thavil drum.\n\nNarasinganpettai, a village near Kumbakonam, is known for making the instruments by hand from aged wood. The 20th-century master T. N. Rajarathinam Pillai showed how expressive it could be on the concert stage.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nadaswaram"
+      }
+    ],
+    "audio": {
+      "title": "Nadaswaram and thavil at a wedding in Chennai",
+      "credit": "xserra",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/xserra/sounds/320245",
+      "excerpt": true,
+      "src": "music/nadaswaram.mp3"
+    }
+  },
+  {
+    "id": "therukoothu",
+    "type": "music",
+    "title": "Therukoothu",
+    "local": "தெருக்கூத்து",
+    "culture": "tamil",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 12.87,
+    "lng": 79.6,
+    "period": "early-modern",
+    "when": "Temple festivals, often through the night",
+    "summary": "All-night Mahabharata episodes with song, drums and towering costumes.",
+    "image": "images/therukoothu-1.jpg",
+    "imageAlt": "Therukoothu",
+    "imageCredit": "TAPAS KUMAR HALDER",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:A_folk_theatre_artist.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Villages around Kanchipuram, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Tondai Nadu, north Tamil Nadu, around Chennai, Kanchipuram and Vellore"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Villages of northern Tamil Nadu"
+      },
+      {
+        "label": "Kept alive by",
+        "value": "The Kattaikkuttu Sangam, founded in 1990 by P. Rajagopal and Hanne M. de Bruin"
+      }
+    ],
+    "story": "Therukoothu, 'street theatre', is performed in the villages of northern Tamil Nadu, often for festivals of the goddess Draupadi Amman. Troupes act episodes of the Mahabharata through the night, with song, spoken dialogue, drums and dance.\n\nActors wear towering crowns, shoulder ornaments and painted faces that let audiences recognise each character at a glance. The Kattaikkuttu Sangam, founded in 1990 near Kanchipuram, trains young people, including girls, in a form once performed only by men.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Therukoothu"
+      }
+    ]
+  },
+  {
+    "id": "kathakali",
+    "type": "music",
+    "title": "Kathakali",
+    "local": "കഥകളി",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.7426,
+    "lng": 76.2828,
+    "period": "early-modern",
+    "summary": "Dance-drama of the epics, with painted faces, vast skirts and eyes trained for years.",
+    "image": "images/kathakali-1.jpg",
+    "imageAlt": "Kathakali",
+    "imageCredit": "Bhoomi at Malayalam Wikipedia",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kathakali_-Play_with_Kaurava.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Kerala Kalamandalam, Cheruthuruthy, Kerala"
+      },
+      {
+        "label": "Began",
+        "value": "17th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Kerala, growing from Ramanattam, created by the Raja of Kottarakkara"
+      },
+      {
+        "label": "Key figure",
+        "value": "Poet Vallathol Narayana Menon founded Kerala Kalamandalam in 1930"
+      }
+    ],
+    "story": "Kathakali emerged in 17th-century Kerala from earlier temple and court theatre, especially Ramanattam. It tells stories from the epics through dance, gesture, facial expression and music, with singers and drummers carrying the words.\n\nActors train for years, including in eye and face control, and spend hours in make-up. The colours of the face reveal the character: green for noble heroes, red-striped for the arrogant, black for hunters and demons. In 1930 the poet Vallathol Narayana Menon founded Kerala Kalamandalam to keep the art alive.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kathakali"
+      }
+    ]
+  },
+  {
+    "id": "yakshagana",
+    "type": "music",
+    "title": "Yakshagana",
+    "local": "ಯಕ್ಷಗಾನ",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 13.3409,
+    "lng": 74.7421,
+    "period": "early-modern",
+    "when": "Mostly November to May, through the night",
+    "summary": "Epic stories told with drums, song, dance and enormous headdresses.",
+    "image": "images/yakshagana-1.jpg",
+    "imageAlt": "Yakshagana",
+    "imageCredit": "Raguks, English Wikipedia",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Yakshaganads.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Udupi, Karnataka"
+      },
+      {
+        "label": "Region",
+        "value": "Tulu Nadu, Coastal Karnataka, where Tulu is spoken"
+      },
+      {
+        "label": "Began",
+        "value": "At least the 16th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Coastal Karnataka"
+      },
+      {
+        "label": "Season",
+        "value": "November to May"
+      }
+    ],
+    "story": "Yakshagana is the theatre of coastal Karnataka, combining dance, music, spoken dialogue and spectacular costume. Performances traditionally run through the night, telling stories from the epics and Puranas.\n\nThe bhagavata, the lead singer, narrates and directs the performance with the chande and maddale drums. Actors improvise their dialogue in Kannada or Tulu, and the great headdresses and painted faces make the characters unmistakable. Troupes tour from November to May.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yakshagana"
+      }
+    ]
+  },
+  {
+    "id": "lavani",
+    "type": "music",
+    "title": "Lavani",
+    "local": "लावणी",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "period": "early-modern",
+    "summary": "Fast, powerful song and dance to the dholki drum, performed in nine-yard saris.",
+    "image": "images/lavani-1.jpg",
+    "imageAlt": "Lavani",
+    "imageCredit": "Ramesh Lalwani",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Lavani_Dancers.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Pune, Maharashtra"
+      },
+      {
+        "label": "Began",
+        "value": "Flourished in the 18th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Maharashtra"
+      },
+      {
+        "label": "Instrument",
+        "value": "The dholki drum"
+      }
+    ],
+    "story": "Lavani is a song-and-dance form of Maharashtra, known for its fast tempo and the beat of the dholki drum. It flourished in the 18th century, during the Peshwa era, and was performed for soldiers and courts as well as in villages.\n\nPerformers wear nine-yard saris and sing about love, society and politics with wit and boldness. Lavani remains popular in theatre, film and touring troupes.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lavani"
+      }
+    ]
+  },
+  {
+    "id": "chhau",
+    "type": "music",
+    "title": "Chhau",
+    "local": "ছৌ",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 23.3321,
+    "lng": 86.3652,
+    "period": "medieval",
+    "summary": "Martial, acrobatic dance; the Purulia and Seraikela styles are masked.",
+    "image": "images/chhau-1.jpg",
+    "imageAlt": "Chhau",
+    "imageCredit": "Suyash Dwivedi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Chhau_Nritya_(1).jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Purulia, West Bengal"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Purulia, Seraikela and Mayurbhanj"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2010"
+      }
+    ],
+    "story": "Chhau is a dance of eastern India that combines martial movement, acrobatics and storytelling from the epics. It has three styles, from Purulia in West Bengal, Seraikela in Jharkhand and Mayurbhanj in Odisha.\n\nPurulia and Seraikela dancers wear masks, and Purulia's large papier-mâché masks are made in the village of Charida. Performances take place outdoors, especially at the spring festival of Chaitra Parva. UNESCO recognised Chhau in 2010.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chhau_dance"
+      }
+    ]
+  },
+  {
+    "id": "kalbelia",
+    "type": "music",
+    "title": "Kalbelia",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 26.4899,
+    "lng": 74.5511,
+    "period": "medieval",
+    "summary": "Swirling black skirts and serpentine movement to the been and dafli.",
+    "image": "images/kalbelia-1.jpg",
+    "imageAlt": "Kalbelia",
+    "imageCredit": "Siddharth 36",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kalbelia_dancers.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Pushkar and across Rajasthan, Rajasthan"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "The Kalbelia community of Rajasthan"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2010"
+      }
+    ],
+    "story": "The Kalbelia are a community of Rajasthan who were once snake charmers and travelling performers. Their dance is performed by women in swirling black skirts embroidered with mirrors and silver thread, while men play the pungi (or been), the dafli and the dholak.\n\nThe movement echoes the serpent: fluid, fast and flexible. Songs are composed and passed on orally, so the repertoire is always changing. UNESCO recognised Kalbelia folk songs and dances in 2010.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalbelia"
+      }
+    ]
+  },
+  {
+    "id": "sattriya",
+    "type": "music",
+    "title": "Sattriya",
+    "local": "সত্ৰীয়া",
+    "tags": [
+      "dance"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 26.9524,
+    "lng": 94.1665,
+    "period": "medieval",
+    "summary": "Classical dance of the monasteries, long performed by monks.",
+    "image": "images/sattriya-1.jpg",
+    "imageAlt": "Sattriya",
+    "imageCredit": "Ramesh Lalwani",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Sattriya_Dance_by_Students_of_Ghana_Kanta_Bora_Borbayan-5.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Majuli, Assam"
+      },
+      {
+        "label": "Began",
+        "value": "15th to 16th century"
+      },
+      {
+        "label": "Founder",
+        "value": "Srimanta Sankardev"
+      },
+      {
+        "label": "Recognition",
+        "value": "Named a classical dance of India in 2000"
+      }
+    ],
+    "story": "Sattriya was created in the 15th and 16th centuries by Srimanta Sankardev, the saint and reformer of Assam, as part of the devotional performances of the sattras, Vaishnavite monasteries. For centuries it was performed by monks, called bhokots, within the monasteries.\n\nIn the 20th century it moved onto the stage and women began to dance it as well. In 2000 Sattriya was recognised as one of India's classical dances. Majuli, a river island in the Brahmaputra, remains its home.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sattriya"
+      }
+    ]
+  },
+  {
+    "id": "veena",
+    "type": "music",
+    "title": "Saraswati veena",
+    "local": "வீணை",
+    "culture": "tamil",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.787,
+    "lng": 79.1378,
+    "period": "early-modern",
+    "summary": "A large plucked lute carved from jackfruit wood, the instrument held by the goddess Saraswati and the voice of Carnatic music.",
+    "image": "images/veena-1.jpg",
+    "imageAlt": "The carved head of a Saraswati veena",
+    "imageCredit": "dalbera",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/72746018@N00/8324331209",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Thanjavur, Tamil Nadu"
+      },
+      {
+        "label": "Began",
+        "value": "Ancient vinas; the fretted form was set in 17th-century Thanjavur"
+      },
+      {
+        "label": "Key figure",
+        "value": "Raghunatha Nayak of Thanjavur, who gave it its fixed frets; Veena Dhanammal (1867 to 1938), its great performer"
+      },
+      {
+        "label": "Recognition",
+        "value": "Thanjavur veena: GI tag, 2013"
+      }
+    ],
+    "story": "The veena has seven strings, four for melody and three for drone, stretched over 24 brass frets set in wax. A single block of jackfruit wood forms the body and neck, and a gourd resonator sits beneath the top end. The player slides and bends the strings to produce the gliding ornaments, called gamakas, that define Carnatic music.\n\nThanjavur has been the centre of veena making for centuries, and craftsmen there still carve each instrument by hand over several weeks. It was the first musical instrument in India to receive a Geographical Indication tag.",
+    "sources": [
+      {
+        "label": "Wikipedia: Saraswati veena",
+        "url": "https://en.wikipedia.org/wiki/Saraswati_veena"
+      }
+    ],
+    "audio": {
+      "title": "Saraswati veena, played by M. V. N. Murthy",
+      "credit": "xserra",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/xserra/sounds/125655",
+      "excerpt": true,
+      "src": "music/veena.mp3"
+    }
+  },
+  {
+    "id": "mridangam",
+    "type": "music",
+    "title": "Mridangam",
+    "local": "மிருதங்கம்",
+    "culture": "tamil",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.9617,
+    "lng": 79.3881,
+    "period": "ancient",
+    "summary": "The double-headed barrel drum at the heart of every Carnatic concert, tuned to the singer and played with both hands.",
+    "image": "images/mridangam-1.jpg",
+    "imageAlt": "A musician playing the mridangam",
+    "imageCredit": "f.xavier.serra",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "imageLink": "https://www.flickr.com/photos/59779290@N03/6002153967",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "South India; makers in Thanjavur, Kumbakonam and Chennai"
+      },
+      {
+        "label": "Began",
+        "value": "Ancient; a drum called mrdanga appears in the Natyashastra"
+      },
+      {
+        "label": "Key figure",
+        "value": "Palghat Mani Iyer (1912 to 1981), who shaped modern mridangam playing"
+      }
+    ],
+    "story": "The mridangam's body is hollowed from a single log of jackfruit wood. Its two heads are layered skins, and the right head carries a black disc of paste made from iron filings and rice that gives the drum its clear, ringing pitch. The player tunes it to the singer's key before each concert.\n\nIn a Carnatic concert the mridangam does far more than keep time: the player answers and anticipates the melody, and every concert includes a solo, the tani avartanam, where the rhythmic cycle is explored in intricate patterns.",
+    "sources": [
+      {
+        "label": "Wikipedia: Mridangam",
+        "url": "https://en.wikipedia.org/wiki/Mridangam"
+      }
+    ],
+    "audio": {
+      "title": "A mridangam theka and jathi in tishra nade",
+      "credit": "ajaysm",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "link": "https://freesound.org/people/ajaysm/sounds/176272",
+      "excerpt": false,
+      "src": "music/mridangam.mp3"
+    }
+  },
+  {
+    "id": "sitar",
+    "type": "music",
+    "title": "Sitar",
+    "local": "सितार",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India",
+      "Pakistan",
+      "Bangladesh"
+    ],
+    "lat": 28.61,
+    "lng": 77.21,
+    "period": "early-modern",
+    "summary": "A long-necked lute with movable frets and a shimmer of sympathetic strings, the best-known voice of Hindustani music.",
+    "image": "images/sitar-1.jpg",
+    "imageAlt": "A musician playing the sitar",
+    "imageCredit": "souravdas",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/23531860@N00/2440369754",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "North India"
+      },
+      {
+        "label": "Began",
+        "value": "18th century, at the Mughal courts"
+      },
+      {
+        "label": "Key figures",
+        "value": "Vilayat Khan and Ravi Shankar, who carried it worldwide in the 20th century"
+      }
+    ],
+    "story": "The sitar has a gourd resonator, a long hollow neck with curved metal frets, and up to 21 strings. Most are sympathetic strings that are never plucked but ring in response to the melody, giving the sitar its halo of sound. Players pull the string sideways across the fret to bend notes through several pitches.\n\nIt grew out of earlier lutes during the 18th century and became central to Hindustani classical music, where a performance unfolds a single raga from a slow, free introduction to fast rhythmic play with the tabla.",
+    "folklore": {
+      "told": "The sitar is often said to have been invented by the 13th-century poet Amir Khusrau.",
+      "record": "Historians find no evidence for this. The instrument as we know it appears in the 18th century."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Sitar",
+        "url": "https://en.wikipedia.org/wiki/Sitar"
+      }
+    ],
+    "audio": {
+      "title": "Sitar, played by Mark Ilaug at home",
+      "credit": "mannhawks",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "link": "https://freesound.org/people/mannhawks/sounds/147895",
+      "excerpt": false,
+      "src": "music/sitar.mp3"
+    }
+  },
+  {
+    "id": "kora",
+    "type": "music",
+    "title": "Kora",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Mali",
+      "Senegal",
+      "The Gambia",
+      "Guinea",
+      "Guinea-Bissau"
+    ],
+    "lat": 13.45,
+    "lng": -16.58,
+    "period": "early-modern",
+    "summary": "A 21-string harp-lute of the Mandinka griots, built on a calabash, played with two fingers of each hand.",
+    "audio": {
+      "title": "Kora and voice, played in a New York subway station",
+      "credit": "ofxartem",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "link": "https://freesound.org/people/ofxartem/sounds/262580",
+      "excerpt": true,
+      "src": "music/kora.mp3"
+    },
+    "facts": [
+      {
+        "label": "Where",
+        "value": "The Mande world of West Africa"
+      },
+      {
+        "label": "Began",
+        "value": "Associated with the Mali Empire and its successors; at least several centuries old"
+      },
+      {
+        "label": "Kept by",
+        "value": "Jali (griot) families, hereditary musicians and keepers of history"
+      },
+      {
+        "label": "Key figure",
+        "value": "Toumani Diabaté (1965 to 2024), who brought the kora to world stages"
+      }
+    ],
+    "story": "The kora's body is a large calabash cut in half and covered with cow skin, with a long hardwood neck. Its 21 strings, once made of antelope hide and now usually of fishing line, run in two rows up a tall bridge. The player holds two handles and plucks with thumbs and forefingers, weaving bass lines, melody and improvised runs at once.\n\nIn Mandinka society the kora belongs to the jali, griot families who are musicians, historians and praise singers. They sing genealogies and epics such as the story of Sundiata Keita, founder of the Mali Empire, and their songs are passed from parent to child.",
+    "sources": [
+      {
+        "label": "Wikipedia: Kora (instrument)",
+        "url": "https://en.wikipedia.org/wiki/Kora_(instrument)"
+      }
+    ],
+    "image": "images/kora-1.jpg",
+    "imageAlt": "Kora",
+    "imageCredit": "Mathaz",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:4_Koras_showing_4_sides.jpg"
+  },
+  {
+    "id": "oud",
+    "type": "music",
+    "title": "Oud",
+    "local": "عود",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "West & Central Asia",
+      "Africa"
+    ],
+    "places": [
+      "Iraq",
+      "Syria",
+      "Iran",
+      "Egypt",
+      "Türkiye",
+      "and across the Arab world"
+    ],
+    "lat": 33.31,
+    "lng": 44.36,
+    "period": "medieval",
+    "summary": "A short-necked, fretless lute with a pear-shaped body, the ancestor of the European lute and the heart of Arabic music.",
+    "image": "images/oud-1.jpg",
+    "imageAlt": "A musician playing the oud in Yemen",
+    "imageCredit": "Rod Waddington",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "imageLink": "https://www.flickr.com/photos/64607715@N05/12494377524",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "The Middle East and North Africa"
+      },
+      {
+        "label": "Began",
+        "value": "Lutes of this shape are over 1,500 years old; the oud flourished from the 7th century"
+      },
+      {
+        "label": "Key figure",
+        "value": "By tradition, the musician Ziryab, who added a fifth string in 9th-century Córdoba"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2022 (Iran and Syria)"
+      }
+    ],
+    "story": "The oud has a deep, rounded back built from many thin ribs of wood, a short neck without frets and usually eleven strings in pairs. Without frets, the player can find the microtones of the Arabic maqam system, the melodic modes that give the music its colour.\n\nThe word al-ʿūd passed into European languages as 'lute', and the instrument travelled with musicians through Islamic Spain into Europe. Baghdad, Damascus, Cairo and Istanbul each developed their own schools of oud playing and making.",
+    "sources": [
+      {
+        "label": "Wikipedia: Oud",
+        "url": "https://en.wikipedia.org/wiki/Oud"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ],
+    "audio": {
+      "title": "Oud",
+      "credit": "a Freesound member",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "link": "https://freesound.org/people/--DeletedUser--/sounds/160461",
+      "excerpt": false,
+      "src": "music/oud.mp3"
+    }
+  },
+  {
+    "id": "koto",
+    "type": "music",
+    "title": "Koto",
+    "local": "箏",
+    "culture": "japan",
+    "tags": [
+      "instrument"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.01,
+    "lng": 135.77,
+    "period": "medieval",
+    "summary": "A long thirteen-string zither, laid on the floor and played with ivory picks, whose bridges are moved to change the tuning.",
+    "image": "images/koto-1.jpg",
+    "imageAlt": "Hands plucking the strings of a koto",
+    "imageCredit": "Dominic's pics",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageLink": "https://www.flickr.com/photos/64097751@N00/5862856468",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Japan"
+      },
+      {
+        "label": "Began",
+        "value": "Arrived from China in the Nara period, 7th to 8th century"
+      },
+      {
+        "label": "Key figure",
+        "value": "Yatsuhashi Kengyō (1614 to 1685), the father of modern koto music"
+      }
+    ],
+    "story": "The koto is about 1.8 metres long, made from paulownia wood, with thirteen strings each raised on a movable bridge. The player wears picks on three fingers of the right hand and presses the strings with the left to bend and colour the notes.\n\nIt first came to Japan as part of gagaku, the court orchestra. In the 17th century the blind musician Yatsuhashi Kengyō created new tunings and solo pieces such as Rokudan, and the koto became an instrument of the home and the concert hall.",
+    "sources": [
+      {
+        "label": "Wikipedia: Koto (instrument)",
+        "url": "https://en.wikipedia.org/wiki/Koto_(instrument)"
+      }
+    ],
+    "audio": {
+      "title": "A koto master at the cherry blossom festival, Ueno Park, Tokyo",
+      "credit": "RTB45",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/RTB45/sounds/195521",
+      "excerpt": true,
+      "src": "music/koto.mp3"
+    }
+  },
+  {
+    "id": "carnatic-music",
+    "type": "music",
+    "title": "Carnatic music",
+    "local": "கர்நாடக இசை",
+    "culture": "tamil",
+    "tags": [
+      "classical"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India",
+      "Sri Lanka"
+    ],
+    "lat": 13.0418,
+    "lng": 80.2595,
+    "period": "early-modern",
+    "when": "The Chennai December Music Season",
+    "summary": "The classical music of South India, built on raga and tala and centred on the voice, with violin, veena and mridangam around it.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Tamil Nadu, Karnataka, Kerala, Andhra Pradesh, Telangana and Sri Lanka"
+      },
+      {
+        "label": "Began",
+        "value": "Its system took shape from the 15th to the 19th century"
+      },
+      {
+        "label": "First known",
+        "value": "Purandara Dasa (1484 to 1564), called the father of Carnatic music"
+      },
+      {
+        "label": "Key figures",
+        "value": "The Trinity: Thyagaraja, Muthuswami Dikshitar and Syama Sastri (18th to 19th century)"
+      }
+    ],
+    "story": "Carnatic music is built on ragas, melodic frameworks with their own characteristic phrases, and talas, rhythmic cycles. Almost every piece is composed to be sung, so even instrumentalists play in a singing style. A concert moves through composed songs, called kritis, and improvised sections where the musicians explore the raga freely.\n\nThe Trinity of composers in and around Thanjavur wrote much of the core repertoire. Since the founding of the Madras Music Academy in 1928, Chennai's December season has grown into one of the largest classical music festivals in the world, with hundreds of concerts in a few weeks.",
+    "sources": [
+      {
+        "label": "Wikipedia: Carnatic music",
+        "url": "https://en.wikipedia.org/wiki/Carnatic_music"
+      }
+    ],
+    "image": "images/carnatic-music-1.jpg",
+    "imageAlt": "Carnatic music",
+    "imageCredit": "Vinayaraj",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Carnatic_concert_-_Ayamkudy_Mani_at_Mridanga_Saileswari_temple%2C_Muzhakkunnu_%283%29.jpg",
+    "audio": {
+      "title": "A Carnatic concert: Vignesh Ishwar, with Akshay Anantapadmanabhan on mridangam",
+      "credit": "xserra",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/xserra/sounds/180616",
+      "excerpt": true,
+      "src": "music/carnatic-music.mp3"
+    }
+  },
+  {
+    "id": "hindustani-music",
+    "type": "music",
+    "title": "Hindustani classical music",
+    "local": "हिंदुस्तानी शास्त्रीय संगीत",
+    "tags": [
+      "classical"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Nepal"
+    ],
+    "lat": 25.32,
+    "lng": 82.97,
+    "period": "medieval",
+    "summary": "The classical music of North India, in which a single raga is unfolded slowly, from a free opening to fast rhythmic play.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "North India and neighbouring countries"
+      },
+      {
+        "label": "Began",
+        "value": "Took its distinct form from the 13th century, shaped by Persian and Indian traditions"
+      },
+      {
+        "label": "Key figures",
+        "value": "Tansen at Akbar's court (16th century); many gharanas, family schools, since"
+      },
+      {
+        "label": "Forms",
+        "value": "Dhrupad, khayal, thumri; sitar, sarod, bansuri, tabla"
+      }
+    ],
+    "story": "A Hindustani performance usually explores one raga at length. It begins with the alap, an unmeasured, meditative opening that reveals the raga note by note, then brings in rhythm and the tabla, and ends at great speed. Many ragas are linked to times of day or seasons.\n\nThe music is passed on in gharanas, lineages of teachers and students, each with its own style. Dhrupad is the oldest surviving vocal form; khayal, more ornate and flexible, became the most widely sung.",
+    "sources": [
+      {
+        "label": "Wikipedia: Hindustani classical music",
+        "url": "https://en.wikipedia.org/wiki/Hindustani_classical_music"
+      }
+    ],
+    "image": "images/hindustani-music-1.jpg",
+    "imageAlt": "Hindustani classical music",
+    "imageCredit": "Martin spaink",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:A_pair_of_female_vocal_tanpuras.jpg",
+    "audio": {
+      "title": "A bandish, sung by Pandit Satyasheel Deshpande",
+      "credit": "sankalp",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/sankalp/sounds/161917",
+      "excerpt": false,
+      "src": "music/hindustani-music.mp3"
+    }
+  },
+  {
+    "id": "gagaku",
+    "type": "music",
+    "title": "Gagaku",
+    "local": "雅楽",
+    "culture": "japan",
+    "tags": [
+      "classical"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.6852,
+    "lng": 139.7528,
+    "period": "medieval",
+    "summary": "Japan's imperial court music, among the oldest orchestral traditions still performed anywhere.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "The Imperial Palace, Tokyo, and major shrines and temples"
+      },
+      {
+        "label": "Began",
+        "value": "Brought from China and Korea between the 5th and 9th centuries"
+      },
+      {
+        "label": "Kept by",
+        "value": "The Music Department of the Imperial Household Agency"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2009"
+      }
+    ],
+    "story": "Gagaku combines wind instruments such as the shō mouth organ, the hichiriki double reed and the ryūteki flute with strings and drums. Its sound is slow, sustained and stately, with the shō's chords hanging in the air like light.\n\nThe repertoire includes music from Tang-dynasty China, from the Korean kingdoms and native Japanese song and dance. Hereditary musician families kept it alive for more than a thousand years, and it is still performed at imperial ceremonies and public concerts.",
+    "sources": [
+      {
+        "label": "Wikipedia: Gagaku",
+        "url": "https://en.wikipedia.org/wiki/Gagaku"
+      }
+    ],
+    "image": "images/gagaku-1.jpg",
+    "imageAlt": "Gagaku",
+    "imageCredit": "Miya.m",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Gagaku_orchestra01.JPG",
+    "audio": {
+      "title": "Hichiriki and shō at a shrine wedding in Japan",
+      "credit": "gaijinbuzz",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "link": "https://freesound.org/people/gaijinbuzz/sounds/680565",
+      "excerpt": false,
+      "src": "music/gagaku.mp3"
+    }
+  },
+  {
+    "id": "persian-radif",
+    "type": "music",
+    "title": "Persian classical music",
+    "local": "ردیف",
+    "culture": "persian",
+    "tags": [
+      "classical"
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Iran"
+    ],
+    "lat": 35.69,
+    "lng": 51.39,
+    "period": "modern",
+    "summary": "An art of improvisation built on the radif, a body of several hundred short melodies learned by heart from a master.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Iran and the Persian-speaking world"
+      },
+      {
+        "label": "Radif compiled",
+        "value": "19th century, by Mirza Abdollah and Mirza Hossein Qoli"
+      },
+      {
+        "label": "Instruments",
+        "value": "Tar, setar, kamancheh, santur, ney and tombak"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2009"
+      }
+    ],
+    "story": "The radif is organised into twelve modal systems, the dastgahs, each made of many short pieces called gushehs. Students memorise the radif from a teacher over years, and mature musicians use it as the ground for improvisation, so no two performances are the same.\n\nSinging is at the centre: vocalists set classical Persian poetry, often by Hafez, Rumi or Sa'di, and instruments answer the voice. A performance moves between free, unmetred passages and rhythmic songs.",
+    "sources": [
+      {
+        "label": "Wikipedia: Persian traditional music",
+        "url": "https://en.wikipedia.org/wiki/Persian_traditional_music"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ],
+    "image": "images/persian-radif-1.jpg",
+    "imageAlt": "Persian classical music",
+    "imageCredit": "Ahmad",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Woman_playing_a_santur%2C_Qajar_Iran%2C_artist_named_Ahmad.jpg",
+    "audio": {
+      "title": "Santur, played by Peyman Heydarian",
+      "credit": "xserra",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/xserra/sounds/125654",
+      "excerpt": false,
+      "src": "music/persian-radif.mp3"
+    }
+  },
+  {
+    "id": "fado",
+    "type": "music",
+    "title": "Fado",
+    "tags": [
+      "singing"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "Portugal"
+    ],
+    "lat": 38.7115,
+    "lng": -9.1305,
+    "period": "modern",
+    "summary": "Lisbon's song of longing, sung to the Portuguese guitar in small taverns late at night.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Lisbon (Alfama, Mouraria) and Coimbra"
+      },
+      {
+        "label": "Began",
+        "value": "Early 19th century, in Lisbon's working neighbourhoods"
+      },
+      {
+        "label": "Key figure",
+        "value": "Amália Rodrigues (1920 to 1999), the voice of fado"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2011"
+      }
+    ],
+    "story": "Fado is usually sung by one voice accompanied by the Portuguese guitar, a pear-shaped instrument with twelve steel strings, and a classical guitar. Its songs speak of love, loss, the sea and saudade, a word for a longing that has no easy translation.\n\nIt grew in Lisbon's poorer quarters in the early 19th century and moved into theatres, radio and film in the 20th. In the casas de fado of Alfama, the lights are dimmed and the room falls silent when the singer begins.",
+    "sources": [
+      {
+        "label": "Wikipedia: Fado",
+        "url": "https://en.wikipedia.org/wiki/Fado"
+      }
+    ],
+    "image": "images/fado-1.jpg",
+    "imageAlt": "Fado",
+    "imageCredit": "Pedro Simões from Lisboa, Portugal",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Old_Portuguese_Tiles_O_Fado_%282861589727%29.jpg",
+    "audio": {
+      "title": "Fado in a small restaurant in Lisbon",
+      "credit": "kevp888",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "link": "https://freesound.org/people/kevp888/sounds/494992",
+      "excerpt": true,
+      "src": "music/fado.mp3"
+    }
+  },
+  {
+    "id": "qawwali",
+    "type": "music",
+    "title": "Qawwali",
+    "local": "قوالی",
+    "tags": [
+      "singing"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "Pakistan",
+      "India"
+    ],
+    "lat": 28.5913,
+    "lng": 77.2423,
+    "period": "medieval",
+    "when": "Thursday evenings at many Sufi shrines",
+    "summary": "Sufi devotional singing that builds, through repetition and rising rhythm, towards spiritual ecstasy.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Sufi shrines of South Asia, such as Nizamuddin Dargah in Delhi"
+      },
+      {
+        "label": "Began",
+        "value": "13th to 14th century"
+      },
+      {
+        "label": "First known",
+        "value": "Tradition credits the poet Amir Khusrau, a disciple of Nizamuddin Auliya"
+      },
+      {
+        "label": "Key figure",
+        "value": "Nusrat Fateh Ali Khan (1948 to 1997)"
+      }
+    ],
+    "story": "A qawwali party has a lead singer, supporting voices, harmonium, tabla and handclaps. Songs set Sufi poetry in Urdu, Persian or Punjabi, and the singers repeat and intensify key lines, raising the tempo so that listeners may be carried into a state of devotion.\n\nQawwali is sung at the dargahs, the tombs of Sufi saints, especially on Thursday evenings and at the annual urs festivals. In the late 20th century singers such as Nusrat Fateh Ali Khan brought it to audiences around the world.",
+    "sources": [
+      {
+        "label": "Wikipedia: Qawwali",
+        "url": "https://en.wikipedia.org/wiki/Qawwali"
+      }
+    ],
+    "image": "images/qawwali-1.jpg",
+    "imageAlt": "Qawwali",
+    "imageCredit": "Saswat swarup mishra",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Qawalli_at_Ajmer_Sharif_dargah.jpg"
+  }
+]

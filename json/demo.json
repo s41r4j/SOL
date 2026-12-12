@@ -1,0 +1,29 @@
+[
+  {
+    "entry": "kolam",
+    "date": "2025-12-21",
+    "place": "Mylapore, Chennai",
+    "note": "Demo entry: replace this photograph, date and note with your own.",
+    "image": "images/demo/kolam-2.jpg",
+    "imageCredit": "Vija0y, CC BY-SA 4.0",
+    "demo": true
+  },
+  {
+    "entry": "meenakshi-temple",
+    "date": "2025-12-27",
+    "place": "Madurai",
+    "note": "Demo entry: replace this photograph, date and note with your own.",
+    "image": "images/demo/meenakshi-temple-2.jpg",
+    "imageCredit": "எஸ்ஸார், CC BY 3.0",
+    "demo": true
+  },
+  {
+    "entry": "northern-lights",
+    "date": "2026-02",
+    "place": "Iceland",
+    "note": "Demo entry: replace this photograph, date and note with your own.",
+    "image": "images/demo/northern-lights-2.jpg",
+    "imageCredit": "Schnuffel2002, CC BY-SA 4.0",
+    "demo": true
+  }
+]

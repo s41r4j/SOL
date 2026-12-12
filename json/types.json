@@ -1,0 +1,47 @@
+[
+  {
+    "id": "culture",
+    "label": "Cultures & traditions",
+    "color": "#26231F"
+  },
+  {
+    "id": "art",
+    "label": "Art & craftsmanship",
+    "color": "#9C3B2A"
+  },
+  {
+    "id": "music",
+    "label": "Music, dance & theatre",
+    "color": "#7A2E5A"
+  },
+  {
+    "id": "food",
+    "label": "Food, drink & growing",
+    "color": "#B8892A"
+  },
+  {
+    "id": "arch",
+    "label": "Architecture & history",
+    "color": "#5E554C"
+  },
+  {
+    "id": "nature",
+    "label": "Nature & exploration",
+    "color": "#3D6B4F"
+  },
+  {
+    "id": "festival",
+    "label": "Festivals & rituals",
+    "color": "#5B4A8A"
+  },
+  {
+    "id": "philosophy",
+    "label": "Philosophy & ways of living",
+    "color": "#2F5D7A"
+  },
+  {
+    "id": "experience",
+    "label": "Experiences of a lifetime",
+    "color": "#C07A2A"
+  }
+]

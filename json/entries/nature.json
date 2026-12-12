@@ -1,0 +1,281 @@
+[
+  {
+    "id": "monarchs",
+    "type": "nature",
+    "title": "The monarch butterfly forests",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Mexico",
+      "United States",
+      "Canada"
+    ],
+    "lat": 19.6,
+    "lng": -100.25,
+    "period": "timeless",
+    "when": "November to March",
+    "summary": "Each autumn, eastern monarch butterflies fly up to roughly 4,000 km from Canada and the United States to fir forests in the mountains of central Mexico.",
+    "image": "images/monarchs-1.jpg",
+    "imageAlt": "Oyamel fir forest where the monarchs overwinter",
+    "imageCredit": "hspauldi",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Abies_religiosa_Chincua_5.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "An ancient migration"
+      },
+      {
+        "label": "Known to science",
+        "value": "Located in 1975 by Ken Brugger and Catalina Aguado"
+      },
+      {
+        "label": "Protected",
+        "value": "Biosphere reserve and World Heritage, 2008"
+      }
+    ],
+    "story": "No butterfly makes the round trip: it takes several generations to return north. They arrive around Día de Muertos, and some communities see them as returning souls.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Branches bowed under clusters of orange wings; on warm afternoons the air fills with them."
+      },
+      {
+        "heading": "Where and when",
+        "text": "The sanctuaries of El Rosario and Sierra Chincua in Michoacán, roughly November to March, best in January and February. Plant milkweed where you live."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Monarch Butterfly Biosphere Reserve",
+        "url": "https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve"
+      },
+      {
+        "label": "Wikipedia: Monarch butterfly migration",
+        "url": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration"
+      }
+    ]
+  },
+  {
+    "id": "fireflies",
+    "type": "nature",
+    "title": "Synchronous fireflies",
+    "regions": [
+      "The Americas",
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "United States",
+      "Malaysia"
+    ],
+    "lat": 35.66,
+    "lng": -83.58,
+    "period": "timeless",
+    "when": "Late May to mid June",
+    "summary": "In a few forests, fireflies of the species Photinus carolinus flash in unison, waves of light moving through the dark.",
+    "image": "images/fireflies-1.jpg",
+    "imageAlt": "A specimen of Photinus carolinus",
+    "imageCredit": "National Park Service",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:PhotinusCarolinus.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "An ancient summer spectacle"
+      },
+      {
+        "label": "Known to science",
+        "value": "Brought to scientists' attention by Lynn Faust in the 1990s"
+      },
+      {
+        "label": "Where",
+        "value": "Elkmont, Great Smoky Mountains"
+      }
+    ],
+    "story": "A rare natural spectacle that anyone can see without equipment, if they are patient and quiet.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Bursts of flashes followed by darkness, repeated, across a whole hillside."
+      },
+      {
+        "heading": "Where and when",
+        "text": "Elkmont in Great Smoky Mountains National Park for about two weeks between late May and mid June, by lottery. Mangrove fireflies in Malaysia synchronise too."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Photinus carolinus",
+        "url": "https://en.wikipedia.org/wiki/Photinus_carolinus"
+      },
+      {
+        "label": "National Park Service: Fireflies in the Smokies",
+        "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+      }
+    ]
+  },
+  {
+    "id": "uyuni",
+    "type": "nature",
+    "title": "Salar de Uyuni",
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Bolivia"
+    ],
+    "lat": -20.13,
+    "lng": -67.49,
+    "period": "timeless",
+    "when": "Mirror: roughly January to March",
+    "summary": "The world's largest salt flat, about 10,500 square kilometres, high on the Bolivian Altiplano.",
+    "image": "images/uyuni-1.jpg",
+    "imageAlt": "Salar de Uyuni",
+    "imageCredit": "Anouchka Unel",
+    "imageLicense": "FAL",
+    "imageLicenseUrl": "http://artlibre.org/licence/lal/en",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Salar_Uyuni_au01.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Left by prehistoric lakes that dried thousands of years ago"
+      },
+      {
+        "label": "Size",
+        "value": "About 10,500 km²"
+      },
+      {
+        "label": "Where",
+        "value": "Altiplano, Bolivia"
+      }
+    ],
+    "story": "After rain, a thin film of water turns it into a mirror where the horizon disappears.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Hexagonal salt crusts in the dry season; reflected sky in the wet; flamingos at the coloured lagoons to the south."
+      },
+      {
+        "heading": "Where and when",
+        "text": "Multi-day jeep tours from Uyuni. The mirror effect is most likely from January to March. Nights are very cold."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Salar de Uyuni",
+        "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      }
+    ]
+  },
+  {
+    "id": "dawn-chorus",
+    "type": "nature",
+    "title": "The dawn chorus",
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere with birds"
+    ],
+    "period": "timeless",
+    "when": "Spring, just before sunrise",
+    "summary": "In spring, birds sing most intensely around first light, as they defend territories and seek mates.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "As old as songbirds"
+      },
+      {
+        "label": "Celebrated",
+        "value": "International Dawn Chorus Day, first Sunday in May, begun in the UK in the 1980s"
+      },
+      {
+        "label": "Where",
+        "value": "Everywhere"
+      }
+    ],
+    "story": "One of the great free concerts on Earth, and one that can be heard from a city balcony.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Thrushes and robins first, then wave after wave of other species as the light grows."
+      },
+      {
+        "heading": "Where and when",
+        "text": "Get up an hour before sunrise in spring. International Dawn Chorus Day falls on the first Sunday in May."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Dawn chorus (birds)",
+        "url": "https://en.wikipedia.org/wiki/Dawn_chorus_(birds)"
+      }
+    ],
+    "image": "images/dawn-chorus-1.jpg",
+    "imageAlt": "The dawn chorus",
+    "imageCredit": "Francis C. Franklin",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg"
+  },
+  {
+    "id": "hanami",
+    "type": "nature",
+    "title": "Hanami, cherry-blossom viewing",
+    "culture": "japan",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.01,
+    "lng": 135.77,
+    "period": "medieval",
+    "when": "Late March to early April (central Japan)",
+    "summary": "Gathering under flowering trees to eat, drink and look.",
+    "image": "images/hanami-1.jpg",
+    "imageAlt": "Hanami, cherry-blossom viewing",
+    "imageCredit": "Unknown",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Castle_Himeji_sakura02.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Nara period with plum blossom; cherry from the Heian period"
+      },
+      {
+        "label": "First known",
+        "value": "Emperor Saga's blossom parties at court, 9th century"
+      },
+      {
+        "label": "Where",
+        "value": "Japan"
+      }
+    ],
+    "story": "In the Nara period the custom favoured plum blossom; cherry later took its place.\n\nThe blossoms last about a week, an annual lesson in impermanence. Kyoto's blossom dates have been recorded for over a thousand years, one of the longest records of its kind.",
+    "sections": [
+      {
+        "heading": "What you will see",
+        "text": "Picnics under the trees by day, lantern-lit blossoms at night, petals on the rivers."
+      },
+      {
+        "heading": "Where and when",
+        "text": "Late March to early April in Tokyo and Kyoto; January in Okinawa; May in Hokkaido. Blossom forecasts are published each spring. Any flowering tree near you will do."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Hanami",
+        "url": "https://en.wikipedia.org/wiki/Hanami"
+      },
+      {
+        "label": "Wikipedia: Cherry blossom",
+        "url": "https://en.wikipedia.org/wiki/Cherry_blossom"
+      }
+    ]
+  }
+]

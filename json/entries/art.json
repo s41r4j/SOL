@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "kintsugi",
+    "type": "art",
+    "title": "Kintsugi",
+    "culture": "japan",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35,
+    "lng": 135.8,
+    "period": "early-modern",
+    "summary": "A Japanese method of mending broken ceramics with urushi lacquer dusted with powdered gold.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "15th to 17th century; gold repairs documented in the Edo period"
+      },
+      {
+        "label": "Origin",
+        "value": "Japan, alongside the tea ceremony"
+      },
+      {
+        "label": "First known",
+        "value": "No single inventor; legend points to a commission by the shogun Ashikaga Yoshimasa"
+      }
+    ],
+    "story": "It grew up alongside the tea ceremony, where old, repaired bowls were valued.\n\nThe repair is not hidden. The break becomes part of the object's history, an idea close to wabi-sabi.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Fine gold seams following the path of the fracture, sometimes with missing pieces filled with lacquer or with shards from another pot."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Workshops teach the full urushi process over several sessions. Real urushi can cause a strong skin reaction, so learn with a teacher; simpler kits use synthetic resin and are not food-safe."
+      }
+    ],
+    "folklore": {
+      "told": "A story says the shogun Ashikaga Yoshimasa sent a cracked Chinese bowl for repair in the fifteenth century and, disliking the metal staples, asked craftsmen for something more beautiful.",
+      "record": "The story is a legend. Lacquer repair is far older, and gold-finished mending is documented from the Edo period."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Kintsugi",
+        "url": "https://en.wikipedia.org/wiki/Kintsugi"
+      },
+      {
+        "label": "Wikipedia: Urushiol",
+        "url": "https://en.wikipedia.org/wiki/Urushiol"
+      }
+    ],
+    "image": "images/kintsugi-1.jpg",
+    "imageAlt": "Kintsugi",
+    "imageCredit": "D-Kuru",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kintsugi_on_broken_Ky%C5%ABsu_lid-top_PNr%C2%B01257.jpg"
+  },
+  {
+    "id": "ukiyo-e",
+    "type": "art",
+    "title": "Ukiyo-e woodblock prints",
+    "culture": "japan",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.68,
+    "lng": 139.76,
+    "period": "early-modern",
+    "summary": "Pictures of the floating world: prints made in Edo (Tokyo) from the seventeenth to the nineteenth century, showing actors, courtesans, travel and landscape.",
+    "image": "images/ukiyo-e-1.jpg",
+    "imageAlt": "Ukiyo-e woodblock prints",
+    "imageCredit": "Katsushika Hokusai",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Late 17th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Edo (today's Tokyo)"
+      },
+      {
+        "label": "First known",
+        "value": "Hishikawa Moronobu, often called the first ukiyo-e master"
+      },
+      {
+        "label": "Famous names",
+        "value": "Hokusai, Hiroshige, Utamaro"
+      }
+    ],
+    "story": "Affordable prints brought art to city dwellers. Hokusai's Great Wave (c. 1831) and Hiroshige's Tōkaidō views later shaped European painters through Japonisme.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Flat areas of colour, bold outlines, unusual cropping, and soft gradations printed by hand-wiping the block."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "A print was a collaboration of artist, carver, printer and publisher. Mokuhanga, the water-based printmaking method, is taught in workshops worldwide and needs little equipment."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ukiyo-e",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      },
+      {
+        "label": "Wikipedia: The Great Wave off Kanagawa",
+        "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+      },
+      {
+        "label": "Wikipedia: Mokuhanga",
+        "url": "https://en.wikipedia.org/wiki/Mokuhanga"
+      }
+    ]
+  },
+  {
+    "id": "mithila-painting",
+    "type": "art",
+    "title": "Mithila painting",
+    "local": "मधुबनी चित्रकला",
+    "culture": "mithila",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India (Bihar)",
+      "Nepal"
+    ],
+    "lat": 26.35,
+    "lng": 86.07,
+    "period": "ancient",
+    "summary": "Painted by women on the walls and floors of homes in the Mithila region, especially for weddings, where the kohbar room is covered with images of fertility and union.",
+    "image": "images/mithila-painting-1.jpg",
+    "imageAlt": "Mithila painting",
+    "imageCredit": "toyin adepoju",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Madhubani_Mahavidyas.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "An old wall tradition; on paper from the 1960s"
+      },
+      {
+        "label": "Origin",
+        "value": "Mithila, north Bihar and Nepal"
+      },
+      {
+        "label": "Key figures",
+        "value": "Sita Devi, Ganga Devi, Baua Devi; first documented by W. G. Archer in 1934"
+      }
+    ],
+    "story": "After the 1934 earthquake, a British officer, W. G. Archer, photographed paintings revealed in damaged houses. During a drought in the 1960s, painters began working on paper, and artists such as Sita Devi, Ganga Devi and Baua Devi became celebrated.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "No empty space: double outlines, fish, birds, lotus, sun and moon, filled with hatching or bright colour, depending on the style (bharni, kachni, godna and others)."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Madhubani and Jitwarpur in Bihar, and Janakpur in Nepal, have training centres. Paper and natural pigments make it accessible to learn from home with a teacher online."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Madhubani art",
+        "url": "https://en.wikipedia.org/wiki/Madhubani_art"
+      },
+      {
+        "label": "Wikipedia: Sita Devi (painter)",
+        "url": "https://en.wikipedia.org/wiki/Sita_Devi_(painter)"
+      },
+      {
+        "label": "Wikipedia: Ganga Devi",
+        "url": "https://en.wikipedia.org/wiki/Ganga_Devi"
+      }
+    ]
+  },
+  {
+    "id": "warli-painting",
+    "type": "art",
+    "title": "Warli painting",
+    "local": "वारली चित्रकला",
+    "culture": "warli",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India (Maharashtra)"
+    ],
+    "lat": 19.95,
+    "lng": 72.75,
+    "period": "ancient",
+    "summary": "White rice-paste painting on red earth walls, made by the Warli for weddings and harvests.",
+    "image": "images/warli-painting-1.jpg",
+    "imageAlt": "Warli painting",
+    "imageCredit": "Abhishekjoshi",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Painted_prayers,_Warli_paintings,_at_Sanskriti_Kendra,_Anandagram,_New_Delhi.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "An old wall tradition; on paper from the 1970s"
+      },
+      {
+        "label": "Origin",
+        "value": "Warli Adivasi community, Palghar, Maharashtra"
+      },
+      {
+        "label": "Key figure",
+        "value": "Jivya Soma Mashe (1934 to 2018)"
+      }
+    ],
+    "story": "It records communal life: farming, fishing, dancing, and the tarpa player at the centre of a spiral of dancers. Jivya Soma Mashe brought it to galleries from the 1970s.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "A grammar of circle (sun and moon), triangle (mountains and trees) and square (sacred enclosure); people as two triangles joined at the tip."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Learn from Warli artists in Dahanu and Palghar or through artist-led online classes, and credit the community when you use what you learn."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Warli painting",
+        "url": "https://en.wikipedia.org/wiki/Warli_painting"
+      },
+      {
+        "label": "Wikipedia: Jivya Soma Mashe",
+        "url": "https://en.wikipedia.org/wiki/Jivya_Soma_Mashe"
+      }
+    ]
+  },
+  {
+    "id": "persian-miniature",
+    "type": "art",
+    "title": "Persian miniature painting",
+    "culture": "persian",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Iran",
+      "Afghanistan",
+      "Uzbekistan"
+    ],
+    "lat": 34.35,
+    "lng": 62.2,
+    "period": "medieval",
+    "summary": "Paintings made to illustrate manuscripts of poetry and history, flourishing under the Timurids in Herat and the Safavids in Tabriz and Isfahan.",
+    "image": "images/persian-miniature-1.jpg",
+    "imageAlt": "Persian miniature painting",
+    "imageCredit": "Kamāl ud-Dīn Behzād",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "13th century, flowering in the 15th and 16th"
+      },
+      {
+        "label": "Origin",
+        "value": "Persian court workshops in Tabriz, Herat and Isfahan"
+      },
+      {
+        "label": "Key figure",
+        "value": "Kamāl ud-Dīn Behzād (c. 1450 to 1535)"
+      }
+    ],
+    "story": "Kamāl ud-Dīn Behzād (c. 1450 to 1535) is its most famous master. The Shahnameh made for Shah Tahmasp contained about 258 paintings.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Raised viewpoints, gardens in perpetual spring, jewel colours from lapis lazuli and malachite, gold, and calligraphy woven into the image."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Isfahan and Herat still have workshops; museums with Persian manuscripts include the Metropolitan Museum, the British Library and the Aga Khan Museum. Shahzia Sikander's work shows how the form lives today."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Persian miniature",
+        "url": "https://en.wikipedia.org/wiki/Persian_miniature"
+      },
+      {
+        "label": "Wikipedia: Kamāl ud-Dīn Behzād",
+        "url": "https://en.wikipedia.org/wiki/Kamāl_ud-Dīn_Behzād"
+      },
+      {
+        "label": "Wikipedia: Shahnameh of Shah Tahmasp",
+        "url": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp"
+      }
+    ]
+  },
+  {
+    "id": "chinese-calligraphy",
+    "type": "art",
+    "title": "Chinese calligraphy",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "China",
+      "Taiwan",
+      "and across East Asia"
+    ],
+    "lat": 34.3,
+    "lng": 108.9,
+    "period": "ancient",
+    "summary": "Writing with brush and ink, practised for more than two thousand years and recognised by UNESCO.",
+    "image": "images/chinese-calligraphy-1.jpg",
+    "imageAlt": "Chinese calligraphy",
+    "imageCredit": "Wang Xianzhi（344–386）",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Wang_Xianzhi_Imitation_by_Tang_Dynasty.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "With Chinese writing; oracle-bone script c. 1200 BCE"
+      },
+      {
+        "label": "Origin",
+        "value": "China"
+      },
+      {
+        "label": "Key figure",
+        "value": "Wang Xizhi (303 to 361), the 'Sage of Calligraphy'"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2009"
+      }
+    ],
+    "story": "The four treasures of the study are brush, ink, paper and inkstone. The fourth-century master Wang Xizhi's Preface to the Orchid Pavilion (353 CE) is the most admired work in the tradition.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Scripts from seal and clerical to regular, running and cursive; the pressure, speed and rhythm of the brush; balance between ink and empty space."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Practice is the art: copying classic models, stroke by stroke. Community centres and universities offer classes, and the materials are inexpensive."
+      }
+    ],
+    "folklore": {
+      "told": "Tradition holds that Emperor Taizong loved the Orchid Pavilion preface so much that the original was buried with him.",
+      "record": "The original is lost. What survives are Tang-dynasty copies and tracings."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Chinese calligraphy",
+        "url": "https://en.wikipedia.org/wiki/Chinese_calligraphy"
+      },
+      {
+        "label": "Wikipedia: Lantingji Xu",
+        "url": "https://en.wikipedia.org/wiki/Lantingji_Xu"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "mexican-muralism",
+    "type": "art",
+    "title": "Mexican muralism",
+    "culture": "mexico",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Mexico"
+    ],
+    "lat": 19.43,
+    "lng": -99.13,
+    "period": "modern",
+    "summary": "From the early 1920s, after the Revolution, the education minister José Vasconcelos commissioned artists to paint public walls.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "1921 to 1922"
+      },
+      {
+        "label": "Origin",
+        "value": "Mexico City, after the Revolution"
+      },
+      {
+        "label": "Key figures",
+        "value": "Patron José Vasconcelos; painters Diego Rivera, José Clemente Orozco, David Alfaro Siqueiros"
+      }
+    ],
+    "story": "Diego Rivera, José Clemente Orozco and David Alfaro Siqueiros painted history and labour for people who could not read, and influenced public art across the Americas.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Monumental figures, crowded histories, Indigenous and working people as protagonists, and in Siqueiros, experimental industrial paints."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Visit Rivera's murals at the National Palace in Mexico City and Orozco's at the Hospicio Cabañas in Guadalajara. Many cities have community mural projects you can join."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Mexican muralism",
+        "url": "https://en.wikipedia.org/wiki/Mexican_muralism"
+      },
+      {
+        "label": "Wikipedia: Diego Rivera",
+        "url": "https://en.wikipedia.org/wiki/Diego_Rivera"
+      },
+      {
+        "label": "Wikipedia: José Clemente Orozco",
+        "url": "https://en.wikipedia.org/wiki/José_Clemente_Orozco"
+      }
+    ]
+  },
+  {
+    "id": "aboriginal-art",
+    "type": "art",
+    "title": "Aboriginal Australian art",
+    "culture": "first-australians",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "Oceania"
+    ],
+    "places": [
+      "Australia"
+    ],
+    "lat": -23.3,
+    "lng": 131.9,
+    "period": "ancient",
+    "summary": "Art on rock, bark, bodies, sand and later canvas, made by hundreds of nations over tens of thousands of years.",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Tens of thousands of years ago; the desert painting movement in 1971"
+      },
+      {
+        "label": "Origin",
+        "value": "Hundreds of Aboriginal nations across Australia"
+      },
+      {
+        "label": "Turning point",
+        "value": "Papunya, 1971, with the teacher Geoffrey Bardon"
+      }
+    ],
+    "story": "In 1971 at Papunya, Western Desert men began painting on boards with a teacher's encouragement, founding a movement that brought Aboriginal art to the world. Every painting belongs to a particular artist, family and Country.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Styles differ greatly by region: cross-hatched rarrk and x-ray figures in Arnhem Land, fields of dots in the desert, ochre on bark, contemporary photography and installation."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Visit Aboriginal-owned art centres or major collections such as the National Gallery of Australia. Buy from sources that follow the Indigenous Art Code, and never copy designs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Australian Aboriginal art",
+        "url": "https://en.wikipedia.org/wiki/Australian_Aboriginal_art"
+      },
+      {
+        "label": "Wikipedia: Papunya Tula",
+        "url": "https://en.wikipedia.org/wiki/Papunya_Tula"
+      },
+      {
+        "label": "Indigenous Art Code",
+        "url": "https://indigenousartcode.org"
+      }
+    ]
+  },
+  {
+    "id": "duodji",
+    "type": "art",
+    "title": "Duodji",
+    "culture": "sami",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "The Arctic",
+      "Europe"
+    ],
+    "places": [
+      "Norway",
+      "Sweden",
+      "Finland",
+      "Russia"
+    ],
+    "lat": 69,
+    "lng": 23,
+    "period": "ancient",
+    "summary": "Sámi handicraft: knives with antler handles, birch-burl cups called guksi, leather bags, woven bands and pewter embroidery.",
+    "image": "images/duodji-1.jpg",
+    "imageAlt": "Duodji",
+    "imageCredit": "—Estormiz 06:41, 10 September 2006 (UTC)",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kuksa_2006_09_09.JPG",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient, and still made"
+      },
+      {
+        "label": "Origin",
+        "value": "Sápmi"
+      },
+      {
+        "label": "Marked by",
+        "value": "The Sámi Duodji label for work by Sámi makers"
+      }
+    ],
+    "story": "Objects are made to be used in a mobile life, and beauty follows function. An authenticity label, Sámi Duodji, marks work made by Sámi craftspeople.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Engraved antler with fine geometric lines, burl cups polished by use, bright woven bands in the colours of each region."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "The Jokkmokk Winter Market and Sámi museums such as Ájtte sell work directly from makers. Some Sámi schools offer duodji courses."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Duodji",
+        "url": "https://en.wikipedia.org/wiki/Duodji"
+      },
+      {
+        "label": "Wikipedia: Ájtte",
+        "url": "https://en.wikipedia.org/wiki/Ájtte"
+      }
+    ]
+  },
+  {
+    "id": "batik",
+    "type": "art",
+    "title": "Batik",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Indonesia"
+    ],
+    "lat": -7.8,
+    "lng": 110.36,
+    "period": "early-modern",
+    "summary": "Cloth patterned by drawing hot wax with a small copper pen (canting) or stamp (cap), then dyeing; the wax resists the dye.",
+    "image": "images/batik-1.jpg",
+    "imageAlt": "Batik",
+    "imageCredit": "Fpangestuphotographer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Batik_Trusmi_Cirebon_(23).jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old in Java"
+      },
+      {
+        "label": "Origin",
+        "value": "Java, Indonesia: Yogyakarta, Solo, Pekalongan"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2009; National Batik Day is 2 October"
+      }
+    ],
+    "story": "Indonesian batik is recognised by UNESCO.\n\nBatik marks life events from birth to burial. In the Javanese courts some patterns, such as parang, were once reserved for royalty.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Fine crackle lines where dye seeps through broken wax, layered browns and indigos in Yogyakarta and Solo, brighter coastal colours from Pekalongan."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Yogyakarta and Pekalongan have batik museums and classes. The basics, wax, cotton and dye, can be learned in a weekend."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Batik",
+        "url": "https://en.wikipedia.org/wiki/Batik"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "kente",
+    "type": "art",
+    "title": "Kente",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Ghana",
+      "Togo"
+    ],
+    "lat": 6.79,
+    "lng": -1.44,
+    "period": "early-modern",
+    "summary": "Cloth woven by the Asante and Ewe peoples in narrow strips on a horizontal treadle loom, then sewn edge to edge.",
+    "image": "images/kente-1.jpg",
+    "imageAlt": "Kente",
+    "imageCredit": "Bottracker",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kent_wove.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "By the 17th century, in the Asante kingdom"
+      },
+      {
+        "label": "Origin",
+        "value": "Bonwire (Asante) and Ewe weaving towns, Ghana"
+      },
+      {
+        "label": "First known",
+        "value": "Legend names two Bonwire weavers, Kurugu and Ameyaw"
+      }
+    ],
+    "story": "Each pattern has a name, often a proverb or a historical reference, and kente is worn at the most important occasions.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Blocks of colour alternating with fine warp stripes; Asante kente is often silk-bright, Ewe kente often includes figures."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Bonwire, near Kumasi, and Agotime in the Volta Region are weaving centres where you can watch, learn and buy directly from weavers."
+      }
+    ],
+    "folklore": {
+      "told": "An Asante story tells of two friends who learned to weave by watching Ananse the spider spin its web.",
+      "record": "Strip weaving in West Africa is centuries old; kente as we know it developed in the Asante kingdom and among the Ewe."
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Kente cloth",
+        "url": "https://en.wikipedia.org/wiki/Kente_cloth"
+      }
+    ]
+  },
+  {
+    "id": "tatreez",
+    "type": "art",
+    "title": "Palestinian embroidery",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Palestine",
+      "and the Palestinian diaspora"
+    ],
+    "lat": 31.9,
+    "lng": 35.2,
+    "period": "early-modern",
+    "summary": "Tatreez, cross-stitch embroidery traditionally sewn by women on dresses (thobes), cushions and shawls.",
+    "image": "images/tatreez-1.jpg",
+    "imageAlt": "Palestinian embroidery",
+    "imageCredit": "Taken either by the American Colony Photo Department or its successor, the Matson Photo Service.",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Ramallah_woman_15029v.jpg",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old; well documented on 19th-century dresses"
+      },
+      {
+        "label": "Origin",
+        "value": "Palestinian villages and towns"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2021"
+      }
+    ],
+    "story": "It was added to UNESCO's list in 2021.\n\nMotifs and colours once told which village or region a woman came from. Today tatreez is a living record of places and families.",
+    "sections": [
+      {
+        "heading": "What to look for",
+        "text": "Dense red cross-stitch panels on the chest and sides, cypress trees and stars; Bethlehem's couched gold and silk."
+      },
+      {
+        "heading": "How to experience or learn it",
+        "text": "Community workshops and embroidery cooperatives teach tatreez in many cities; pattern books and online classes help you start."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Palestinian embroidery",
+        "url": "https://en.wikipedia.org/wiki/Palestinian_embroidery"
+      },
+      {
+        "label": "UNESCO Intangible Cultural Heritage lists",
+        "url": "https://ich.unesco.org/en/lists"
+      }
+    ]
+  },
+  {
+    "id": "tanjore-painting",
+    "type": "art",
+    "title": "Tanjore painting",
+    "local": "தஞ்சாவூர் ஓவியம்",
+    "culture": "tamil",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.787,
+    "lng": 79.1378,
+    "period": "early-modern",
+    "summary": "Devotional panels raised with gesso and finished in gold leaf and coloured glass.",
+    "image": "images/tanjore-painting-1.jpg",
+    "imageAlt": "Tanjore painting",
+    "imageCredit": "Klien rai",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Thanjavur_art_from_south_India.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Thanjavur, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chola Nadu, The Kaveri delta, around Thanjavur and Tiruchirappalli"
+      },
+      {
+        "label": "Began",
+        "value": "16th century under the Nayaks; flourished at the Maratha court from 1674"
+      },
+      {
+        "label": "Origin",
+        "value": "Thanjavur, Tamil Nadu"
+      },
+      {
+        "label": "Key patron",
+        "value": "Serfoji II (ruled 1798 to 1832)"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag"
+      }
+    ],
+    "story": "Tanjore painting grew in Thanjavur under the Nayak rulers and reached its height at the Maratha court, where painters made devotional panels for shrines, palaces and homes. A wooden board is covered in cloth and a paste of chalk and glue, built up into raised areas that are then covered in gold leaf and set with glass or semi-precious stones.\n\nThe figures are calm, rounded and frontal: Krishna as a child, Rama's court, Lakshmi and Saraswati. The rich surfaces were designed to glow in lamplight. Today Thanjavur and Tiruchirappalli families still paint them, and the style carries a Geographical Indication tag.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_painting"
+      }
+    ]
+  },
+  {
+    "id": "swamimalai-bronze",
+    "type": "art",
+    "title": "Swamimalai bronze icons",
+    "culture": "tamil",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.9578,
+    "lng": 79.3311,
+    "period": "medieval",
+    "summary": "Icons modelled in wax, coated in Kaveri clay, then cast in bronze.",
+    "image": "images/swamimalai-bronze-1.jpg",
+    "imageAlt": "A Chola-period bronze Nataraja, cast by the same lost-wax method",
+    "imageCredit": "Unknown",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Swamimalai, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chola Nadu, The Kaveri delta, around Thanjavur and Tiruchirappalli"
+      },
+      {
+        "label": "Began",
+        "value": "Chola period, 9th to 13th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Swamimalai, near Kumbakonam"
+      },
+      {
+        "label": "Kept by",
+        "value": "Sthapathi families of casters"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag"
+      }
+    ],
+    "story": "Swamimalai continues the lost-wax casting of the Chola bronzes, among the most admired metal sculptures in the world. A figure is modelled in beeswax and resin, coated in fine clay from the Kaveri's banks, then heated so the wax runs out and molten metal can take its place.\n\nEach mould is used once. The Sthapathi families who do this work follow proportions set down in old treatises, and finish each icon by hand with chisels and files. The craft carries a GI tag.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swamimalai"
+      }
+    ]
+  },
+  {
+    "id": "kanchipuram-silk",
+    "type": "art",
+    "title": "Kanchipuram silk",
+    "local": "காஞ்சிப் பட்டு",
+    "culture": "tamil",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 12.8342,
+    "lng": 79.7036,
+    "period": "medieval",
+    "summary": "Heavy mulberry-silk saris whose contrasting borders are interlocked into the body by hand.",
+    "image": "images/kanchipuram-silk-1.jpg",
+    "imageAlt": "Kanchipuram silk",
+    "imageCredit": "Kamal Venkit",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kanchipuram_sarees_(7642282772).jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Kanchipuram, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Tondai Nadu, north Tamil Nadu, around Chennai, Kanchipuram and Vellore"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old; weavers trace their craft to the sage Markanda"
+      },
+      {
+        "label": "Origin",
+        "value": "Kanchipuram, Tamil Nadu"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag, 2005"
+      }
+    ],
+    "story": "Kanchipuram, an ancient temple city, has woven silk for centuries; its weavers trace their craft to the sage Markanda, said to have woven cloth for the gods. The saris are made from heavy mulberry silk with zari, thread wrapped in silver and gold.\n\nTheir defining feature is korvai, a technique in which the border and body are woven separately in contrasting colours and interlocked by hand, so firmly that the border will not tear away. Motifs come from temple carvings, birds, checks and stripes. Kanchipuram silk has carried a GI tag since 2005.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanchipuram_silk_sari"
+      }
+    ]
+  },
+  {
+    "id": "athangudi-tiles",
+    "type": "art",
+    "title": "Athangudi tiles",
+    "culture": "tamil",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 10.1736,
+    "lng": 78.7178,
+    "period": "modern",
+    "summary": "Handmade cement tiles, poured on glass and cured in water. No kiln is used.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Athangudi, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "Chettinad, The Nattukottai Chettiar heartland around Karaikudi, within the old Pandya country"
+      },
+      {
+        "label": "Began",
+        "value": "Early 20th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Athangudi village, Chettinad"
+      },
+      {
+        "label": "Made by",
+        "value": "Hand, poured on glass and cured in water"
+      }
+    ],
+    "story": "Athangudi tiles are named after the village near Karaikudi where they are made by hand. A pattern frame is laid on a sheet of glass and filled with coloured cement, then covered with a backing of sand and cement.\n\nThe tiles are cured in water rather than fired in a kiln, and the glass gives them a natural gloss that deepens with use. They became a signature of Chettinad mansions and are popular again in new homes.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Athangudi_tiles"
+      }
+    ],
+    "image": "images/athangudi-tiles-1.jpg",
+    "imageAlt": "Athangudi tiles",
+    "imageCredit": "Saif Arash",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Athangudi_tiles_01.jpg"
+  },
+  {
+    "id": "toda-embroidery",
+    "type": "art",
+    "title": "Toda embroidery",
+    "local": "Pukhoor",
+    "culture": "tamil",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 11.4102,
+    "lng": 76.695,
+    "period": "early-modern",
+    "summary": "Red and black geometric embroidery on white cloth, worn as the puthukuli shawl.",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Ooty, the Nilgiris, Tamil Nadu"
+      },
+      {
+        "label": "Region",
+        "value": "The Nilgiris, The Blue Mountains, home of the Toda, Kota, Badaga and other peoples"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Toda women of the Nilgiri hills"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag, 2013"
+      }
+    ],
+    "story": "The Toda are a small pastoral community of the Nilgiri hills. Toda women embroider the puthukuli, a white cotton shawl with red and black bands, in a technique the community calls pukhoor.\n\nThe patterns are geometric and counted thread by thread, with no drawing beforehand, and the work looks the same on both sides. Toda embroidery was given a GI tag in 2013, and women's cooperatives sell it directly.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toda_embroidery"
+      }
+    ],
+    "image": "images/toda-embroidery-1.jpg",
+    "imageAlt": "Toda embroidery",
+    "imageCredit": "Niranjan Ramamurthy",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Toda_embroidery_and_poothkuli_shawls%2C_National_Crafts_Museum%2C_New_Delhi.jpg"
+  },
+  {
+    "id": "channapatna-toys",
+    "type": "art",
+    "title": "Channapatna toys",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 12.6518,
+    "lng": 77.2086,
+    "period": "early-modern",
+    "summary": "Turned wooden toys, coloured with lacquer and vegetable dyes.",
+    "image": "images/channapatna-toys-1.jpg",
+    "imageAlt": "Channapatna toys",
+    "imageCredit": "Pratheepps",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Wooden_toys.JPG",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Channapatna, Karnataka"
+      },
+      {
+        "label": "Began",
+        "value": "18th century, by tradition under Tipu Sultan"
+      },
+      {
+        "label": "Origin",
+        "value": "Channapatna, Karnataka"
+      },
+      {
+        "label": "Key figure",
+        "value": "Bavas Miyan, who modernised the craft in the 20th century"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag"
+      }
+    ],
+    "story": "Channapatna, between Bengaluru and Mysuru, is called the toy town of Karnataka. By tradition the craft took root under Tipu Sultan in the 18th century, and in the 20th century the artisan Bavas Miyan introduced new techniques that helped it survive.\n\nToys are turned on a lathe from soft ivory wood and coloured with lacquer and vegetable dyes, then polished smooth. The craft carries a GI tag, and makers continue to adapt it with new designs.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Channapatna_toys"
+      }
+    ]
+  },
+  {
+    "id": "paithani",
+    "type": "art",
+    "title": "Paithani",
+    "local": "पैठणी",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 20.0424,
+    "lng": 74.4894,
+    "period": "ancient",
+    "summary": "Silk saris with peacocks and lotuses woven into gold borders.",
+    "image": "images/paithani-1.jpg",
+    "imageAlt": "Paithani",
+    "imageCredit": "Los Angeles County Museum of Art",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Paithani_Bridal_Sari_LACMA_M.75.4.23_(2_of_2).jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Yeola, Nashik, Maharashtra"
+      },
+      {
+        "label": "Began",
+        "value": "By tradition, over 2,000 years ago in Paithan"
+      },
+      {
+        "label": "Origin",
+        "value": "Paithan; woven today mostly in Yeola"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag"
+      }
+    ],
+    "story": "Paithani saris are named after Paithan, an ancient town on the Godavari, though most are woven today in Yeola near Nashik. They are made of fine silk with borders and end pieces in zari.\n\nThe weavers use a tapestry technique to create motifs such as peacocks, parrots and lotuses, so the design looks almost the same on both sides. A single sari can take weeks or months to weave, and it is often a treasured wedding garment.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paithani"
+      }
+    ]
+  },
+  {
+    "id": "pashmina",
+    "type": "art",
+    "title": "Pashmina",
+    "tags": [
+      "craft"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 34.0837,
+    "lng": 74.7973,
+    "period": "early-modern",
+    "summary": "Fine winter wool, spun and woven by hand into shawls light enough to pass through a ring.",
+    "image": "images/pashmina-1.jpg",
+    "imageAlt": "Pashmina",
+    "imageCredit": "Unknown Kashmiri weaver, c. 1840",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Mandala_Chandar,_Kashmir_1840.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Srinagar, Jammu and Kashmir"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old"
+      },
+      {
+        "label": "Origin",
+        "value": "Changthangi goats of Ladakh; weaving in Kashmir"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag (Kashmir Pashmina), 2008"
+      }
+    ],
+    "story": "Pashmina comes from the soft undercoat of the Changthangi goat, which lives on the high plateaus of Ladakh. The fibre is gathered in spring, cleaned and spun by hand, usually by women, then woven by hand in Kashmir.\n\nThe finest shawls are so light they are said to pass through a ring. Kashmiri shawls became famous worldwide in the 18th and 19th centuries, and Kashmir Pashmina received a GI tag in 2008.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pashmina"
+      }
+    ]
+  },
+  {
+    "id": "pattachitra",
+    "type": "art",
+    "title": "Pattachitra",
+    "local": "ପଟ୍ଟଚିତ୍ର",
+    "tags": [
+      "painting"
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 19.8236,
+    "lng": 85.8486,
+    "period": "medieval",
+    "summary": "Cloth painting in natural colours, with fine borders and stories of Krishna and Jagannath.",
+    "image": "images/pattachitra-1.jpg",
+    "imageAlt": "Pattachitra",
+    "imageCredit": "Satya Narayan Baral",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Odisha_Pattachitara_Depicting_Unconditional_Love_between_Radha_Krushna.jpg",
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Raghurajpur, Odisha"
+      },
+      {
+        "label": "Began",
+        "value": "Centuries old, tied to the Jagannath temple"
+      },
+      {
+        "label": "Origin",
+        "value": "Raghurajpur and Puri, Odisha"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag"
+      }
+    ],
+    "story": "Pattachitra, 'painting on cloth', is a tradition of Odisha closely tied to the Jagannath temple in Puri. Painters prepare cloth with chalk and gum, then paint with colours made from stones, shells and lamp-black.\n\nThe village of Raghurajpur is entirely given to the craft, with painters working in their homes. Pictures show Jagannath, Krishna and the epics, framed by fine decorative borders. The form also appears on palm leaves, wood and walls.",
+    "sources": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pattachitra"
+      }
+    ]
+  }
+]
