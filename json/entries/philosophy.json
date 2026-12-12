@@ -301,7 +301,7 @@
         "value": "China"
       }
     ],
-    "story": "Acting in harmony with the way of things, like water finding its course, instead of forcing.",
+    "story": "Imagine someone trying to help a conversation along by filling every pause. At some point the most useful thing they can do is leave a little room. The other person has time to find the words.\n\nThe Chinese term wu wei is often rendered as “nonaction”. In the Laozi it raises a question about motive. How much of what we do comes from the wish to secure a particular outcome for ourselves? The question matters to a ruler governing a country as much as to a person listening to a friend.",
     "sections": [
       {
         "heading": "In practice",
@@ -309,10 +309,14 @@
       },
       {
         "heading": "Try it",
-        "text": "Notice where you are forcing something that would go better if you followed its grain."
+        "text": "The next time a friend pauses mid-sentence, wait before offering the word you think they want. Notice what happens in the silence."
       }
     ],
     "sources": [
+      {
+        "label": "Laozi · Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/laozi/"
+      },
       {
         "label": "Wikipedia: Wu wei",
         "url": "https://en.wikipedia.org/wiki/Wu_wei"
@@ -323,10 +327,52 @@
       }
     ],
     "image": "images/wu-wei-1.jpg",
-    "imageAlt": "Wu wei",
+    "imageAlt": "Overlapping hills fade into mist along the Li River near Guilin, China.",
     "imageCredit": "Dcrjsr",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLink": "https://commons.wikimedia.org/wiki/File:Li_River_8_hills_in_mist_near_Guilin.jpg"
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Li_River_8_hills_in_mist_near_Guilin.jpg",
+    "related": [
+      "chinese-calligraphy",
+      "forest-bathing",
+      "wabi-sabi",
+      "elders-stories"
+    ]
+  },
+  {
+    "id": "epicureanism",
+    "type": "philosophy",
+    "title": "The garden of Epicurus",
+    "related": [
+      "stoicism"
+    ],
+    "period": "ancient",
+    "story": "Epicurus taught in a garden in Athens around 300 BCE. He asked what different desires cost us. Hunger can be satisfied with simple food. The desire to be admired has no obvious stopping point. Friendship matters in part because it gives people confidence in one another.",
+    "sections": [
+      {
+        "heading": "A question for dinner",
+        "text": "Think of something you have wanted this week. What discomfort would getting it remove? What new worries might come with keeping it?"
+      }
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "Greece"
+    ],
+    "lat": 37.98,
+    "lng": 23.72,
+    "summary": "For the philosopher Epicurus, a quiet meal with friends could be an excellent example of pleasure.",
+    "image": "images/epicureanism-1.jpg",
+    "imageAlt": "A marble portrait head of Epicurus with furrowed brow and curled beard",
+    "imageCredit": "Unknown sculptor, British Museum",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Epikouros_BM_1843.jpg",
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Epicurus",
+        "url": "https://plato.stanford.edu/archives/spr2024/entries/epicurus/"
+      }
+    ]
   }
 ]

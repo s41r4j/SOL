@@ -494,7 +494,7 @@
       },
       {
         "heading": "Art & craft",
-        "text": "Weaving is one of the great textile traditions of the world. On Taquile Island in Lake Titicaca, men knit and women weave, and clothing signals marital status."
+        "text": "On Taquile Island in Lake Titicaca, a person can wear a calendar. A broad woven waistband records the passage of the agricultural year and the rituals that mark it. Its motifs also carry stories handed down on the island. Textile artists introduce new images alongside older designs. A school on Taquile helps pass on the island’s weaving traditions."
       },
       {
         "heading": "Music & dance",
@@ -519,6 +519,10 @@
     ],
     "sources": [
       {
+        "label": "Taquile and its textile art · UNESCO",
+        "url": "https://ich.unesco.org/en/RL/textile-art-of-taquile-00166"
+      },
+      {
         "label": "Wikipedia: Quechua people",
         "url": "https://en.wikipedia.org/wiki/Quechua_people"
       },
@@ -536,7 +540,7 @@
       }
     ],
     "image": "images/andean-1.jpg",
-    "imageAlt": "Andean Quechua peoples",
+    "imageAlt": "Dancers in Cusco turn through a crowd in striped skirts and hats trimmed with bright yellow, green and red tassels.",
     "imageCredit": "McKay Savage from London, UK",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -1189,6 +1193,299 @@
       {
         "label": "UNESCO World Heritage: Great Living Chola Temples",
         "url": "https://whc.unesco.org/en/list/250"
+      }
+    ]
+  },
+  {
+    "id": "armenia",
+    "type": "culture",
+    "title": "Armenia",
+    "local": "Հայաստան",
+    "kind": "a country",
+    "palette": [
+      "#51241D",
+      "#FFF7E7",
+      "#E5B777",
+      "#75857A"
+    ],
+    "sections": [
+      {
+        "heading": "Books and language",
+        "text": "The Armenian alphabet dates to the early fifth century and is associated with Mesrop Mashtots. For generations, scribes copied texts by hand in monastic workshops. Painted initials and marginal creatures give each manuscript a character of its own."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "On a khachkar, or cross-stone, the cross stands out because the carver has cut away the stone around it. Craftspeople in Armenia and the diaspora continue to make individually patterned stones."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Two duduks can divide the labour of a song between them. A steady drone supports a wandering line, both breathed through double reeds."
+      },
+      {
+        "heading": "Food",
+        "text": "At a tonir oven, the person stretching the dough works in time with the person baking it. Warm lavash wraps easily around herbs and cheese."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "In the upper Azat Valley, rooms at Geghard extend into the cliff. The monastery once housed a school and a place for copying manuscripts."
+      }
+    ],
+    "period": "ancient",
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Armenia"
+    ],
+    "lat": 40.18,
+    "lng": 44.51,
+    "summary": "An alphabet on parchment, a cross carved into stone, a sheet of bread lifted from an oven. Each bears the mark of an Armenian hand.",
+    "image": "images/armenia-1.jpg",
+    "imageAlt": "The colonnade at Garni against bare hills in Armenia",
+    "imageCredit": "Gnvard",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Garni_Temple_02.JPG",
+    "sources": [
+      {
+        "label": "The Met · Books on Armenian art",
+        "url": "https://www.metmuseum.org/perspectives/armenian-books"
+      },
+      {
+        "label": "UNESCO · Duduk and its music",
+        "url": "https://ich.unesco.org/en/RL/duduk-and-its-music-00092"
+      },
+      {
+        "label": "UNESCO · Lavash in Armenia",
+        "url": "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985"
+      },
+      {
+        "label": "UNESCO · Armenian cross-stones",
+        "url": "https://ich.unesco.org/en/lists?RL=00434"
+      },
+      {
+        "label": "UNESCO · Geghard and the Upper Azat Valley",
+        "url": "https://whc.unesco.org/en/list/960"
+      }
+    ]
+  },
+  {
+    "id": "korea",
+    "type": "culture",
+    "title": "Korean culture",
+    "kind": "a peninsula and its diaspora",
+    "palette": [
+      "#203B43",
+      "#FAF1DD",
+      "#E7B679",
+      "#AC5148"
+    ],
+    "sections": [
+      {
+        "heading": "Language",
+        "text": "In 1446 a manuscript issued under King Sejong introduced the Korean alphabet now widely known as Hangul. Its letters combine into syllable blocks. In the title 아리랑, three blocks give you the three sounds of Arirang."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "Arirang travels through short verses that anyone can change. Pansori takes the other direction, asking one voice to hold an audience through a long story. Both leave room for a listener to answer."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "Step across a traditional home and the surface underfoot may change from heated floor to airy boards. The shift between ondol and maru makes the seasons part of a floor plan."
+      },
+      {
+        "heading": "Festivals",
+        "text": "At Gangneung on the east coast of South Korea, mask drama and folk songs meet a seasonal market and rites honouring local deities."
+      },
+      {
+        "heading": "Scope",
+        "text": "These chapters follow particular traditions, with several examples from South Korea. They offer starting points for exploring a wider peninsula and its diaspora."
+      },
+      {
+        "heading": "Food",
+        "text": "During kimjang, households prepare and share kimchi for winter. The work brings neighbours and generations together, with local tastes finding their way into the seasoning."
+      }
+    ],
+    "period": "ancient",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "South Korea",
+      "North Korea"
+    ],
+    "lat": 37.57,
+    "lng": 126.98,
+    "summary": "A shared language carries many regional voices. Start with a refrain, a painted roof or a house arranged around the seasons.",
+    "image": "images/korea-1.jpg",
+    "imageAlt": "Painted brackets in green and red beneath the eaves of a Korean roof",
+    "imageCredit": "Appleby, English Wikipedia",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Korean_architecture_roof_detail_2.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · The Hunminjeongum manuscript",
+        "url": "https://www.unesco.org/en/memory-world/hunminjeongum-manuscript"
+      },
+      {
+        "label": "UNESCO · Arirang in the Republic of Korea",
+        "url": "https://ich.unesco.org/en/RL/arirang-lyrical-folk-song-in-the-republic-of-korea-00445"
+      },
+      {
+        "label": "UNESCO · Pansori epic chant",
+        "url": "https://ich.unesco.org/en/RL/pansori-epic-chant-00070"
+      },
+      {
+        "label": "UNESCO · Gangneung Danoje",
+        "url": "https://ich.unesco.org/en/RL/gangneung-danoje-festival-00114"
+      },
+      {
+        "label": "Korea Tourism Organization · Hanok design",
+        "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=391454"
+      },
+      {
+        "label": "UNESCO · Kimjang",
+        "url": "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881"
+      }
+    ]
+  },
+  {
+    "id": "indonesia",
+    "type": "culture",
+    "title": "Indonesia",
+    "kind": "an archipelago",
+    "palette": [
+      "#30291E",
+      "#FEF0DD",
+      "#DFA961",
+      "#477F77"
+    ],
+    "sections": [
+      {
+        "heading": "Music & dance",
+        "text": "A Javanese gamelan brings layers of struck metal into a cycle marked by gongs. In a West Javanese angklung ensemble, the pitches of a melody might instead be distributed among dozens of hands."
+      },
+      {
+        "heading": "Art & craft",
+        "text": "A batik maker draws or stamps in wax to keep dye away from selected areas of cloth. A wayang kulit maker cuts openings in hide to let light through a figure. In both, the pattern depends on what is left untouched."
+      },
+      {
+        "heading": "Architecture & place",
+        "text": "At Borobudur in Central Java, carved narratives unfold as visitors circle a series of terraces. Look closely at the ships and buildings among the figures."
+      },
+      {
+        "heading": "Beyond Java",
+        "text": "Wayang and gamelan take different forms in Bali, too. The tuning, instruments and stories of one community give only a partial picture of what those names mean across Indonesia."
+      }
+    ],
+    "period": "ancient",
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Indonesia"
+    ],
+    "lat": -7.8,
+    "lng": 110.37,
+    "summary": "Across the Indonesian archipelago, cloth, bronze, bamboo and shadow tell very different local stories. These chapters begin on Java.",
+    "image": "images/indonesia-1.jpg",
+    "imageAlt": "A Javanese dancer in patterned cloth on a dark stage in Surakarta",
+    "imageCredit": "Candramawa99",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Tari_Jawa_di_Mangkunegaran_Solo.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Gamelan",
+        "url": "https://ich.unesco.org/en/RL/gamelan-01607"
+      },
+      {
+        "label": "UNESCO · Indonesian batik",
+        "url": "https://ich.unesco.org/en/RL/batik-of-indonesia-a-living-tradition-00170"
+      },
+      {
+        "label": "UNESCO · Indonesian angklung",
+        "url": "https://ich.unesco.org/en/RL/angklung-00393"
+      },
+      {
+        "label": "UNESCO · Wayang puppet theatre",
+        "url": "https://ich.unesco.org/en/RL/wayang-kulit-00063"
+      },
+      {
+        "label": "UNESCO · Borobudur Temple Compounds",
+        "url": "https://whc.unesco.org/en/list/592/"
+      }
+    ]
+  },
+  {
+    "id": "brazil",
+    "type": "culture",
+    "title": "Brazil",
+    "local": "Brasil",
+    "kind": "a country",
+    "palette": [
+      "#193D34",
+      "#FFF4DC",
+      "#E8B34D",
+      "#A34E32"
+    ],
+    "sections": [
+      {
+        "heading": "Ports and people",
+        "text": "Salvador was the first capital of colonial Brazil. Its history connects Indigenous communities, Portuguese colonisation and the forced arrival of enslaved Africans. Afro-Brazilian communities have shaped the public life of the city in enduring ways."
+      },
+      {
+        "heading": "Food",
+        "text": "In Bahia a baiana’s tray can carry a family livelihood, a connection to Candomblé and lunch for a passing stranger. The skill of making and selling acarajé belongs to this whole setting."
+      },
+      {
+        "heading": "Music & dance",
+        "text": "A roda is a circle. In the Recôncavo of Bahia, samba de roda brings dancers into its centre. In a capoeira roda two players respond to each other. In Rio, a roda de choro lets instrumentalists trade melodic ideas."
+      },
+      {
+        "heading": "Festivals",
+        "text": "In Recife, small coloured umbrellas fly above the fast steps of frevo dancers. Their street choreography follows the sharp turns of a brass band."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Brazil"
+    ],
+    "lat": -12.97,
+    "lng": -38.5,
+    "summary": "Follow a route from the stalls of Salvador to the Carnival streets of Recife and the musicians’ circles of Rio.",
+    "image": "images/brazil-1.jpg",
+    "imageAlt": "An expanse of white houses and church towers in Ouro Preto beneath green hills",
+    "imageCredit": "Marcos Guerra",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Panor%C3%A2mica_de_Ouro_Preto.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Historic Centre of Salvador de Bahia",
+        "url": "https://whc.unesco.org/en/list/309/"
+      },
+      {
+        "label": "UNESCO · Samba de roda of Bahia",
+        "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101"
+      },
+      {
+        "label": "Brazilian Ministry of Culture · Choro (Portuguese)",
+        "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/entre-melodias-e-improvisos-choro-atravessa-geracoes-e-mantem-viva-uma-forma-brasileira-de-fazer-musica"
+      },
+      {
+        "label": "UNESCO · Capoeira circle",
+        "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+      },
+      {
+        "label": "Bahia heritage institute · Baianas de acarajé (Portuguese)",
+        "url": "https://www.ba.gov.br/ipac/oficio-das-baianas-do-acaraje"
+      },
+      {
+        "label": "UNESCO · Frevo at Carnival",
+        "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
       }
     ]
   }

@@ -1305,5 +1305,236 @@
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "imageLink": "https://commons.wikimedia.org/wiki/File:DFC_1637_Night_market_street_food_stall_serving_diners_at_outdoor_tables_as_evening_traffic_passes_by.jpg"
+  },
+  {
+    "id": "irish-session",
+    "type": "experience",
+    "title": "Listen in at an Irish session",
+    "cost": "Low",
+    "related": [
+      "uilleann-pipes",
+      "learn-instrument"
+    ],
+    "period": "timeless",
+    "story": "In a traditional Irish session, players share tunes from memory. Several reels or jigs may run together as a set. A lift of the head or the first few notes of the next tune can be enough to bring the room along.",
+    "sections": [
+      {
+        "heading": "Your first evening",
+        "text": "Find an advertised public session. Leave the circle of seats to musicians and check before recording. If you play, ask the host when newcomers can join. At home, use the Galway recording to mark each change of tune."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Cost",
+        "value": "Low"
+      },
+      {
+        "label": "Allow",
+        "value": "An evening"
+      }
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "Ireland"
+    ],
+    "lat": 53.27,
+    "lng": -9.05,
+    "summary": "Sit just outside a circle of musicians and listen for the moment everyone changes tune together.",
+    "image": "images/irish-session-1.jpg",
+    "imageAlt": "Fiddle and flute players gathered closely around a table in a pub",
+    "imageCredit": "Kees Huyser",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Mulligans_session.jpg",
+    "sources": [
+      {
+        "label": "Musician.ie · A beginner’s guide to sessions",
+        "url": "https://musician.ie/irish-traditional-music-sessions-beginners-guide/"
+      },
+      {
+        "label": "UNESCO · Uilleann piping",
+        "url": "https://ich.unesco.org/en/RL/uilleann-piping-01264"
+      },
+      {
+        "label": "Wikipedia · Irish traditional music session",
+        "url": "https://en.wikipedia.org/wiki/Irish_traditional_music_session"
+      }
+    ],
+    "audio": {
+      "src": "music/irish-session.mp3",
+      "title": "A traditional session in Galway",
+      "credit": "Gaillimhcommon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:GalwaySession1.ogg",
+      "listenFor": "Listen for the moment when the group leaves one tune and starts another without stopping.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "origami",
+    "type": "experience",
+    "title": "Fold a paper crane",
+    "local": "折り紙",
+    "cost": "Free",
+    "tags": [
+      "craft"
+    ],
+    "related": [
+      "make-with-hands",
+      "handwritten-letter"
+    ],
+    "period": "timeless",
+    "story": "In Hiroshima, strings of cranes surround the Children’s Peace Monument. They recall Sadako Sasaki, who survived the atomic bombing as a child and folded cranes during her illness. People around the world still send them to the city.",
+    "sections": [
+      {
+        "heading": "At your table",
+        "text": "Cut a square from a used envelope. Follow a paper crane folding diagram, matching corners carefully before pressing each crease. Give the finished bird to someone and tell them why you made it."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Cost",
+        "value": "Free"
+      },
+      {
+        "label": "Allow",
+        "value": "20 minutes"
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia",
+      "Everywhere"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 34.395,
+    "lng": 132.453,
+    "summary": "Begin with one square of paper and end with a bird whose wings remember every crease.",
+    "image": "images/origami-1.jpg",
+    "imageAlt": "Two folded paper cranes, one gold and one red, casting long shadows",
+    "imageCredit": "Laitche",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Cranes_made_by_Origami_paper.jpg",
+    "sources": [
+      {
+        "label": "City of Hiroshima · Paper cranes and the Children’s Peace Monument",
+        "url": "https://www.city.hiroshima.lg.jp/english/peace/1033408/1009685.html"
+      }
+    ]
+  },
+  {
+    "id": "haiku",
+    "type": "experience",
+    "title": "Write a seasonal haiku",
+    "local": "俳句",
+    "cost": "Free",
+    "tags": [
+      "writing"
+    ],
+    "related": [
+      "hanami",
+      "handwritten-letter"
+    ],
+    "period": "timeless",
+    "story": "In Japanese haiku, a kigo is a word that carries a season. A pause can divide the poem into two perceptions. The sound units counted in Japanese work differently from English syllables, so a short English poem can begin with the images themselves.",
+    "sections": [
+      {
+        "heading": "Ten minutes outside",
+        "text": "Write down one sign of the season where you live. Add a sound from further away. Read the two aloud, then remove the sentence that tells the reader how to feel."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Cost",
+        "value": "Free"
+      },
+      {
+        "label": "Allow",
+        "value": "10 minutes"
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia",
+      "Everywhere"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.68,
+    "lng": 139.76,
+    "summary": "Put two small observations beside each other and leave the reader room to feel the connection.",
+    "image": "images/haiku-1.jpg",
+    "imageAlt": "A waterfall, distant mountains and lines of brush writing in a work by Matsuo Bashō",
+    "imageCredit": "Matsuo Basho",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Basho_Horohoroto.jpg",
+    "sources": [
+      {
+        "label": "The Haiku Foundation · A beginner’s guide",
+        "url": "https://thehaikufoundation.org/new-to-haiku-for-beginners/"
+      }
+    ]
+  },
+  {
+    "id": "soundwalk",
+    "type": "experience",
+    "title": "Take a soundwalk",
+    "cost": "Free",
+    "related": [
+      "dawn-chorus",
+      "long-walk"
+    ],
+    "period": "timeless",
+    "story": "Composer Hildegard Westerkamp describes a walk organised around listening. A short route from a doorway to a market can contain several acoustic spaces. A voice carries across an open square, then disappears as soon as you turn a corner.",
+    "sections": [
+      {
+        "heading": "A route you can repeat",
+        "text": "Begin with the closest sound you can hear. Find the furthest one. Walk a little, or stay by an open window, and listen for something that repeats. On a second pass mark the sounds on paper. Try the same exercise with the market recording here."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Cost",
+        "value": "Free"
+      },
+      {
+        "label": "Allow",
+        "value": "10 to 20 minutes"
+      }
+    ],
+    "regions": [
+      "Everywhere"
+    ],
+    "places": [
+      "Anywhere"
+    ],
+    "summary": "Give a familiar street ten minutes of attention with your ears.",
+    "image": "images/soundwalk-1.jpg",
+    "imageAlt": "People buying food under illuminated signs in Seoul’s Gwangjang Market",
+    "imageCredit": "Yeong-Nam",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%EC%9E%A5_%EC%8B%9C%EC%9E%A5.jpg",
+    "sources": [
+      {
+        "label": "Hildegard Westerkamp · Soundwalking, Simon Fraser University",
+        "url": "https://www.sfu.ca/sonic-studio-webdav/WSP_Doc/Booklets/SHWesterkamp.pdf#page=1"
+      }
+    ],
+    "audio": {
+      "src": "music/soundwalk.mp3",
+      "title": "Field recording of a market",
+      "credit": "Aishatu98",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "link": "https://commons.wikimedia.org/wiki/File:Market_recorded_audio.ogg",
+      "listenFor": "Listen for one sound that stays in place while the others pass by. Then try following the furthest sound.",
+      "transcoded": true
+    }
   }
 ]

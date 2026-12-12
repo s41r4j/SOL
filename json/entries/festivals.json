@@ -858,5 +858,93 @@
         "url": "https://en.wikipedia.org/wiki/Durga_Puja"
       }
     ]
+  },
+  {
+    "id": "gangneung-danoje",
+    "type": "festival",
+    "title": "Gangneung Danoje",
+    "local": "강릉단오제",
+    "culture": "korea",
+    "related": [
+      "pansori"
+    ],
+    "story": "The festival links Gangneung with Daegwallyeong Ridge, where rituals honour the mountain deity and local guardians. Down in town, the programme includes Gwanno mask drama and Odokddegi folk songs. The Nanjang market draws a different kind of crowd.",
+    "sections": [
+      {
+        "heading": "Two ways of attending",
+        "text": "Choose a public performance and make time for the market too. During rites, follow the guidance of the people conducting them before approaching or photographing."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "South Korea"
+    ],
+    "lat": 37.75,
+    "lng": 128.9,
+    "summary": "A mountain rite, a mask play and an open-air market come together each year on Korea’s east coast.",
+    "image": "images/gangneung-danoje-1.jpg",
+    "imageAlt": "Participants in ceremonial dress arranging ritual vessels at Gangneung Danoje",
+    "imageCredit": "Jeon Han, Korea.net / Korean Culture and Information Service",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Korea_Gangneung_Danoje_Festival_02_(14140524718).jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Gangneung Danoje",
+        "url": "https://ich.unesco.org/en/RL/gangneung-danoje-festival-00114"
+      },
+      {
+        "label": "Wikipedia · Gangneung Danoje",
+        "url": "https://en.wikipedia.org/wiki/Gangneung_Danoje"
+      }
+    ]
+  },
+  {
+    "id": "frevo",
+    "type": "festival",
+    "title": "Frevo at Carnival",
+    "culture": "brazil",
+    "tags": [
+      "dance"
+    ],
+    "related": [
+      "capoeira",
+      "steelpan"
+    ],
+    "period": "modern",
+    "story": "Frevo brings the momentum of marching bands together with Brazilian tango, polka and other dance music. The accompanying dance is called passo. Its low bends and leaps owe something to the agility of capoeira players.",
+    "sections": [
+      {
+        "heading": "Follow one colour",
+        "text": "Pick a single umbrella in the crowd. Watch it tilt against the dancer’s weight, then follow it back up on a brass accent."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Brazil"
+    ],
+    "lat": -8.06,
+    "lng": -34.87,
+    "summary": "A tiny umbrella sketches a bright arc above a dancer in the Carnival crowds of Recife.",
+    "image": "images/frevo-1.jpg",
+    "imageAlt": "A frevo dancer leaping high with a multicoloured umbrella in Olinda",
+    "imageCredit": "Prefeitura de Olinda",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Passistas_de_Frevo.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Frevo at Carnival",
+        "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+      },
+      {
+        "label": "Wikipedia · Frevo",
+        "url": "https://en.wikipedia.org/wiki/Frevo"
+      }
+    ]
   }
 ]

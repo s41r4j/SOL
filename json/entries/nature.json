@@ -277,5 +277,96 @@
         "url": "https://en.wikipedia.org/wiki/Cherry_blossom"
       }
     ]
+  },
+  {
+    "id": "giants-causeway",
+    "type": "nature",
+    "title": "Giant’s Causeway",
+    "tags": [
+      "nature"
+    ],
+    "related": [
+      "uyuni"
+    ],
+    "period": "timeless",
+    "story": "Thick lava cooled and contracted here tens of millions of years ago. Cracks spread through the rock, dividing it into columns. Waves have exposed a cross-section of that pattern along the shore of Northern Ireland.",
+    "sections": [
+      {
+        "heading": "Count the sides",
+        "text": "Enlarge the photograph and pick out five adjoining tops. How many have six sides? Find one that breaks the pattern and see how the stones around it accommodate the difference."
+      }
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "United Kingdom"
+    ],
+    "lat": 55.24,
+    "lng": -6.51,
+    "summary": "Basalt columns step out from the Antrim coast into the Atlantic, their tops fitting together like paving stones.",
+    "image": "images/giants-causeway-1.jpg",
+    "imageAlt": "Dark polygonal columns descending in steps to the sea on the Antrim coast",
+    "imageCredit": "code poet",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Giant’s Causeway and Causeway Coast",
+        "url": "https://whc.unesco.org/en/list/369/"
+      }
+    ]
+  },
+  {
+    "id": "murmuration",
+    "type": "nature",
+    "title": "A starling murmuration",
+    "tags": [
+      "nature"
+    ],
+    "related": [
+      "dawn-chorus",
+      "migration"
+    ],
+    "period": "timeless",
+    "story": "Small groups of starlings arrive from different directions before dusk. As they join, the flock can spread into a thin sheet, bunch up and turn almost black. The display ends when the birds settle to roost together.",
+    "sections": [
+      {
+        "heading": "Stay for the sound",
+        "text": "Watch from a public viewing spot without approaching the roost. Once the last group disappears, keep listening. The British Library recording captures the many voices of a group of starlings."
+      }
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "United Kingdom"
+    ],
+    "lat": 54.05,
+    "lng": -2.8,
+    "summary": "A dark ribbon changes shape above a winter roost. In a moment the whole flock seems to pour into the trees.",
+    "image": "images/murmuration-1.jpg",
+    "imageAlt": "Starlings circling above a roof at sunset near Lancaster",
+    "imageCredit": "Paul Adams",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Starling_flock.jpg",
+    "sources": [
+      {
+        "label": "RSPB · Starling murmurations",
+        "url": "https://www.rspb.org.uk/whats-happening/news/starlings-murmurations"
+      }
+    ],
+    "audio": {
+      "src": "music/murmuration.mp3",
+      "title": "Common starlings calling in the UK, W1CDR0001431 BD8",
+      "credit": "British Library",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Common_Starling_(Sturnus_vulgaris)_(W1CDR0001431_BD8).ogg",
+      "listenFor": "Separate one bird’s chatter from the overlapping calls of the group.",
+      "transcoded": true
+    },
+    "imageFocus": 4
   }
 ]

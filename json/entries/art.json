@@ -82,7 +82,7 @@
     "period": "early-modern",
     "summary": "Pictures of the floating world: prints made in Edo (Tokyo) from the seventeenth to the nineteenth century, showing actors, courtesans, travel and landscape.",
     "image": "images/ukiyo-e-1.jpg",
-    "imageAlt": "Ukiyo-e woodblock prints",
+    "imageAlt": "A blue wave curls above three narrow boats. A much smaller, snow-capped Mount Fuji sits in the gap below the crest.",
     "imageCredit": "Katsushika Hokusai",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
@@ -107,6 +107,10 @@
     "story": "Affordable prints brought art to city dwellers. Hokusai's Great Wave (c. 1831) and Hiroshige's Tōkaidō views later shaped European painters through Japonisme.",
     "sections": [
       {
+        "heading": "Finding Fuji",
+        "text": "Start with the small white triangle just above the boats. That is Mount Fuji, the subject of Hokusai’s series Thirty-six Views of Mount Fuji. Now move left to the triangular wave in the foreground. For an instant the water and the mountain have almost the same outline.\n\nLook closely at the blues. Hokusai’s printers used indigo and imported Prussian blue. At the Metropolitan Museum of Art, scientists have studied how the printers layered impressions to deepen those colours."
+      },
+      {
         "heading": "What to look for",
         "text": "Flat areas of colour, bold outlines, unusual cropping, and soft gradations printed by hand-wiping the block."
       },
@@ -116,6 +120,14 @@
       }
     ],
     "sources": [
+      {
+        "label": "Under the Wave off Kanagawa · The Met",
+        "url": "https://www.metmuseum.org/art/collection/search/39799"
+      },
+      {
+        "label": "The Great Wave, anatomy of an icon · The Met",
+        "url": "https://www.metmuseum.org/essays/hokusai-great-wave"
+      },
       {
         "label": "Wikipedia: Ukiyo-e",
         "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
@@ -128,6 +140,12 @@
         "label": "Wikipedia: Mokuhanga",
         "url": "https://en.wikipedia.org/wiki/Mokuhanga"
       }
+    ],
+    "related": [
+      "slow-looking",
+      "japan",
+      "kintsugi",
+      "chinese-calligraphy"
     ]
   },
   {
@@ -449,8 +467,17 @@
       {
         "label": "Wikipedia: José Clemente Orozco",
         "url": "https://en.wikipedia.org/wiki/José_Clemente_Orozco"
+      },
+      {
+        "label": "View Rivera’s Tenochtitlan mural at the National Palace",
+        "url": "https://commons.wikimedia.org/wiki/File:Murales_Rivera_-_Markt_in_Tlatelolco_3.jpg"
       }
-    ]
+    ],
+    "image": "images/mexican-muralism-1.jpg",
+    "imageAlt": "Exterior of the National Palace in Mexico City, where Diego Rivera painted several murals",
+    "imageCredit": "Luisalvaz · resized",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Fachada_del_Palacio_Nacional,_Ciudad_de_M%C3%A9xico_01.jpg"
   },
   {
     "id": "aboriginal-art",
@@ -508,7 +535,13 @@
         "label": "Indigenous Art Code",
         "url": "https://indigenousartcode.org"
       }
-    ]
+    ],
+    "image": "images/aboriginal-art-1.jpg",
+    "imageAlt": "Bands of yellow, red and white at an ochre source in Central Australia",
+    "imageCredit": "Toby Hudson",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:AboriginalOchrePitCentralAustralia.JPG"
   },
   {
     "id": "duodji",
@@ -630,7 +663,8 @@
         "label": "UNESCO Intangible Cultural Heritage lists",
         "url": "https://ich.unesco.org/en/lists"
       }
-    ]
+    ],
+    "culture": "indonesia"
   },
   {
     "id": "kente",
@@ -1228,6 +1262,379 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pattachitra"
+      }
+    ]
+  },
+  {
+    "id": "khachkar",
+    "type": "art",
+    "title": "Khachkars",
+    "local": "Խաչքար",
+    "culture": "armenia",
+    "tags": [
+      "craft"
+    ],
+    "related": [
+      "geghard",
+      "book-of-kells"
+    ],
+    "period": "medieval",
+    "story": "A carver draws out a cross, sometimes above a wheel or rosette, and cuts the surrounding field into leaves, knots and tiny interlaced bands. A stone might commemorate a person or mark an event. Its inscription often tells you which.",
+    "sections": [
+      {
+        "heading": "Read a shadow",
+        "text": "Start at the centre of the stone at Goshavank in the photograph. Follow a band to the edge and see where a narrow groove becomes a deep shadow."
+      }
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Armenia"
+    ],
+    "lat": 40.73,
+    "lng": 45.0,
+    "summary": "An Armenian cross-stone can look like a piece of lace held upright in the open air.",
+    "image": "images/khachkar-1.jpg",
+    "imageAlt": "An intricately carved stone cross framed by interlocking borders at Goshavank",
+    "imageCredit": "Inna",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Khatchkar_at_Goshavank_Monastery_in_Armenia.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Armenian cross-stones",
+        "url": "https://ich.unesco.org/en/lists?RL=00434"
+      },
+      {
+        "label": "Wikipedia · Khachkar",
+        "url": "https://en.wikipedia.org/wiki/Khachkar"
+      }
+    ]
+  },
+  {
+    "id": "minhwa",
+    "type": "art",
+    "title": "Minhwa, tiger and magpie",
+    "local": "민화",
+    "culture": "korea",
+    "tags": [
+      "painting"
+    ],
+    "related": [
+      "ukiyo-e",
+      "warli-painting"
+    ],
+    "period": "early-modern",
+    "story": "Minhwa is a broad name for Korean folk painting. The tiger and magpie are a favourite pairing. Artists gave the tiger very different expressions, so that a powerful animal can look almost comically unsure of itself.",
+    "sections": [
+      {
+        "heading": "Read their eyes",
+        "text": "Cover the magpie with your hand and study the tiger alone. Put the bird back. Which of the two now seems to own the picture?"
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "South Korea"
+    ],
+    "lat": 37.56,
+    "lng": 126.97,
+    "summary": "A small bird perches above a tiger whose face is somewhere between a grin and a grimace.",
+    "image": "images/minhwa-1.jpg",
+    "imageAlt": "A wide-eyed striped tiger looking up towards a magpie on a branch",
+    "imageCredit": "Anonymous",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Minhwa-Tiger_and_magpie-03.jpg",
+    "sources": [
+      {
+        "label": "Museum of Korean Folk Art · Tiger and Magpie",
+        "url": "https://mokfa.omeka.net/items/show/5"
+      },
+      {
+        "label": "Korea.net · Wishes in Korean folk painting",
+        "url": "https://www.korea.net/Events/Overseas/view?articleId=25442"
+      }
+    ],
+    "imageFocus": 28
+  },
+  {
+    "id": "wayang",
+    "type": "art",
+    "title": "Wayang kulit",
+    "culture": "indonesia",
+    "tags": [
+      "craft",
+      "dance"
+    ],
+    "related": [
+      "gamelan"
+    ],
+    "story": "The dalang holds the puppet rods, voices a cast of characters and signals changes to the musicians. Stories can draw on the Mahabharata and Ramayana, while comic figures make room for pointed jokes about the present. Other forms of wayang use three-dimensional wooden puppets.",
+    "sections": [
+      {
+        "heading": "Two sides of a screen",
+        "text": "If the performance allows it, watch for a time from the musicians’ side. Find the small turn of a wrist that makes a shadow appear to hesitate."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Indonesia"
+    ],
+    "lat": -7.57,
+    "lng": 110.82,
+    "summary": "A perforated leather figure moves between a lamp and a screen. On the other side, a character comes to life.",
+    "image": "images/wayang-1.jpg",
+    "imageAlt": "A puppeteer lifting jointed leather figures against a lit screen",
+    "imageCredit": "Gunawan Kartapranata",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Wayang_Performance.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Wayang puppet theatre",
+        "url": "https://ich.unesco.org/en/RL/wayang-kulit-00063"
+      },
+      {
+        "label": "UNESCO · Gamelan",
+        "url": "https://ich.unesco.org/en/RL/gamelan-01607"
+      },
+      {
+        "label": "Wikipedia · Wayang",
+        "url": "https://en.wikipedia.org/wiki/Wayang"
+      }
+    ]
+  },
+  {
+    "id": "book-of-kells",
+    "type": "art",
+    "title": "The Book of Kells",
+    "tags": [
+      "painting",
+      "craft"
+    ],
+    "related": [
+      "khachkar",
+      "timbuktu-manuscripts"
+    ],
+    "period": "medieval",
+    "story": "The four Gospels are written in Latin on prepared calfskin. Scribes and artists filled the margins with animals and faces. Exactly where the work began remains uncertain. The book takes its name from the monastery at Kells and is now kept at Trinity College Dublin.",
+    "sections": [
+      {
+        "heading": "Find the first word",
+        "text": "Enlarge the opening of John’s Gospel shown here. Try tracing the letters of In principio. Where does a pen stroke become a border, and where does it turn back into a letter?"
+      }
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "Ireland"
+    ],
+    "lat": 53.343,
+    "lng": -6.256,
+    "summary": "In a manuscript made around the year 800, a single initial can take over most of a page.",
+    "image": "images/book-of-kells-1.jpg",
+    "imageAlt": "Illuminated opening of John’s Gospel on folio 292r, with a large patterned initial",
+    "imageCredit": "Anonymous, Book of Kells, folio 292r",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:KellsFol292rIncipJohn.jpg",
+    "sources": [
+      {
+        "label": "Trinity College Dublin · The Book of Kells",
+        "url": "https://www.tcd.ie/library/research-collections/book-of-kells.php"
+      },
+      {
+        "label": "Wikipedia · Book of Kells",
+        "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+      }
+    ]
+  },
+  {
+    "id": "cyanotype",
+    "type": "art",
+    "title": "Cyanotype",
+    "tags": [
+      "craft"
+    ],
+    "related": [
+      "slow-looking",
+      "haiku"
+    ],
+    "period": "modern",
+    "story": "In the 1840s the botanist Anna Atkins laid specimens of algae directly on sensitised paper. Sunlight reached the open areas. A wash in water revealed a record fine enough to distinguish one branching form from another. She assembled these prints into a book on British algae.",
+    "sections": [
+      {
+        "heading": "A small experiment",
+        "text": "Place a fallen leaf on commercially prepared sun-print paper and follow the packet instructions. Try a second print with one edge of the leaf raised. Compare the softness of the two outlines."
+      }
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "United Kingdom"
+    ],
+    "lat": 51.28,
+    "lng": 0.13,
+    "summary": "Light writes around a plant, leaving a pale silhouette on Prussian blue.",
+    "image": "images/cyanotype-1.jpg",
+    "imageAlt": "A branching specimen of algae in pale blue on a deep cyan field, printed by Anna Atkins",
+    "imageCredit": "Anna Atkins",
+    "imageLicense": "Public domain",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Anna_Atkins_algae_cyanotype.jpg",
+    "sources": [
+      {
+        "label": "Victoria and Albert Museum · Cameraless photography",
+        "url": "https://www.vam.ac.uk/articles/cameraless-photography"
+      },
+      {
+        "label": "Wikipedia · Cyanotype",
+        "url": "https://en.wikipedia.org/wiki/Cyanotype"
+      }
+    ]
+  },
+  {
+    "id": "ikebana",
+    "type": "art",
+    "title": "Ikebana",
+    "local": "生け花",
+    "culture": "japan",
+    "tags": [
+      "craft"
+    ],
+    "related": [
+      "tea-ceremony",
+      "hanami"
+    ],
+    "period": "medieval",
+    "story": "Buddhist flower offerings and the display of flowers in a room helped shape ikebana in Japan. The Ikenobō school in Kyoto traces its practice to Rokkakudō temple. Different schools and styles make different demands on the arrangement.",
+    "sections": [
+      {
+        "heading": "Look from the doorway",
+        "text": "In the photograph, compare the height of the flowers with the hanging scroll. Move your eye along the bare wall between them. How much of the arrangement lies outside the vase?"
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.01,
+    "lng": 135.76,
+    "summary": "A branch, a vessel and the interval between two stems make an arrangement.",
+    "image": "images/ikebana-1.jpg",
+    "imageAlt": "A small flower arrangement beneath a hanging scroll in a quiet alcove",
+    "imageCredit": "Chris 73",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Hanging_scroll_and_Ikebana_1.jpg",
+    "sources": [
+      {
+        "label": "Ikenobō · History of ikebana",
+        "url": "https://www.ikenobo.jp/english/about/history.html"
+      },
+      {
+        "label": "Wikipedia · Ikebana",
+        "url": "https://en.wikipedia.org/wiki/Ikebana"
+      }
+    ]
+  },
+  {
+    "id": "ajrakh",
+    "type": "art",
+    "title": "Ajrakh block printing",
+    "tags": [
+      "craft"
+    ],
+    "related": [
+      "batik",
+      "kalamkari"
+    ],
+    "story": "In Kutch and Sindh, printers align carved blocks across the length of the cloth. One impression lays down an outline. Others protect selected areas from dye or prepare a pattern to take colour. An indigo bath can change the entire ground while leaving fine pale lines intact.",
+    "sections": [
+      {
+        "heading": "Find the repeat",
+        "text": "Look for the smallest complete unit of the pattern. Follow a line across the point where one impression ends. The precision is easiest to see at that join."
+      }
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India",
+      "Pakistan"
+    ],
+    "lat": 23.25,
+    "lng": 69.78,
+    "summary": "Wooden blocks, a resist paste and successive dye baths build an intricate cloth in red, blue and white.",
+    "image": "images/ajrakh-1.jpg",
+    "imageAlt": "An artisan leaning over a length of cloth to position a wooden printing block in Sindh",
+    "imageCredit": "Kashif11",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Block_printing.jpg",
+    "sources": [
+      {
+        "label": "Crafts Museum · Ajrakh, harmony at repetition",
+        "url": "https://artsandculture.google.com/story/xwWhhrDWlhUA8A"
+      },
+      {
+        "label": "Wikipedia · Ajrak",
+        "url": "https://en.wikipedia.org/wiki/Ajrak"
+      }
+    ]
+  },
+  {
+    "id": "kalamkari",
+    "type": "art",
+    "title": "Kalamkari",
+    "local": "కలంకారీ",
+    "tags": [
+      "painting",
+      "craft"
+    ],
+    "related": [
+      "ajrakh",
+      "pattachitra"
+    ],
+    "story": "In Srikalahasti, artists use a pen called a kalam to draw by hand. Around Machilipatnam, carved blocks often establish the design. Both traditions depend on knowing how cloth will take colour over repeated stages of treatment and washing.",
+    "sections": [
+      {
+        "heading": "Read the cloth",
+        "text": "The hanging pictured here gathers ten avatars of Vishnu. Start with the border, then count the individual scenes. Look for the lines that continue from one panel into the next."
+      }
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 13.75,
+    "lng": 79.7,
+    "summary": "A fine line drawn or printed on cotton opens into a whole painted narrative.",
+    "image": "images/kalamkari-1.jpg",
+    "imageAlt": "A Kalamkari hanging divided into illustrated panels with a patterned border",
+    "imageCredit": "Jl FilpoC",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Dashavatara_de_kalamkari,_British_Museum.jpg",
+    "sources": [
+      {
+        "label": "Jonnalagadda family workshop · Kalamkari",
+        "url": "https://www.kalamkari.org/"
+      },
+      {
+        "label": "Wikipedia · Kalamkari",
+        "url": "https://en.wikipedia.org/wiki/Kalamkari"
       }
     ]
   }

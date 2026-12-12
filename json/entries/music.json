@@ -59,12 +59,14 @@
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Ensemble_Basiani.jpg",
-    "audioToFetch": {
+    "audio": {
       "src": "music/georgian-polyphony.mp3",
-      "title": "Shen khar venakhi (Thou art a vineyard), a medieval Georgian hymn",
+      "title": "Shen khar venakhi, a Georgian hymn",
       "credit": "Sosomk",
       "license": "Public domain",
-      "link": "https://commons.wikimedia.org/wiki/File:Shen_khar_venakhi1.ogg"
+      "link": "https://commons.wikimedia.org/wiki/File:Shen_khar_venakhi1.ogg",
+      "listenFor": "Follow the lowest voice through one phrase. Listen for the moments when the upper voices draw close together and separate.",
+      "transcoded": true
     }
   },
   {
@@ -187,13 +189,15 @@
         "url": "https://en.wikipedia.org/wiki/Talking_drum"
       }
     ],
-    "audioToFetch": {
+    "audio": {
       "src": "music/talking-drum.mp3",
-      "title": "A talking drum being played",
+      "title": "Dùndún demonstration",
       "credit": "Bamidele S. Ajayi",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:The_sound_of_the_talking_drum_when_its_been_played.ogg"
+      "link": "https://commons.wikimedia.org/wiki/File:The_sound_of_the_talking_drum_when_its_been_played.ogg",
+      "listenFor": "Listen for a pitch that changes after the strike as the player squeezes and releases the cords.",
+      "transcoded": true
     }
   },
   {
@@ -261,7 +265,8 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "link": "https://freesound.org/people/thomprim/sounds/403969",
       "excerpt": true,
-      "src": "music/gnawa.mp3"
+      "src": "music/gnawa.mp3",
+      "listenFor": "Pick out the lowest repeating figure on the guembri. Try humming it as the phrase comes around again."
     }
   },
   {
@@ -395,7 +400,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/RTB45/sounds/329628",
       "excerpt": true,
-      "src": "music/flamenco.mp3"
+      "src": "music/flamenco.mp3",
+      "listenFor": "Listen past the performers to the room around them. Where do you hear an answer from the audience?"
     }
   },
   {
@@ -522,8 +528,10 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/RTB45/sounds/255543",
       "excerpt": true,
-      "src": "music/gamelan.mp3"
-    }
+      "src": "music/gamelan.mp3",
+      "listenFor": "Listen for the longest ringing tone. Count how many shorter notes fit inside its decay."
+    },
+    "culture": "indonesia"
   },
   {
     "id": "bharatanatyam",
@@ -555,7 +563,7 @@
       },
       {
         "label": "Began",
-        "value": "Rooted in ancient temple dance; repertoire set in the early 19th century"
+        "value": "The Thanjavur Quartet shaped the recital repertoire in the 19th century"
       },
       {
         "label": "Origin",
@@ -563,22 +571,50 @@
       },
       {
         "label": "Key figures",
-        "value": "The Thanjavur Quartet; Rukmini Devi Arundale, who founded Kalakshetra in 1936"
+        "value": "The Thanjavur Quartet, T. Balasaraswati and Rukmini Devi Arundale"
       }
     ],
-    "story": "Bharatanatyam descends from the dance of devadasis, women dedicated to temples, and from the court of Thanjavur. In the early 19th century four brothers, the Thanjavur Quartet, arranged its repertoire into the order still used in recitals, from the opening alarippu to the closing tillana.\n\nIn the 1930s, as the devadasi system was abolished, the dance was renamed Bharatanatyam and moved to the concert stage. Rukmini Devi Arundale founded the Kalakshetra school in Chennai in 1936, and the form spread worldwide, keeping its precise footwork, sculptural poses and storytelling through hand gestures and expression.",
+    "story": "Watch the eyes first. A dancer looks into the distance, then down at an empty palm. Who has just arrived? What might the hand be holding? A change of gaze can bring a second person into a solo.\n\nIn a varnam, a central piece of the recital, the dancer moves between intricate rhythmic sequences and abhinaya, the art of conveying a song through expression and gesture. Listen for a line of song to return. Watch how the dancer gives the same words a different meaning.",
     "sources": [
+      {
+        "label": "Hari Krishnan on T. Balasaraswati · Jacob’s Pillow",
+        "url": "https://danceinteractive.jacobspillow.org/themes-essays/what-is-dance/introduction-to-bharatanatyam/"
+      },
+      {
+        "label": "The changing stage · Jacob’s Pillow",
+        "url": "https://danceinteractive.jacobspillow.org/themes-essays/what-is-dance/contemporary-bharatanatyam-at-jacobs-pillow/"
+      },
+      {
+        "label": "The varnam · Centre for Cultural Resources and Training",
+        "url": "https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_Dance_Bharatnatyam.pdf#page=5"
+      },
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bharatanatyam"
       }
     ],
     "image": "images/bharatanatyam-1.jpg",
-    "imageAlt": "Bharatanatyam",
+    "imageAlt": "A dancer closes her eyes and joins the tips of two fingers beside her face. Flowers and gold ornaments frame her hair.",
     "imageCredit": "User:Sivavkm",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLink": "https://commons.wikimedia.org/wiki/File:Rajasree_warrier_IMG_7539.JPG"
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Rajasree_warrier_IMG_7539.JPG",
+    "sections": [
+      {
+        "heading": "Who held the repertoire",
+        "text": "For generations, hereditary dancers known as devadasis and their teachers and musicians, the nattuvanars, performed in South Indian courts, private salons, weddings and temple festivals. In Thanjavur, four brothers known as the Thanjavur Quartet organised much of the repertoire that dancers perform today."
+      },
+      {
+        "heading": "A change of stage",
+        "text": "During the 1930s and 1940s, new schools in Madras opened the dance to a different public. The same period saw hereditary performers lose livelihoods and standing as reformers campaigned against their profession.\n\nOne artist who carried her family’s tradition onto the international stage was T. Balasaraswati. In 1962 she made her American debut at Jacob’s Pillow in Massachusetts. The archive below traces the dance through her family."
+      }
+    ],
+    "related": [
+      "mridangam",
+      "carnatic-music",
+      "tamil",
+      "kathakali"
+    ]
   },
   {
     "id": "nadaswaram",
@@ -641,7 +677,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/xserra/sounds/320245",
       "excerpt": true,
-      "src": "music/nadaswaram.mp3"
+      "src": "music/nadaswaram.mp3",
+      "listenFor": "Follow the reed melody through one breath, then give your attention to the drum underneath it."
     }
   },
   {
@@ -1061,7 +1098,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/xserra/sounds/125655",
       "excerpt": true,
-      "src": "music/veena.mp3"
+      "src": "music/veena.mp3",
+      "listenFor": "Listen for a note that changes pitch after the string has been plucked."
     }
   },
   {
@@ -1117,7 +1155,8 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "link": "https://freesound.org/people/ajaysm/sounds/176272",
       "excerpt": false,
-      "src": "music/mridangam.mp3"
+      "src": "music/mridangam.mp3",
+      "listenFor": "Try tapping along to the deeper strokes. Let the lighter ones pass between your taps."
     }
   },
   {
@@ -1178,7 +1217,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "link": "https://freesound.org/people/mannhawks/sounds/147895",
       "excerpt": false,
-      "src": "music/sitar.mp3"
+      "src": "music/sitar.mp3",
+      "listenFor": "Listen to what keeps ringing after each pluck. Can you separate the melody from the shimmer around it?"
     }
   },
   {
@@ -1209,7 +1249,8 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "link": "https://freesound.org/people/ofxartem/sounds/262580",
       "excerpt": true,
-      "src": "music/kora.mp3"
+      "src": "music/kora.mp3",
+      "listenFor": "Follow the repeating pattern beneath the voice. Listen again for a small change in that pattern."
     },
     "facts": [
       {
@@ -1309,7 +1350,8 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "link": "https://freesound.org/people/--DeletedUser--/sounds/160461",
       "excerpt": false,
-      "src": "music/oud.mp3"
+      "src": "music/oud.mp3",
+      "listenFor": "Choose a short phrase and hum it back. Listen to how the player joins one note to the next."
     }
   },
   {
@@ -1365,7 +1407,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/RTB45/sounds/195521",
       "excerpt": true,
-      "src": "music/koto.mp3"
+      "src": "music/koto.mp3",
+      "listenFor": "Follow a single pluck until it fades. Where does the next note begin to overlap it?"
     }
   },
   {
@@ -1427,7 +1470,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/xserra/sounds/180616",
       "excerpt": true,
-      "src": "music/carnatic-music.mp3"
+      "src": "music/carnatic-music.mp3",
+      "listenFor": "Follow the singer to the end of a phrase. What does the mridangam do in the space that follows?"
     }
   },
   {
@@ -1489,7 +1533,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/sankalp/sounds/161917",
       "excerpt": false,
-      "src": "music/hindustani-music.mp3"
+      "src": "music/hindustani-music.mp3",
+      "listenFor": "Find a note the singer keeps returning to. Listen for the different routes the voice takes to reach it."
     }
   },
   {
@@ -1549,7 +1594,8 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "link": "https://freesound.org/people/gaijinbuzz/sounds/680565",
       "excerpt": false,
-      "src": "music/gagaku.mp3"
+      "src": "music/gagaku.mp3",
+      "listenFor": "Listen for a sustained cluster of pitches behind the sharper reed melody. Try following that sound alone."
     }
   },
   {
@@ -1613,7 +1659,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/xserra/sounds/125654",
       "excerpt": false,
-      "src": "music/persian-radif.mp3"
+      "src": "music/persian-radif.mp3",
+      "listenFor": "Listen for the crisp attack of a note on the santur, then for its much longer trail of sound."
     }
   },
   {
@@ -1671,7 +1718,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "link": "https://freesound.org/people/kevp888/sounds/494992",
       "excerpt": true,
-      "src": "music/fado.mp3"
+      "src": "music/fado.mp3",
+      "listenFor": "Follow the rise and fall of the voice. What does the guitar do when the singer takes a breath?"
     }
   },
   {
@@ -1725,5 +1773,1181 @@
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Qawalli_at_Ajmer_Sharif_dargah.jpg"
+  },
+  {
+    "id": "mbira",
+    "type": "music",
+    "title": "Mbira and sansi",
+    "tags": [
+      "instrument"
+    ],
+    "related": [
+      "djembe",
+      "kora"
+    ],
+    "story": "Makers fix a row or several ranks of shaped metal keys to a board. In parts of Malawi and Zimbabwe even a spoon handle can become a key. Some players fit the board into a resonator called a deze. The particular instrument pictured here is a Zimbabwean mbira dzavadzimu.",
+    "sections": [
+      {
+        "heading": "Listen twice",
+        "text": "The short example uses a kalimba to illustrate Nyamaropa tuning. Try humming the lowest pitch as the notes climb. A tuning example gives you the pitches, while musicians in an ensemble weave different patterns out of them."
+      }
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Zimbabwe",
+      "Malawi"
+    ],
+    "lat": -17.83,
+    "lng": 31.05,
+    "summary": "A thumb releases a metal tongue. A hollow gourd makes the little note fill a room.",
+    "image": "images/mbira-1.jpg",
+    "imageAlt": "A wooden soundboard and staggered metal keys inside a round resonator",
+    "imageCredit": "Alex Weeks",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Mbira_dzavadzimu_in_deze.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Mbira and sansi",
+        "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541"
+      },
+      {
+        "label": "Wikipedia · Mbira",
+        "url": "https://en.wikipedia.org/wiki/Mbira"
+      }
+    ],
+    "audio": {
+      "src": "music/mbira.mp3",
+      "title": "Nyamaropa tuning demonstrated on a kalimba",
+      "credit": "Emropa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Kalimba_Nyamaropa_(C_Mixolydian_mode).ogg",
+      "listenFor": "Follow the steps of the scale in this ten-second tuning example on a related instrument.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "duduk",
+    "type": "music",
+    "title": "Duduk",
+    "local": "Դուդուկ",
+    "culture": "armenia",
+    "tags": [
+      "instrument"
+    ],
+    "related": [
+      "georgian-polyphony",
+      "nadaswaram"
+    ],
+    "story": "In a common Armenian pairing, one musician carries the melody while a second keeps a continuous note beneath it. The second player takes air through the nose while the cheeks supply the reed. It takes two kinds of phrasing to make that apparently effortless line.",
+    "sections": [
+      {
+        "heading": "A note held still",
+        "text": "Try humming one steady note under this improvisation. Notice how the melody draws close to your pitch, then pulls away again."
+      }
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Armenia"
+    ],
+    "lat": 40.18,
+    "lng": 44.51,
+    "summary": "An apricot-wood pipe with a broad double reed and a sound close to a low singing voice.",
+    "image": "images/duduk-1.jpg",
+    "imageAlt": "Two young musicians playing duduks under a tree",
+    "imageCredit": "Andznakan",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kids_Playing_duduk.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Duduk and its music",
+        "url": "https://ich.unesco.org/en/RL/duduk-and-its-music-00092"
+      }
+    ],
+    "audio": {
+      "src": "music/duduk.mp3",
+      "title": "April, duduk improvisation",
+      "credit": "SERGO.TEL",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:SERGO.TEL_-_April_-_duduk-improvisation2.ogg",
+      "listenFor": "Follow a long tone through a breath, then listen for the little turn at the end of a phrase.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "uilleann-pipes",
+    "type": "music",
+    "title": "Uilleann pipes",
+    "tags": [
+      "instrument"
+    ],
+    "related": [
+      "irish-session",
+      "duduk"
+    ],
+    "period": "early-modern",
+    "story": "Air goes from the bellows into a bag under the opposite arm. The fingers play the tune on the chanter. A player with a full set can also brush keys on extra pipes called regulators with the wrist to add chords.",
+    "sections": [
+      {
+        "heading": "A jig in detail",
+        "text": "In Down the Back Lane, try picking out where the player breaks one note into several quick sounds. The chanter can close against the knee, leaving a tiny silence between notes."
+      }
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "places": [
+      "Ireland"
+    ],
+    "lat": 53.35,
+    "lng": -6.28,
+    "summary": "The player sits down, straps on a bellows and pumps air with an elbow.",
+    "image": "images/uilleann-pipes-1.jpg",
+    "imageAlt": "Liam O’Flynn seated with the chanter and pipes across his lap",
+    "imageCredit": "Ganainm",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Liam_O%27Flinn.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Uilleann piping",
+        "url": "https://ich.unesco.org/en/RL/uilleann-piping-01264"
+      },
+      {
+        "label": "Wikipedia · Uilleann pipes",
+        "url": "https://en.wikipedia.org/wiki/Uilleann_pipes"
+      }
+    ],
+    "audio": {
+      "src": "music/uilleann-pipes.mp3",
+      "title": "Down the Back Lane, a jig",
+      "credit": "David Lim",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:%22Down_the_Back_Lane%22,_David_Lim.webm",
+      "listenFor": "Pick out the quick flicks that separate two notes of the same pitch.",
+      "transcoded": true
+    },
+    "imageFocus": 25
+  },
+  {
+    "id": "guqin",
+    "type": "music",
+    "title": "Guqin",
+    "local": "古琴",
+    "tags": [
+      "instrument",
+      "classical"
+    ],
+    "related": [
+      "koto",
+      "erhu"
+    ],
+    "period": "ancient",
+    "story": "There are three different ways into a note. Pluck an open string and let it ring. Stop it against the board to move the pitch. Touch it lightly at a marked point and release it to bring out a high, clear harmonic.",
+    "sections": [
+      {
+        "heading": "A song of departure",
+        "text": "Charlie Huang recorded Yangguan Sandie at home in Birmingham from a score published in 1867. Follow the fading sound after a pluck, right down to the grain of the finger against the string."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "China"
+    ],
+    "lat": 32.39,
+    "lng": 119.42,
+    "summary": "On this seven-string Chinese zither, a finger sliding away from a plucked note can be part of the music.",
+    "image": "images/guqin-1.jpg",
+    "imageAlt": "Sculpted seated figure with a long qin across the knees",
+    "imageCredit": "Rama",
+    "imageLicense": "CC BY-SA 2.0 fr",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Qin_player-MG_18914-IMG_8639-gradient.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Guqin and its music",
+        "url": "https://ich.unesco.org/en/RL/guqin-and-its-music-00061"
+      },
+      {
+        "label": "Wikipedia · Guqin",
+        "url": "https://en.wikipedia.org/wiki/Guqin"
+      }
+    ],
+    "audio": {
+      "src": "music/guqin.mp3",
+      "title": "Yangguan Sandie, Birmingham, 2013",
+      "credit": "Charlie Huang (Charles R. Tsua)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Guqin-Yangguan_Sandie.ogg",
+      "listenFor": "Listen past the first pluck. Hear how the left hand keeps shaping a note as it fades.",
+      "transcoded": true
+    },
+    "imageFocus": 30
+  },
+  {
+    "id": "shakuhachi",
+    "type": "music",
+    "title": "Shakuhachi",
+    "local": "尺八",
+    "culture": "japan",
+    "tags": [
+      "instrument",
+      "classical"
+    ],
+    "related": [
+      "koto",
+      "bansuri"
+    ],
+    "period": "early-modern",
+    "story": "A traditional shakuhachi retains the root end of the bamboo. During Japan’s Edo period, wandering komusō monks of the Fuke school used the flute as an aid to meditation. The basket hat in the photograph is closely associated with those players.",
+    "sections": [
+      {
+        "heading": "Follow the breath",
+        "text": "In the linked archival recording of Shika no Tōne, listen for a current of air roughening a clear note. Changing the angle at which the breath meets the edge can change both pitch and tone."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Japan"
+    ],
+    "lat": 35.34,
+    "lng": 139.55,
+    "summary": "Breath splits on the edge of an open bamboo tube, giving each note a little weather of its own.",
+    "image": "images/shakuhachi-1.jpg",
+    "imageAlt": "A komusō in a woven basket hat playing a bamboo flute",
+    "imageCredit": "Tarourashima",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Komuso_Buddhist_monk_beggar_Kita-kamakura.jpg",
+    "sources": [
+      {
+        "label": "Hear the archive · Shika no Tōne, Araki Kodō III",
+        "url": "https://commons.wikimedia.org/wiki/File:Shikanotoone_new.ogg"
+      },
+      {
+        "label": "The Met · A shakuhachi from the Edo period",
+        "url": "https://www.metmuseum.org/art/collection/search/503039"
+      },
+      {
+        "label": "Wikipedia · Shakuhachi",
+        "url": "https://en.wikipedia.org/wiki/Shakuhachi"
+      }
+    ]
+  },
+  {
+    "id": "tabla",
+    "type": "music",
+    "title": "Tabla",
+    "local": "तबला",
+    "tags": [
+      "instrument",
+      "classical"
+    ],
+    "related": [
+      "kathak",
+      "mridangam"
+    ],
+    "period": "early-modern",
+    "story": "The smaller wooden drum usually carries the higher pitch. On the wider bass drum a player can press and release the heel of the hand, bending a note even as it sounds. The dark circles on the skins are layers of tuning paste.",
+    "sections": [
+      {
+        "heading": "Speak the pattern",
+        "text": "Players learn strokes through syllables called bols. Pick a short pattern in the demonstration and give each sound a syllable of your own. Try repeating it without the recording."
+      }
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India",
+      "Pakistan"
+    ],
+    "lat": 28.61,
+    "lng": 77.21,
+    "summary": "A pair of drums that can articulate a phrase as precisely as a speaking voice.",
+    "image": "images/tabla-1.jpg",
+    "imageAlt": "Two laced tabla drums with dark tuning patches on the heads",
+    "imageCredit": "S. Pakrashi, crop by Beao",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Prop._Tabla.jpg",
+    "sources": [
+      {
+        "label": "The Met · Instruments of the Indian subcontinent",
+        "url": "https://www.metmuseum.org/essays/musical-instruments-of-the-indian-subcontinent"
+      },
+      {
+        "label": "Wikipedia · Tabla",
+        "url": "https://en.wikipedia.org/wiki/Tabla"
+      }
+    ],
+    "audio": {
+      "src": "music/tabla.mp3",
+      "title": "Tabla demonstration",
+      "credit": "tabladrumsonline",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Tabla_drums_demo.webm",
+      "listenFor": "Follow the bass drum. Can you hear a note bend while the smaller drum keeps speaking?",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "steelpan",
+    "type": "music",
+    "title": "Steelpan",
+    "tags": [
+      "instrument"
+    ],
+    "related": [
+      "angklung",
+      "frevo"
+    ],
+    "period": "modern",
+    "story": "In twentieth-century Trinidad, Carnival musicians turned from bamboo percussion to tins and steel containers. Makers learned to shape and tune distinct areas in the surface. A steel orchestra now divides musical roles across instruments of very different sizes.",
+    "sections": [
+      {
+        "heading": "Find the engine room",
+        "text": "Look behind the bright high pans at a performance. The percussion section that keeps time is known as the engine room. Try following it for a whole verse."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Trinidad and Tobago"
+    ],
+    "lat": 10.66,
+    "lng": -61.51,
+    "summary": "A whole scale rings out of different parts of a single sheet of steel.",
+    "image": "images/steelpan-1.jpg",
+    "imageAlt": "Musicians in yellow playing polished steelpans at Carnival",
+    "imageCredit": "Kip1234",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg",
+    "sources": [
+      {
+        "label": "National Library of Trinidad and Tobago · Steelband",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/steelband/"
+      },
+      {
+        "label": "Wikipedia · Steelpan",
+        "url": "https://en.wikipedia.org/wiki/Steelpan"
+      }
+    ]
+  },
+  {
+    "id": "tango",
+    "type": "music",
+    "title": "Tango and the bandoneón",
+    "tags": [
+      "dance",
+      "instrument"
+    ],
+    "related": [
+      "choro",
+      "flamenco"
+    ],
+    "period": "modern",
+    "story": "In the working neighbourhoods of Buenos Aires and Montevideo, Afro-descendant communities, criollos and immigrants from Europe shaped tango together. The bandoneón became one of its signature voices. Two boxes of buttons move apart and together on pleated bellows.",
+    "sections": [
+      {
+        "heading": "A little resistance",
+        "text": "The recording isolates the instrument. Listen to how the sound swells and falls as the bellows move. At a social dance, watch what partners do with a pause."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Argentina",
+      "Uruguay"
+    ],
+    "lat": -34.61,
+    "lng": -58.38,
+    "summary": "A dance, a song and a way of walking together that grew on both shores of the Río de la Plata.",
+    "image": "images/tango-1.jpg",
+    "imageAlt": "A musician drawing open the bellows of a bandoneón",
+    "imageCredit": "Jorge Royan",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Bandoneon_tango_player_-_7435.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Tango",
+        "url": "https://ich.unesco.org/en/rl/tango-00258"
+      },
+      {
+        "label": "Wikipedia · Bandoneon",
+        "url": "https://en.wikipedia.org/wiki/Bandoneon"
+      }
+    ],
+    "audio": {
+      "src": "music/tango.mp3",
+      "title": "The sound of the bandoneón",
+      "credit": "Poniol60",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Bandone%C3%B3n.ogg",
+      "listenFor": "A short instrument study. Follow the swell of the bellows through a phrase.",
+      "transcoded": true
+    },
+    "imageFocus": 27
+  },
+  {
+    "id": "new-orleans-jazz",
+    "type": "music",
+    "title": "New Orleans jazz",
+    "tags": [
+      "ensemble"
+    ],
+    "related": [
+      "blues",
+      "choro"
+    ],
+    "period": "modern",
+    "story": "Black musicians in New Orleans drew on brass band music, blues, ragtime and the rhythms of local parades and dances. In a familiar front line the cornet outlines the tune, the clarinet curls around it and the trombone answers below.",
+    "sections": [
+      {
+        "heading": "Who got recorded",
+        "text": "The example is Tom Delaney’s Jazz Me Blues, recorded in New York in 1921 by the Original Dixieland Jass Band. That white band’s early access to recording studios is one reason to read the history of New Orleans alongside the record. The portrait shows Louis Armstrong, a different musician."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "United States"
+    ],
+    "lat": 29.96,
+    "lng": -90.07,
+    "summary": "Several musicians improvise at once. Listen through the bustle and a melody takes shape.",
+    "image": "images/new-orleans-jazz-1.jpg",
+    "imageAlt": "Louis Armstrong lifting his trumpet against a gold background",
+    "imageCredit": "Harry Warnecke",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_in_Color_(restored).jpg",
+    "sources": [
+      {
+        "label": "National Park Service · A New Orleans jazz history",
+        "url": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm"
+      }
+    ],
+    "audio": {
+      "src": "music/new-orleans-jazz.mp3",
+      "title": "Jazz Me Blues by Tom Delaney, New York, 1921",
+      "credit": "Original Dixieland Jass Band",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:OriginalDixielandJassBand-JazzMeBlues.ogg",
+      "listenFor": "Listen for more than one melody moving at once. Choose a higher voice and follow it through the crowd.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "blues",
+    "type": "music",
+    "title": "The blues",
+    "tags": [
+      "singing"
+    ],
+    "related": [
+      "new-orleans-jazz",
+      "fado"
+    ],
+    "period": "modern",
+    "story": "The blues grew in African American communities across the southern United States. In the 1920s women singers including Ma Rainey, pictured here, and Bessie Smith brought different approaches to phrasing into the recording studio.",
+    "sections": [
+      {
+        "heading": "Two people in a room",
+        "text": "Bessie Smith recorded Downhearted Blues with pianist Clarence Williams in 1923. Listen for the space between the end of her line and the start of the next. The piano has something to say in that gap."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "United States"
+    ],
+    "lat": 34.2,
+    "lng": -90.57,
+    "summary": "In many blues verses, a singer gives a line twice before letting the third line answer it.",
+    "image": "images/blues-1.jpg",
+    "imageAlt": "A smiling Ma Rainey in a dark feathered headpiece",
+    "imageCredit": "Unknown photographer, 1920s",
+    "imageLicense": "Public domain",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:MaRainey.jpg",
+    "sources": [
+      {
+        "label": "Library of Congress · The blues",
+        "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/blues/"
+      },
+      {
+        "label": "Library of Congress · Down Hearted Blues",
+        "url": "https://www.loc.gov/item/jukebox-670189/"
+      },
+      {
+        "label": "Smithsonian · Restoring Ma Rainey’s recordings",
+        "url": "https://www.smithsonianmag.com/smart-news/audio-engineers-restored-hidden-notes-and-revealed-lost-instruments-in-this-new-treasure-trove-of-songs-by-the-pioneering-mother-of-the-blues-180989228/"
+      }
+    ],
+    "audio": {
+      "src": "music/blues.mp3",
+      "title": "Downhearted Blues by Alberta Hunter and Lovie Austin, 1923",
+      "credit": "Bessie Smith and Clarence Williams",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "link": "https://commons.wikimedia.org/wiki/File:Bessie_Smith_-_Downhearted_Blues_(1923).ogg",
+      "listenFor": "Listen to Bessie Smith leave a space for the piano to answer. The portrait is of fellow blues singer Ma Rainey.",
+      "transcoded": true
+    },
+    "imageFocus": 24
+  },
+  {
+    "id": "angklung",
+    "type": "music",
+    "title": "Angklung",
+    "culture": "indonesia",
+    "tags": [
+      "instrument",
+      "ensemble"
+    ],
+    "related": [
+      "gamelan",
+      "steelpan"
+    ],
+    "story": "Craftspeople cut and tune bamboo tubes, then suspend them in frames tied with rattan. In West Java these instruments have accompanied planting and harvest. In 1938 Daeng Soetigna introduced a diatonic version alongside older pentatonic ones.",
+    "sections": [
+      {
+        "heading": "Pass a melody along",
+        "text": "With a friend, sing a familiar tune one note at a time, alternating voices. Notice how closely you have to listen to the length of the other person’s note."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Indonesia"
+    ],
+    "lat": -6.9,
+    "lng": 107.66,
+    "summary": "One shake of a bamboo frame sounds a pitch or a chord. A tune can travel down an entire row of players.",
+    "image": "images/angklung-1.jpg",
+    "imageAlt": "A musician reaching across a rack of hanging bamboo angklung",
+    "imageCredit": "Kamillo",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Angklung-arumba.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Indonesian angklung",
+        "url": "https://ich.unesco.org/en/RL/angklung-00393"
+      },
+      {
+        "label": "Wikipedia · Angklung",
+        "url": "https://en.wikipedia.org/wiki/Angklung"
+      }
+    ],
+    "audio": {
+      "src": "music/angklung.mp3",
+      "title": "Angklung ensemble demonstration",
+      "credit": "Kalsom cheman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Angklung.webm",
+      "listenFor": "Listen for the dry rattle of bamboo just before you recognise a pitch.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "arirang",
+    "type": "music",
+    "title": "Arirang",
+    "local": "아리랑",
+    "culture": "korea",
+    "tags": [
+      "singing"
+    ],
+    "related": [
+      "pansori",
+      "joik"
+    ],
+    "story": "A short verse and a returning refrain give singers a surprisingly open form. A hill, a farewell or an everyday complaint can enter the song. Jeongseon, Jindo and Miryang all have distinctive local versions.",
+    "sections": [
+      {
+        "heading": "One of many",
+        "text": "This is the Gyeonggi version. Try to recognise the turn back into the refrain before it arrives. Then find a Jindo performance and compare the pulse."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "South Korea",
+      "North Korea"
+    ],
+    "lat": 37.27,
+    "lng": 127.01,
+    "summary": "A Korean refrain that people can carry from one place to another, adding verses along the way.",
+    "image": "images/arirang-1.jpg",
+    "imageAlt": "Song So-hee singing Arirang with a choir behind her",
+    "imageCredit": "Jeon Han, Korea.net / Korean Culture and Information Service",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Song_So-Hee_performing_Arirang.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Arirang in the Republic of Korea",
+        "url": "https://ich.unesco.org/en/RL/arirang-lyrical-folk-song-in-the-republic-of-korea-00445"
+      }
+    ],
+    "audio": {
+      "src": "music/arirang.mp3",
+      "title": "Gyeonggi Arirang",
+      "credit": "Korea Copyright Commission (한국저작권위원회)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Gyeonggi_Arirang.wav",
+      "listenFor": "Follow the shape of the returning refrain in this regional version of Arirang.",
+      "transcoded": true
+    },
+    "imageFocus": 30
+  },
+  {
+    "id": "pansori",
+    "type": "music",
+    "title": "Pansori",
+    "local": "판소리",
+    "culture": "korea",
+    "tags": [
+      "singing",
+      "dance"
+    ],
+    "related": [
+      "arirang",
+      "therukoothu"
+    ],
+    "period": "early-modern",
+    "story": "The singer moves from speech to song, using posture and gesture to switch characters. The drummer marks time on a barrel drum and can call encouragement. A complete account of a story may last hours.",
+    "sections": [
+      {
+        "heading": "A short beginning",
+        "text": "The linked 1934 recording by Song Man-gap is a danga, a short song used to warm up the voice before a longer narrative. Listen for how much the colour of that voice changes within a single phrase."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "South Korea"
+    ],
+    "lat": 35.82,
+    "lng": 127.15,
+    "summary": "A singer, a drummer and enough characters for a whole evening of theatre.",
+    "image": "images/pansori-1.jpg",
+    "imageAlt": "A singer with a fan facing a seated drummer on a painted stage",
+    "imageCredit": "Steve46814",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Korea-Busan_3404-06_Pansori.JPG",
+    "sources": [
+      {
+        "label": "Hear the archive · Jingukmyeongsan, Song Man-gap, 1934",
+        "url": "https://commons.wikimedia.org/wiki/File:Song_Mangab_-_Jingukmyeongsan.ogg"
+      },
+      {
+        "label": "UNESCO · Pansori epic chant",
+        "url": "https://ich.unesco.org/en/RL/pansori-epic-chant-00070"
+      },
+      {
+        "label": "Wikipedia · Pansori",
+        "url": "https://en.wikipedia.org/wiki/Pansori"
+      }
+    ]
+  },
+  {
+    "id": "berimbau",
+    "type": "music",
+    "title": "Berimbau",
+    "culture": "brazil",
+    "tags": [
+      "instrument"
+    ],
+    "related": [
+      "capoeira",
+      "djembe"
+    ],
+    "story": "A light stick strikes the wire. A stone or coin held against it changes the pitch, while the open mouth of the gourd moves towards and away from the player’s body. A little basket rattle often sounds with the stick.",
+    "sections": [
+      {
+        "heading": "Eighteen seconds",
+        "text": "This short example is a toque de Angola. Count how often the same figure returns. Follow the buzz on the wire on the next pass."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Brazil"
+    ],
+    "lat": -12.98,
+    "lng": -38.51,
+    "summary": "A wire, a wooden bow and a hollow gourd give the capoeira circle its pulse.",
+    "image": "images/berimbau-1.jpg",
+    "imageAlt": "A line of berimbau players with their bows held upright",
+    "imageCredit": "Sam Fentress",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Capoeira-three-berimbau-one-pandeiro.jpg",
+    "sources": [
+      {
+        "label": "Yale School of Music · Berimbau",
+        "url": "https://music.yale.edu/browse-collection/berimbau-42032010"
+      },
+      {
+        "label": "UNESCO · Capoeira circle",
+        "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+      },
+      {
+        "label": "Wikipedia · Berimbau",
+        "url": "https://en.wikipedia.org/wiki/Berimbau"
+      }
+    ],
+    "audio": {
+      "src": "music/berimbau.mp3",
+      "title": "Toque de Angola, solo berimbau",
+      "credit": "Aarchiba",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Toque-de-angola.ogg",
+      "listenFor": "Count the different sounds a player draws from a single wire, from a buzz to an open ringing note.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "choro",
+    "type": "music",
+    "title": "Choro",
+    "culture": "brazil",
+    "tags": [
+      "ensemble"
+    ],
+    "related": [
+      "tango",
+      "new-orleans-jazz"
+    ],
+    "period": "modern",
+    "story": "A flute or mandolin might take the tune while a small cavaquinho supplies chords and guitars run answering lines beneath it. In a roda de choro, musicians learn a repertoire by playing in close company with one another.",
+    "sections": [
+      {
+        "heading": "An early record",
+        "text": "Chiquinha Gonzaga composed Sultana in 1878. This recording by her group preserves the sound of flute, guitar and cavaquinho. Try listening from the lowest notes upwards."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Brazil"
+    ],
+    "lat": -22.91,
+    "lng": -43.18,
+    "summary": "A quick conversation between a nimble melody and an equally inventive bass line, born in nineteenth-century Rio de Janeiro.",
+    "image": "images/choro-1.jpg",
+    "imageAlt": "Guitars, bandolim, flute, cavaquinho and a frame drum arranged by size",
+    "imageCredit": "José Augusto",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Instrumentos_choro.jpg",
+    "sources": [
+      {
+        "label": "Brazilian Ministry of Culture · Choro (Portuguese)",
+        "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/entre-melodias-e-improvisos-choro-atravessa-geracoes-e-mantem-viva-uma-forma-brasileira-de-fazer-musica"
+      },
+      {
+        "label": "Wikipedia · Choro",
+        "url": "https://en.wikipedia.org/wiki/Choro"
+      }
+    ],
+    "audio": {
+      "src": "music/choro.mp3",
+      "title": "Sultana by Chiquinha Gonzaga, 1908",
+      "credit": "Grupo Chiquinha Gonzaga",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Chiquinha_gonzaga_-_sultana_1908.ogg",
+      "listenFor": "Follow the guitar underneath the flute. Notice the little runs between chords.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "bansuri",
+    "type": "music",
+    "title": "Bansuri",
+    "local": "बाँसुरी",
+    "tags": [
+      "instrument",
+      "classical"
+    ],
+    "related": [
+      "shakuhachi",
+      "hindustani-music"
+    ],
+    "story": "The length of a tube sets the register. A bass flute asks the player to reach further between holes. In Hindustani performance, shading a hole gradually lets one note lean into the next, much as a singer might.",
+    "sections": [
+      {
+        "heading": "Hear the join",
+        "text": "This bass bansuri has E as its tonic. Pick out a sliding interval and then listen for a jump between two distinct notes. How differently does each one begin?"
+      }
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 25.44,
+    "lng": 81.85,
+    "summary": "A side-blown bamboo flute whose smooth changes of pitch come from fingers rolling across open holes.",
+    "image": "images/bansuri-1.jpg",
+    "imageAlt": "A seated flautist playing a long bamboo bansuri into a microphone",
+    "imageCredit": "Pablo BD",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:A_bansuri_player_Sachdev,_transverse_flute,_an_ancient_classical_Indian_music_instrument.jpg",
+    "sources": [
+      {
+        "label": "Indian Music Experience Museum · Bansuri",
+        "url": "https://artsandculture.google.com/asset/bansuri/ZAHBt7oZByMiFg?hl=en"
+      },
+      {
+        "label": "Wikipedia · Bansuri",
+        "url": "https://en.wikipedia.org/wiki/Bansuri"
+      }
+    ],
+    "audio": {
+      "src": "music/bansuri.mp3",
+      "title": "Bass bansuri in E",
+      "credit": "Prithoo",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Bansuri_sample_E_bass.ogg",
+      "listenFor": "Listen for the difference between a note that glides into place and one that begins cleanly.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "djembe",
+    "type": "music",
+    "title": "Djembe",
+    "tags": [
+      "instrument"
+    ],
+    "related": [
+      "talking-drum",
+      "berimbau"
+    ],
+    "story": "In Mande musical traditions across West Africa, several drummers can play different repeating figures under a lead part. A change of hand shape and striking position gives each player a small vocabulary of contrasting sounds.",
+    "sections": [
+      {
+        "heading": "A rhythm in miniature",
+        "text": "Listen for a call followed by a repeating accompaniment. Tap only the lowest sound. Play it again and tap only the brightest one."
+      }
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "places": [
+      "Mali",
+      "Guinea"
+    ],
+    "lat": 12.64,
+    "lng": -8.0,
+    "summary": "One goblet-shaped drum can alternate between a low bass, a round tone and a sharp slap.",
+    "image": "images/djembe-1.jpg",
+    "imageAlt": "Drummers and a performer from Guinea’s national ballet on stage",
+    "imageCredit": "Bundesarchiv, B 145 Bild-F014155-06 / Ludwig Wegmann",
+    "imageLicense": "CC BY-SA 3.0 de",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F014155-06,_Bonn,_Afrikawoche,_Nationalballett_Guinea.jpg",
+    "sources": [
+      {
+        "label": "Drum Africa · The djembe",
+        "url": "https://www.drumafrica.co.uk/articles/the-djembe/"
+      },
+      {
+        "label": "Wikipedia · Djembe",
+        "url": "https://en.wikipedia.org/wiki/Djembe"
+      }
+    ],
+    "audio": {
+      "src": "music/djembe.mp3",
+      "title": "Call and accompaniment",
+      "credit": "Michi Henning",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "link": "https://commons.wikimedia.org/wiki/File:Djembe_accompaniment.ogg",
+      "listenFor": "After the opening call, follow just one of the three sounds through the repeating pattern.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "erhu",
+    "type": "music",
+    "title": "Erhu",
+    "local": "二胡",
+    "tags": [
+      "instrument",
+      "classical"
+    ],
+    "related": [
+      "sarangi",
+      "guqin"
+    ],
+    "story": "The left hand stops a string without pressing it down against a fingerboard. The right hand changes the direction of pressure to move the bow from one string to the other. The result can be very close to the rise and fall of a voice.",
+    "sections": [
+      {
+        "heading": "Follow the river",
+        "text": "In Zhang Peijian’s performance of Jiang He Shui, follow a long note until it begins to tremble. Listen for whether the change in pitch begins before or after the change in volume."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "China"
+    ],
+    "lat": 31.23,
+    "lng": 121.47,
+    "summary": "On this upright two-string fiddle, the bow hair passes between the strings.",
+    "image": "images/erhu-1.jpg",
+    "imageAlt": "Profile of an erhu player in Singapore with the long neck of the instrument silhouetted",
+    "imageCredit": "NSBReynolds",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Performer_with_erhu,_photographed_Singapore_February_1969_%C3%97_July_1971.jpg",
+    "sources": [
+      {
+        "label": "Hong Kong Education Bureau · Listening to Chinese music",
+        "url": "https://www.edb.gov.hk/attachment/en/curriculum-development/kla/arts-edu/resources/mus-curri/listening-to-chinese-music-e.pdf#page=49"
+      },
+      {
+        "label": "Wikipedia · Erhu",
+        "url": "https://en.wikipedia.org/wiki/Erhu"
+      }
+    ],
+    "audio": {
+      "src": "music/erhu.mp3",
+      "title": "Jiang He Shui, arranged by Huang Haihuai",
+      "credit": "Zhang Peijian, recorded by David290",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E6%B2%B3%E6%B0%B4.ogg",
+      "listenFor": "Follow a single sustained note. Notice how the player widens and narrows the vibrato.",
+      "transcoded": true
+    }
+  },
+  {
+    "id": "capoeira",
+    "type": "music",
+    "title": "The capoeira roda",
+    "culture": "brazil",
+    "tags": [
+      "dance",
+      "singing"
+    ],
+    "related": [
+      "berimbau",
+      "frevo"
+    ],
+    "story": "A master holds the musical thread of the gathering. Players around the rim clap, sing answers and play percussion. The berimbau gives the group a rhythmic cue. People enter and leave the centre while the circle itself continues.",
+    "sections": [
+      {
+        "heading": "Watch the rim",
+        "text": "For one song, keep your eyes on the musicians. See who begins the call, when the group answers and what changes in the centre as the music shifts."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Brazil"
+    ],
+    "lat": -12.96,
+    "lng": -38.51,
+    "summary": "In an Afro-Brazilian roda, the people around the circle make the music that guides the pair in the middle.",
+    "image": "images/capoeira-1.jpg",
+    "imageAlt": "Two capoeira players surrounded by a ring of singing and clapping participants",
+    "imageCredit": "Ricardo André Frantz",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Roda_de_capoeira4.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Capoeira circle",
+        "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+      },
+      {
+        "label": "Yale School of Music · Berimbau",
+        "url": "https://music.yale.edu/browse-collection/berimbau-42032010"
+      },
+      {
+        "label": "Wikipedia · Culture of Brazil",
+        "url": "https://en.wikipedia.org/wiki/Culture_of_Brazil"
+      }
+    ]
+  },
+  {
+    "id": "odissi",
+    "type": "music",
+    "title": "Odissi",
+    "local": "ଓଡ଼ିଶୀ",
+    "tags": [
+      "dance",
+      "classical"
+    ],
+    "related": [
+      "bharatanatyam",
+      "pattachitra"
+    ],
+    "period": "modern",
+    "story": "The stage form took shape in the twentieth century through the work of teachers and performers who drew on mahari and gotipua traditions as well as temple sculpture. Two shapes recur, the square stance of chauka and the three bends of tribhanga.",
+    "sections": [
+      {
+        "heading": "Watch the middle",
+        "text": "Follow the dancer’s ribcage for a few phrases. Notice how far it can travel sideways before the head turns. Then watch the same passage for the eyes alone."
+      }
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 20.3,
+    "lng": 85.82,
+    "summary": "In this dance from Odisha a shift of the torso can change the whole silhouette while the feet stay grounded.",
+    "image": "images/odissi-1.jpg",
+    "imageAlt": "An Odissi dancer in a beaded headdress looking towards a raised hand",
+    "imageCredit": "Koushikd284",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Odissi_Dancer.jpg",
+    "sources": [
+      {
+        "label": "Sahapedia · A brief history of Odissi dance",
+        "url": "https://www.sahapedia.org/brief-history-odissi-dance"
+      },
+      {
+        "label": "Wikipedia · Odissi",
+        "url": "https://en.wikipedia.org/wiki/Odissi"
+      }
+    ],
+    "imageFocus": 17
+  },
+  {
+    "id": "kathak",
+    "type": "music",
+    "title": "Kathak",
+    "local": "कथक",
+    "tags": [
+      "dance",
+      "classical"
+    ],
+    "related": [
+      "tabla",
+      "bharatanatyam"
+    ],
+    "story": "In North Indian Kathak, tatkar is the sounding of a rhythmic cycle through footwork. A tabla or pakhawaj player can answer the dancer. In passages of storytelling, a small change of gaze can carry the dancer from one role into another.",
+    "sections": [
+      {
+        "heading": "Listen before watching",
+        "text": "Close your eyes through a short sequence of footwork. Pick out the bells from the drum. When you look again, notice how still the upper body can remain during a busy phrase."
+      }
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India"
+    ],
+    "lat": 26.85,
+    "lng": 80.95,
+    "summary": "Ankle bells trace a rhythm, a turn stops on a beat and a glance begins a story.",
+    "image": "images/kathak-1.jpg",
+    "imageAlt": "A Kathak dancer turning in a flared magenta costume with one arm extended",
+    "imageCredit": "Shinjinikulkarni",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Kathak_contemporary_03.jpg",
+    "sources": [
+      {
+        "label": "Sahapedia · Kathak postures and gestures",
+        "url": "https://www.sahapedia.org/kathak-postures-costumes-and-mudras"
+      },
+      {
+        "label": "Wikipedia · Kathak",
+        "url": "https://en.wikipedia.org/wiki/Kathak"
+      }
+    ],
+    "imageFocus": 26
+  },
+  {
+    "id": "sarangi",
+    "type": "music",
+    "title": "Sarangi",
+    "local": "सारंगी",
+    "tags": [
+      "instrument",
+      "classical"
+    ],
+    "related": [
+      "erhu",
+      "hindustani-music"
+    ],
+    "story": "In Hindustani music the sarangi can follow the small slides of a singer with remarkable precision. Beneath the playing strings, fine metal strings called tarabs respond by resonance. Their tuning helps give a note its long, shimmering edge.",
+    "sections": [
+      {
+        "heading": "Look at the pegs",
+        "text": "Compare the few large pegs with the rows of smaller ones. Imagine tuning every one before a performance. Listen for the sound that lingers when the bow lifts."
+      }
+    ],
+    "regions": [
+      "South Asia"
+    ],
+    "places": [
+      "India",
+      "Pakistan"
+    ],
+    "lat": 25.32,
+    "lng": 82.97,
+    "summary": "A short bowed instrument with a second choir of strings that the bow never touches.",
+    "image": "images/sarangi-1.jpg",
+    "imageAlt": "A musician adjusting the pegs of a sarangi at a microphone",
+    "imageCredit": "gurmatsangeetorg",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Sarangi_tuning.jpg",
+    "sources": [
+      {
+        "label": "The Met · Sarangi",
+        "url": "https://www.metmuseum.org/art/collection/search/503204"
+      },
+      {
+        "label": "Wikipedia · Sarangi",
+        "url": "https://en.wikipedia.org/wiki/Sarangi"
+      }
+    ],
+    "imageFocus": 22
   }
 ]

@@ -2,10 +2,13 @@
   "name": "SOL",
   "fullName": "Salt of Life",
   "tagline": "A world to experience. A life to live.",
-  "statement": "You have one life, but an entire world to experience. SOL is a slowly growing atlas of the cultures, arts, places and small human acts that make that life worth living.",
+  "statement": "An atlas of the cultures, arts, places and small human acts that make life worth living.",
   "closing": "The aim is not to finish a list before we die. It is to discover more reasons to live.",
   "beliefsIntro": "The ideas the whole atlas is built on, each with something from these pages that shows it.",
   "home": {
+    "listeningIntro": "Hear the pluck of a koto in Tokyo, a voice in a Lisbon restaurant and a kora in a New York subway station.",
+    "recordings": ["koto", "fado", "kora"],
+    "featured": ["bharatanatyam", "angkor", "ukiyo-e", "andean", "wu-wei"],
     "leadExperience": "dark-sky",
     "experiences": [
       "handwritten-letter",

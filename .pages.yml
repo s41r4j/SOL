@@ -67,7 +67,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -114,6 +114,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -150,6 +151,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -165,10 +170,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -255,7 +260,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -302,6 +307,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -338,6 +344,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -353,10 +363,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -443,7 +453,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -490,6 +500,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -526,6 +537,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -541,10 +556,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -631,7 +646,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -678,6 +693,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -714,6 +730,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -729,10 +749,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -819,7 +839,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -866,6 +886,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -902,6 +923,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -917,10 +942,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -1007,7 +1032,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -1054,6 +1079,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -1090,6 +1116,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -1105,10 +1135,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -1195,7 +1225,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -1242,6 +1272,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -1278,6 +1309,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -1293,10 +1328,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -1383,7 +1418,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -1430,6 +1465,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -1466,6 +1502,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -1481,10 +1521,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -1571,7 +1611,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature]
+          values: [painting, craft, instrument, classical, singing, dance, food, growing, nature, ensemble, writing]
       - name: regions
         type: select
         options:
@@ -1618,6 +1658,7 @@ content:
         type: image
         options:
           media: images
+      - { name: imageFocus, label: Vertical crop focus (0 to 100), type: number }
       - name: imageAlt
         label: Photograph 1, description for screen readers
         type: string
@@ -1654,6 +1695,10 @@ content:
           - name: link
             label: Source page
             type: string
+          - name: listenFor
+            label: Listening prompt
+            type: text
+          - { name: transcoded, label: Converted to MP3, type: boolean }
           - name: excerpt
             type: boolean
       - name: facts
@@ -1669,10 +1714,10 @@ content:
           - name: value
             type: string
       - name: story
-        label: Read more (leave a blank line between paragraphs)
+        label: Story (leave a blank line between paragraphs)
         type: text
       - name: sections
-        label: Read more, extra sections
+        label: Story sections
         type: object
         list:
           collapsible:
@@ -1728,6 +1773,8 @@ content:
         description: YYYY-MM-DD, or YYYY-MM
       - name: place
         type: string
+      - { name: lat, label: Journal latitude (optional), type: number }
+      - { name: lng, label: Journal longitude (optional), type: number }
       - name: note
         label: A few words
         type: text
@@ -1762,6 +1809,8 @@ content:
         description: YYYY-MM-DD, or YYYY-MM
       - name: place
         type: string
+      - { name: lat, label: Journal latitude (optional), type: number }
+      - { name: lng, label: Journal longitude (optional), type: number }
       - name: note
         label: A few words
         type: text
@@ -1794,6 +1843,9 @@ content:
       - name: home
         type: object
         fields:
+          - { name: listeningIntro, label: Listening room introduction, type: text }
+          - { name: recordings, label: Opening recordings (entry IDs), type: string, list: true }
+          - { name: featured, label: Featured photographs (entry IDs), type: string, list: true }
           - { name: leadExperience, label: Lead experience (entry ID), type: string }
           - { name: experiences, label: More experiences (entry IDs), type: string, list: true }
       - name: lifetime

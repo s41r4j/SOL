@@ -4,6 +4,8 @@ A digital atlas of the cultures, arts, places and experiences that make life wor
 
 The site is static: no build step, no server, no accounts. Visitors can read and explore; nothing can be uploaded or edited from the site itself. You never need to touch `index.html` to add or change content: everything lives in the `json`, `images` and `music` folders.
 
+See [the research notes](RESEARCH.md) for the latest additions, editorial choices and media credits.
+
 ## What is in this folder
 
 ```
@@ -108,7 +110,7 @@ Entries live in `json/entries/`. Each file is a list; each entry looks like this
     {"label": "Began", "value": "Centuries old"},
     {"label": "Recognition", "value": "GI tag, 2005"}
   ],
-  "story": "First paragraph of Read more.\n\nSecond paragraph.",
+  "story": "First paragraph of the story.\n\nSecond paragraph.",
   "sources": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Kanchipuram_silk_sari"}]
 }
 ```
@@ -121,6 +123,12 @@ Entries live in `json/entries/`. Each file is a list; each entry looks like this
 - To hide an entry without deleting it, add `"hidden": true`.
 - To add a recording, put an mp3 in `music/` and add `"audio": {"src": "music/kora.mp3", "title": "Kora solo", "credit": "Performer", "license": "CC BY-SA 4.0", "link": "https://..."}`. A Listen player then appears on the entry page, and a Listen button on its photograph in every collection.
 - `"audioToFetch"` has the same shape as `"audio"` and marks a recording that is not downloaded yet, so no button shows. `python3 tools/upgrade_media.py` fetches it and renames it to `"audio"`.
+
+Use an optional numeric `imageFocus` between 0 (top) and 100 (bottom) to adjust the vertical crop of a thumbnail. The full image remains unchanged.
+
+## Home page photographs
+
+Set `home.featured` in `json/settings.json` to an ordered list of entry IDs. The first photograph opens the site. Visitors can use the arrows or swipe to browse the others. If none of those entries have photographs, SOL uses the first five photographed entries in the atlas.
 
 ## When you have lived something
 
@@ -139,6 +147,8 @@ Add a record to `json/lived.json` and your photo to `images/`:
 ```
 
 It then shows as the second photograph on the entry page and in My lifetime. Your photos can be any size; a 900-pixel copy with the same name in `images/thumbs/` makes grids faster (`python3 tools/upgrade_media.py --thumbs` makes them for you).
+
+To include a memory on the journal map, add numeric `lat` and `lng` fields to that record. These coordinates describe where you experienced it. Use a general area for privacy or omit the fields to leave the memory off the map. The demo pins are illustrative.
 
 ## Collections
 
@@ -159,6 +169,14 @@ It then shows as the second photograph on the entry page and in My lifetime. You
 
 Use only the rules you need: `types` (every entry of these kinds), `tags` (every entry with any of these tags), `cost`, `items` (these exact entries) and `exclude` (leave these out).
 
+## Listening room
+
+The listening room at `#/listen` lists every visible entry with an `audio.src`. A link such as `#/listen?track=koto` opens a particular recording. Use `audio.listenFor` for a short listening prompt. Set `home.recordings` in `json/settings.json` to choose which entry IDs appear first. The homepage features the first three.
+
+Search by title, performer, instrument or place. Tap, click or drag on a waveform to play from that point. With the slider focused, use the arrow keys or Home and End. The player loads one selected file into memory to support seeking on hosts without HTTP byte ranges. Larger files may take a moment to start. Set `audio.transcoded` to true when converting source audio to MP3.
+
+Run `python3 tools/waveforms.py` after changing the recordings to rebuild the small waveform and duration index in `assets/waveforms.json`. This optional step uses FFmpeg. Playback still works without the index.
+
 ## Background music
 
 `music/sol-ambient.mp3` is an ambient piano piece made for SOL. It loops without a gap. The settings are in `json/settings.json`:
@@ -173,7 +191,7 @@ Use only the rules you need: `types` (every entry of these kinds), `tags` (every
 }
 ```
 
-- Browsers only allow sound after a visitor touches the page, so with `"on": true` the music fades in on the first click, tap or key press. Visitors can switch it off with Music in the menu, and the site remembers their choice.
+- With `"on": true` the music fades in on the first click, tap or key press. Visitors can switch it off with Ambience in the header, and the site remembers their choice.
 - It steps aside automatically while a recording on an entry page is playing.
 - To use another track, put it in `music/` and change `src`. Set `loopSeconds` to the track's exact length in seconds for a gapless loop, or remove that line to loop the whole file.
 - To have no music, remove the whole `"music"` block.

@@ -119,5 +119,37 @@
     "title": "Experiences that cost nothing",
     "intro": "A meaningful life does not need wealth or a passport. Each of these can begin today, where you are.",
     "cost": "Free"
+  },
+  {
+    "id": "ensembles",
+    "title": "Playing together",
+    "intro": "Follow a single voice through a group, from a Galway session to a bamboo orchestra in West Java.",
+    "items": [
+      "irish-session",
+      "angklung",
+      "georgian-polyphony",
+      "new-orleans-jazz",
+      "gamelan",
+      "choro",
+      "capoeira",
+      "steelpan"
+    ]
+  },
+  {
+    "id": "paper-and-ink",
+    "title": "Paper, cloth and ink",
+    "intro": "Read the marks left by a pen, a woodblock, a fold or a few minutes of sunlight.",
+    "items": [
+      "ajrakh",
+      "book-of-kells",
+      "cyanotype",
+      "kalamkari",
+      "ukiyo-e",
+      "origami",
+      "haiku",
+      "chinese-calligraphy",
+      "minhwa",
+      "batik"
+    ]
   }
 ]

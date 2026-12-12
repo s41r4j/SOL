@@ -196,7 +196,7 @@
     "period": "medieval",
     "summary": "The capital of the Khmer Empire from the ninth to the fifteenth century.",
     "image": "images/angkor-1.jpg",
-    "imageAlt": "Angkor",
+    "imageAlt": "The towers of Angkor Wat rise behind a row of palms and reflect in a pond dotted with water lilies.",
     "imageCredit": "Bjørn Christian Tørrissen",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -218,8 +218,8 @@
     "story": "Angkor Wat was built in the early twelfth century under Suryavarman II, dedicated to Vishnu, and later became Buddhist.\n\nA city sustained by a vast system of reservoirs and canals; Angkor Wat remains a living place of worship.",
     "sections": [
       {
-        "heading": "What to look for",
-        "text": "Towers shaped like lotus buds, kilometres of bas-relief, faces at the Bayon, trees growing through Ta Prohm."
+        "heading": "Two stories in stone",
+        "text": "In the east gallery of Angkor Wat, follow the long body of the serpent Vasuki. Gods and demons pull at opposite ends, turning a mountain to churn the Sea of Milk in search of the nectar of immortality. The sculptors let you follow the action along the wall.\n\nAt the Bayon temple in Angkor Thom, look for a different kind of scene. People tend market stalls, lay out a road and prepare fish on skewers. What detail would you choose to record an ordinary day in your own town?"
       },
       {
         "heading": "How to visit",
@@ -228,6 +228,14 @@
     ],
     "sources": [
       {
+        "label": "The galleries of Angkor Wat · APSARA National Authority",
+        "url": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/"
+      },
+      {
+        "label": "Daily life at the Bayon · APSARA National Authority",
+        "url": "https://apsaraauthority.gov.kh/2021/08/05/bayon/"
+      },
+      {
         "label": "Wikipedia: Angkor",
         "url": "https://en.wikipedia.org/wiki/Angkor"
       },
@@ -235,6 +243,12 @@
         "label": "UNESCO World Heritage: Angkor",
         "url": "https://whc.unesco.org/en/list/668"
       }
+    ],
+    "related": [
+      "meenakshi-temple",
+      "persepolis",
+      "machu-picchu",
+      "slow-looking"
     ]
   },
   {
@@ -618,6 +632,135 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chettinad"
+      }
+    ]
+  },
+  {
+    "id": "geghard",
+    "type": "arch",
+    "title": "Geghard Monastery",
+    "local": "Գեղարդ",
+    "culture": "armenia",
+    "related": [
+      "khachkar",
+      "petra"
+    ],
+    "period": "medieval",
+    "story": "From the courtyard, the church has a familiar roofline. Further in, a chamber with pillars and vaults has been cut from the living rock. Much of the complex took shape in the thirteenth century, when the community also maintained a library and a scriptorium.",
+    "sections": [
+      {
+        "heading": "Look for the join",
+        "text": "Study where the masonry meets the cliff. A builder laid one wall stone by stone. To make another, a team had to remove everything that would become the room."
+      }
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Armenia"
+    ],
+    "lat": 40.14,
+    "lng": 44.82,
+    "summary": "At the head of Armenia’s Azat Valley, a monastery goes straight into the mountain.",
+    "image": "images/geghard-1.jpg",
+    "imageAlt": "Conical stone roofs sheltering against the cliffs at Geghard",
+    "imageCredit": "Diego Delso, delso.photo",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Geghard,_Armenia,_2016-10-02,_DD_63.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Geghard and the Upper Azat Valley",
+        "url": "https://whc.unesco.org/en/list/960"
+      },
+      {
+        "label": "Wikipedia · Geghard",
+        "url": "https://en.wikipedia.org/wiki/Geghard"
+      }
+    ]
+  },
+  {
+    "id": "hanok",
+    "type": "arch",
+    "title": "Hanok",
+    "local": "한옥",
+    "culture": "korea",
+    "related": [
+      "chettinad-mansions"
+    ],
+    "story": "In an ondol room, heat traditionally travelled beneath the floor from a fire. A maru is a raised wooden space where air circulates. Family life can move between the warmth of one and the shade of the other as the seasons change.",
+    "sections": [
+      {
+        "heading": "At the threshold",
+        "text": "Find the line where the boards end and the enclosed rooms begin. If you visit a residential neighbourhood, keep to public paths. Many of the houses are still homes."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "South Korea"
+    ],
+    "lat": 37.58,
+    "lng": 126.98,
+    "summary": "A Korean house can offer two answers to the weather within a few steps of each other.",
+    "image": "images/hanok-1.jpg",
+    "imageAlt": "A tiled hanok with a raised wooden veranda opening onto a sunny yard",
+    "imageCredit": "최광모",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:20151003%EC%B5%9C%EA%B4%91%EB%AA%A8RX10DSC03016.JPG",
+    "sources": [
+      {
+        "label": "Korea Tourism Organization · Hanok design",
+        "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=391454"
+      },
+      {
+        "label": "Wikipedia · Hanok",
+        "url": "https://en.wikipedia.org/wiki/Hanok"
+      }
+    ]
+  },
+  {
+    "id": "borobudur",
+    "type": "arch",
+    "title": "Borobudur",
+    "culture": "indonesia",
+    "related": [
+      "angkor",
+      "wayang"
+    ],
+    "period": "medieval",
+    "story": "Built in the eighth and ninth centuries, Borobudur arranges passages of carved relief around a hill. Above those dense narratives sit rows of perforated stupas. Inside many of them a Buddha figure is just visible through the openings.",
+    "sections": [
+      {
+        "heading": "A change of pace",
+        "text": "Look at a single scene from the lower galleries, then a photograph of the upper terraces. Notice the change from many small gestures and faces to the repetition of a single shape."
+      }
+    ],
+    "regions": [
+      "East & Southeast Asia"
+    ],
+    "places": [
+      "Indonesia"
+    ],
+    "lat": -7.6079,
+    "lng": 110.2038,
+    "summary": "In Central Java a Buddhist monument rises from square galleries into open circular terraces.",
+    "image": "images/borobudur-1.jpg",
+    "imageAlt": "Stepped galleries rising to the central stupa at Borobudur, seen from the northwest",
+    "imageCredit": "Gunawan Kartapranata",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Borobudur Temple Compounds",
+        "url": "https://whc.unesco.org/en/list/592/"
+      },
+      {
+        "label": "Wikipedia · Borobudur",
+        "url": "https://en.wikipedia.org/wiki/Borobudur"
       }
     ]
   }

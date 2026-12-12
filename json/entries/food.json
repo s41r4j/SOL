@@ -183,7 +183,8 @@
         "label": "UNESCO Intangible Cultural Heritage lists",
         "url": "https://ich.unesco.org/en/lists"
       }
-    ]
+    ],
+    "culture": "korea"
   },
   {
     "id": "coffee-ceremony",
@@ -851,6 +852,95 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hyderabadi_biryani"
+      }
+    ]
+  },
+  {
+    "id": "lavash",
+    "type": "food",
+    "title": "Lavash from the tonir",
+    "local": "Լավաշ",
+    "culture": "armenia",
+    "tags": [
+      "food"
+    ],
+    "related": [
+      "flatbread"
+    ],
+    "story": "The bakers roll a ball of wheat dough out thinly and stretch it over an oval cushion. A quick movement transfers the dough to the hot inner wall of a clay oven called a tonir. Within a minute the bread can be lifted free.",
+    "sections": [
+      {
+        "heading": "At the table",
+        "text": "Try tearing a piece while it is warm and folding it around fresh herbs and cheese. Compare the soft middle with a blister at the edge."
+      }
+    ],
+    "regions": [
+      "West & Central Asia"
+    ],
+    "places": [
+      "Armenia"
+    ],
+    "lat": 39.68,
+    "lng": 45.23,
+    "summary": "A sheet of Armenian flatbread bakes in the time it takes to stretch the next one.",
+    "image": "images/lavash-1.jpg",
+    "imageAlt": "Bakers at Noravank stretching lavash beside a stack of baked sheets",
+    "imageCredit": "Ji-Elle",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Fabrication_du_lavash_%C3%A0_Noravank_(1).jpg",
+    "sources": [
+      {
+        "label": "UNESCO · Lavash in Armenia",
+        "url": "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985"
+      },
+      {
+        "label": "Wikipedia · Lavash",
+        "url": "https://en.wikipedia.org/wiki/Lavash"
+      }
+    ]
+  },
+  {
+    "id": "acaraje",
+    "type": "food",
+    "title": "Acarajé",
+    "culture": "brazil",
+    "tags": [
+      "food"
+    ],
+    "related": [
+      "capoeira"
+    ],
+    "story": "The batter begins with beans and onion. Red palm oil, dendê, gives the crust its colour. The baianas’ trade connects a street food to a history of women’s work and to the sacred food traditions of Candomblé.",
+    "sections": [
+      {
+        "heading": "At a stall",
+        "text": "Ask the vendor about the accompaniments. You might see shrimp, pepper sauce, a creamy vatapá or okra-rich caruru. Notice the difference between the crisp outside and the airy crumb."
+      }
+    ],
+    "regions": [
+      "The Americas"
+    ],
+    "places": [
+      "Brazil"
+    ],
+    "lat": -12.99,
+    "lng": -38.48,
+    "summary": "In Salvador, a baiana splits open a crisp fritter of black-eyed peas and adds the fillings at her stall.",
+    "image": "images/acaraje-1.jpg",
+    "imageAlt": "A baiana in white and turquoise beside the bowls and trays of her Salvador stall",
+    "imageCredit": "Rodrigues Pozzebom",
+    "imageLicense": "CC BY 3.0 br",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+    "imageLink": "https://commons.wikimedia.org/wiki/File:Baiana-acaraj%C3%A9-Salvador.jpg",
+    "sources": [
+      {
+        "label": "Brazilian Ministry of Culture · Baianas de acarajé (Portuguese)",
+        "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/oficio-das-baianas-de-acaraje-mantem-vivos-saberes-de-matriz-africana-transmitidos-entre-geracoes"
+      },
+      {
+        "label": "Wikipedia · Acarajé",
+        "url": "https://en.wikipedia.org/wiki/Acaraj%C3%A9"
       }
     ]
   }
