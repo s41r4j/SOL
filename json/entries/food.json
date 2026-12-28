@@ -18,8 +18,8 @@
     "period": "early-modern",
     "summary": "Traditional Japanese dietary culture, recognised by UNESCO in 2013, especially as practised at New Year.",
     "image": "images/washoku-1.jpg",
-    "imageAlt": "Washoku",
-    "imageCredit": "No machine-readable author provided. Sixgimic assumed (based on copyright claims).",
+    "imageAlt": "Lacquered New Year boxes filled with lobster, rolled omelette and small colourful dishes",
+    "imageCredit": "Sixgimic, Wikimedia Commons",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Oseti.jpg",
@@ -39,6 +39,10 @@
       {
         "label": "Recognition",
         "value": "UNESCO, 2013"
+      },
+      {
+        "label": "See also",
+        "value": "Sake brewing with koji mould, UNESCO, 2024"
       }
     ],
     "story": "Respect for nature and season: dishes are chosen for shun, the moment each ingredient is at its best. Umami was identified in dashi by the chemist Kikunae Ikeda in 1908.",
@@ -60,6 +64,14 @@
       {
         "label": "Wikipedia: Umami",
         "url": "https://en.wikipedia.org/wiki/Umami"
+      },
+      {
+        "label": "UNESCO · Washoku",
+        "url": "https://ich.unesco.org/en/RL/washoku-traditional-dietary-cultures-of-the-japanese-notably-for-the-celebration-of-new-year-00869"
+      },
+      {
+        "label": "UNESCO · Sake-making with koji mold",
+        "url": "https://ich.unesco.org/en/RL/traditional-knowledge-and-skills-of-sake-making-with-koji-mold-in-japan-01977"
       }
     ]
   },
@@ -97,7 +109,7 @@
         "value": "UNESCO, 2013"
       }
     ],
-    "story": "UNESCO listed the method in 2013.\n\nEvidence of winemaking from about 6000 BCE makes Georgia one of the oldest wine cultures known.",
+    "story": "Evidence of winemaking from about 6000 BCE makes Georgia one of the oldest wine cultures known.",
     "sections": [
       {
         "heading": "On the table",
@@ -114,12 +126,12 @@
         "url": "https://en.wikipedia.org/wiki/Qvevri"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Ancient Georgian Qvevri wine-making method",
+        "url": "https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870"
       }
     ],
     "image": "images/qvevri-1.jpg",
-    "imageAlt": "Qvevri winemaking",
+    "imageAlt": "Two large clay qvevri lying on grass in front of a wooden house",
     "imageCredit": "Levan Totosashvili",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
@@ -144,7 +156,7 @@
     "period": "early-modern",
     "summary": "In late autumn, families and neighbours gather to make large batches of kimchi to last the winter.",
     "image": "images/kimjang-1.jpg",
-    "imageAlt": "Kimjang, making kimchi together",
+    "imageAlt": "Bowls of salted cabbage, chilli and seasonings laid out for making kimchi",
     "imageCredit": "by Caroline Knox at flickr",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -163,7 +175,7 @@
         "value": "UNESCO, 2013 (South Korea) and 2015 (North Korea)"
       }
     ],
-    "story": "Recognised by UNESCO for both Koreas.\n\nIt is as much about sharing as preserving; households exchange kimchi and recipes pass from mother-in-law to daughter-in-law.",
+    "story": "It is as much about sharing as preserving; households exchange kimchi and recipes pass from mother-in-law to daughter-in-law.",
     "sections": [
       {
         "heading": "On the table",
@@ -180,8 +192,12 @@
         "url": "https://en.wikipedia.org/wiki/Kimjang"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Kimjang in the Republic of Korea",
+        "url": "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881"
+      },
+      {
+        "label": "UNESCO · Kimchi-making in the DPRK",
+        "url": "https://ich.unesco.org/en/RL/tradition-of-kimchi-making-in-the-democratic-people-s-republic-of-korea-01063"
       }
     ],
     "culture": "korea"
@@ -205,7 +221,7 @@
     "period": "early-modern",
     "summary": "Green coffee beans are roasted in a pan, ground by hand and brewed in a clay pot called a jebena, with frankincense burning nearby.",
     "image": "images/coffee-ceremony-1.jpg",
-    "imageAlt": "Ethiopian coffee ceremony",
+    "imageAlt": "A woman in a white dress sets out small cups for an Ethiopian coffee ceremony",
     "imageCredit": "sameffron",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
@@ -247,6 +263,10 @@
       {
         "label": "Wikipedia: History of coffee",
         "url": "https://en.wikipedia.org/wiki/History_of_coffee"
+      },
+      {
+        "label": "Wikipedia: Kaldi",
+        "url": "https://en.wikipedia.org/wiki/Kaldi"
       }
     ]
   },
@@ -269,7 +289,7 @@
     "period": "ancient",
     "summary": "Recognised by UNESCO in 2010 through the cooks of Michoacán, it rests on maize, beans and chilli grown together in the milpa.",
     "image": "images/mexican-cuisine-1.jpg",
-    "imageAlt": "Traditional Mexican cuisine",
+    "imageAlt": "A collage of Mexican dishes, including chiles en nogada, tamales, pozole and pan dulce",
     "imageCredit": "El Mono Español",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -309,8 +329,8 @@
         "url": "https://en.wikipedia.org/wiki/Nixtamalization"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Traditional Mexican cuisine",
+        "url": "https://ich.unesco.org/en/RL/traditional-mexican-cuisine-ancestral-ongoing-community-culture-the-michoacan-paradigm-00400"
       }
     ]
   },
@@ -337,7 +357,7 @@
     "period": "ancient",
     "summary": "Thin bread slapped onto the hot walls of a clay oven (tonir or tandoor), often baked by groups of women together.",
     "image": "images/flatbread-1.jpg",
-    "imageAlt": "Lavash and the culture of flatbread",
+    "imageAlt": "A tall stack of thin browned flatbreads at a market",
     "imageCredit": "Wiquijote",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Pan_armenio_en_el_mercado_de_Yerevan.JPG",
@@ -372,8 +392,12 @@
         "url": "https://en.wikipedia.org/wiki/Lavash"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Flatbread making and sharing culture",
+        "url": "https://ich.unesco.org/en/RL/flatbread-making-and-sharing-culture-lavash-katyrma-jupka-yufka-01181"
+      },
+      {
+        "label": "UNESCO · Lavash in Armenia",
+        "url": "https://ich.unesco.org/en/RL/lavash-the-preparation-meaning-and-appearance-of-traditional-bread-as-an-expression-of-culture-in-armenia-00985"
       }
     ]
   },
@@ -397,7 +421,7 @@
     "period": "modern",
     "summary": "Coffee and chicory dripped through a brass filter, frothed by pouring between tumbler and davara.",
     "image": "images/filter-coffee-1.jpg",
-    "imageAlt": "Filter coffee",
+    "imageAlt": "Frothy filter coffee in a steel tumbler standing in its davara",
     "imageCredit": "Vallari.a",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -452,7 +476,7 @@
     "period": "early-modern",
     "summary": "Thick-petalled, strongly scented jasmine, strung by hand into garlands for hair and temples.",
     "image": "images/madurai-malli-1.jpg",
-    "imageAlt": "Madurai jasmine",
+    "imageAlt": "A heap of white jasmine buds on dark cloth",
     "imageCredit": "எஸ்ஸார்",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -531,12 +555,12 @@
     "story": "Jigarthanda is Madurai's signature cold drink, sold at street stalls and small shops across the city. Its name comes from Hindi and Urdu and means 'cool heart'.\n\nIt combines reduced milk, soaked almond gum, nannari (sarsaparilla) syrup and sugar, topped with a scoop of ice cream. It is a welcome refuge from Madurai's heat.",
     "sources": [
       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Jigarthanda_(beverage)"
+        "label": "Wikipedia: Jigarthanda",
+        "url": "https://en.wikipedia.org/wiki/Jigarthanda_(drink)"
       }
     ],
     "image": "images/jigarthanda-1.jpg",
-    "imageAlt": "Jigarthanda",
+    "imageAlt": "Two paper cups of jigarthanda topped with ice cream",
     "imageCredit": "Srini297",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -561,7 +585,7 @@
     "period": "early-modern",
     "summary": "Fiery, freshly ground masalas with kalpasi (stone flower), star anise and sun-dried vegetables.",
     "image": "images/chettinad-cuisine-1.jpg",
-    "imageAlt": "Chettinad cuisine",
+    "imageAlt": "A serving dish of chicken Chettinad with a handwritten label",
     "imageCredit": "Maccess Corporation",
     "imageLicense": "CC BY-SA 2.5",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
@@ -615,7 +639,7 @@
     "period": "modern",
     "summary": "Fragrant, brisk tea from high gardens where bushes are plucked almost all year.",
     "image": "images/nilgiri-tea-1.jpg",
-    "imageAlt": "Nilgiri tea",
+    "imageAlt": "Loose dark Nilgiri tea leaves on a white surface",
     "imageCredit": "Badagnani",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -669,7 +693,7 @@
     "period": "medieval",
     "summary": "Twenty or more vegetarian dishes served in order on a banana leaf, eaten by hand.",
     "image": "images/sadya-1.jpg",
-    "imageAlt": "Sadya",
+    "imageAlt": "A sadya on a banana leaf: red rice, pappadam and many small vegetable dishes",
     "imageCredit": "Augustus Binu",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -677,7 +701,7 @@
     "facts": [
       {
         "label": "Where",
-        "value": "Thrissur and across Kerala, Kerala"
+        "value": "Thrissur and all of Kerala"
       },
       {
         "label": "Began",
@@ -718,7 +742,7 @@
     "period": "early-modern",
     "summary": "Coffee bushes under silver oak and forest trees, often with pepper vines climbing alongside.",
     "image": "images/coffee-chikmagalur-1.jpg",
-    "imageAlt": "Shade-grown coffee",
+    "imageAlt": "Forested hills of the Western Ghats near Chikkamagaluru under a cloudy sky",
     "imageCredit": "Michael Allen Smith, INeedCoffee",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
@@ -739,10 +763,6 @@
       {
         "label": "First known",
         "value": "By tradition, the Sufi saint Baba Budan"
-      },
-      {
-        "label": "Where",
-        "value": "Baba Budan Giri, Chikkamagaluru"
       }
     ],
     "story": "By tradition, the Sufi saint Baba Budan carried seven coffee beans from Yemen around 1670 and planted them in the hills of Chikkamagaluru, which now bear his name. Coffee spread from here across the Western Ghats of South India.\n\nMuch Indian coffee is grown under shade: silver oak, jackfruit and native forest trees cover the bushes, and pepper vines climb the trunks. The estates harvest from November to February, and the forest canopy shelters birds and wildlife.",
@@ -775,7 +795,7 @@
     "period": "modern",
     "summary": "Delicate, muscatel tea from steep gardens in the Himalayan foothills.",
     "image": "images/darjeeling-tea-1.jpg",
-    "imageAlt": "Darjeeling tea",
+    "imageAlt": "A cup of Darjeeling tea ringed by dishes of different leaves on a lace cloth",
     "imageCredit": "Vyacheslav Argenberg",
     "imageLicense": "CC BY 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
@@ -824,7 +844,7 @@
     "period": "early-modern",
     "summary": "Rice and meat layered and slow-cooked in a pot sealed with dough.",
     "image": "images/hyderabadi-biryani-1.jpg",
-    "imageAlt": "Hyderabadi biryani",
+    "imageAlt": "A plate of biryani, with chicken under yellow and white rice",
     "imageCredit": "Garrett Ziegler from New York, United States",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -866,6 +886,24 @@
     ],
     "related": [
       "flatbread"
+    ],
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Homes and village bakeries across Armenia"
+      },
+      {
+        "label": "Made by",
+        "value": "Usually small groups of women working together"
+      },
+      {
+        "label": "Keeps",
+        "value": "Dried sheets last for months and soften with a sprinkle of water"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2014"
+      }
     ],
     "story": "The bakers roll a ball of wheat dough out thinly and stretch it over an oval cushion. A quick movement transfers the dough to the hot inner wall of a clay oven called a tonir. Within a minute the bread can be lifted free.",
     "sections": [
@@ -910,6 +948,24 @@
     ],
     "related": [
       "capoeira"
+    ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "With akara, a Yoruba bean fritter carried to Brazil by enslaved West Africans"
+      },
+      {
+        "label": "Origin",
+        "value": "Bahia, from Yorubaland"
+      },
+      {
+        "label": "Made by",
+        "value": "Baianas de acarajé"
+      },
+      {
+        "label": "Recognition",
+        "value": "Brazilian national heritage, 2004"
+      }
     ],
     "story": "The batter begins with beans and onion. Red palm oil, dendê, gives the crust its colour. The baianas’ trade connects a street food to a history of women’s work and to the sacred food traditions of Candomblé.",
     "sections": [

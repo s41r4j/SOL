@@ -34,9 +34,13 @@
       {
         "label": "Protected",
         "value": "Biosphere reserve and World Heritage, 2008"
+      },
+      {
+        "label": "Last count",
+        "value": "2.93 hectares of forest in winter 2025 to 2026, up 64 percent in a year"
       }
     ],
-    "story": "No butterfly makes the round trip: it takes several generations to return north. They arrive around Día de Muertos, and some communities see them as returning souls.",
+    "story": "No butterfly makes the round trip: it takes several generations to return north. They arrive around Día de Muertos, and some communities see them as returning souls.\n\nScientists measure the colonies by the area of forest they cover, because the butterflies are too many to count. The last two winters brought increases. The total is still less than half of the 6 hectares thought necessary for a secure future.",
     "sections": [
       {
         "heading": "What you will see",
@@ -55,8 +59,16 @@
       {
         "label": "Wikipedia: Monarch butterfly migration",
         "url": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration"
+      },
+      {
+        "label": "Journey North · Overwintering count, 2026",
+        "url": "https://journeynorth.org/news/eastern-monarch-population-announced-showing-second-consecutive-increase"
       }
-    ]
+    ],
+    "folklore": {
+      "told": "The winter home of the monarchs is often said to have been discovered in 1975.",
+      "record": "People living near the colonies had always known about them. What was new in 1975 was that scientists tracing the migration from the north were led there."
+    }
   },
   {
     "id": "fireflies",
@@ -132,7 +144,7 @@
     "when": "Mirror: roughly January to March",
     "summary": "The world's largest salt flat, about 10,500 square kilometres, high on the Bolivian Altiplano.",
     "image": "images/uyuni-1.jpg",
-    "imageAlt": "Salar de Uyuni",
+    "imageAlt": "White salt polygons stretching to blue mountains across the Salar de Uyuni",
     "imageCredit": "Anouchka Unel",
     "imageLicense": "FAL",
     "imageLicenseUrl": "http://artlibre.org/licence/lal/en",
@@ -144,7 +156,7 @@
       },
       {
         "label": "Size",
-        "value": "About 10,500 km²"
+        "value": "About 10,582 km², at 3,656 m above sea level"
       },
       {
         "label": "Where",
@@ -214,7 +226,7 @@
       }
     ],
     "image": "images/dawn-chorus-1.jpg",
-    "imageAlt": "The dawn chorus",
+    "imageAlt": "A European robin on a bare branch",
     "imageCredit": "Francis C. Franklin",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -237,8 +249,8 @@
     "when": "Late March to early April (central Japan)",
     "summary": "Gathering under flowering trees to eat, drink and look.",
     "image": "images/hanami-1.jpg",
-    "imageAlt": "Hanami, cherry-blossom viewing",
-    "imageCredit": "Unknown",
+    "imageAlt": "Families picnic under cherry trees in full bloom below Himeji Castle",
+    "imageCredit": "Miya.m",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Castle_Himeji_sakura02.jpg",
@@ -289,6 +301,24 @@
       "uyuni"
     ],
     "period": "timeless",
+    "facts": [
+      {
+        "label": "Formed",
+        "value": "50 to 60 million years ago"
+      },
+      {
+        "label": "Size",
+        "value": "About 40,000 interlocking columns"
+      },
+      {
+        "label": "Where",
+        "value": "County Antrim, Northern Ireland"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1986"
+      }
+    ],
     "story": "Thick lava cooled and contracted here tens of millions of years ago. Cracks spread through the rock, dividing it into columns. Waves have exposed a cross-section of that pattern along the shore of Northern Ireland.",
     "sections": [
       {
@@ -315,8 +345,16 @@
       {
         "label": "UNESCO · Giant’s Causeway and Causeway Coast",
         "url": "https://whc.unesco.org/en/list/369/"
+      },
+      {
+        "label": "Wikipedia: Giant’s Causeway",
+        "url": "https://en.wikipedia.org/wiki/Giant%27s_Causeway"
       }
-    ]
+    ],
+    "folklore": {
+      "told": "The giant Finn McCool built the causeway to fight a Scottish rival, Benandonner. In one telling, Finn’s wife dresses him as a baby. Benandonner sees the size of the child, imagines the father and runs home, tearing up the path behind him.",
+      "record": "The columns are basalt. They formed as thick lava cooled, shrank and cracked. Similar columns do stand across the water, at Fingal’s Cave on the Scottish island of Staffa."
+    }
   },
   {
     "id": "murmuration",
@@ -330,6 +368,20 @@
       "migration"
     ],
     "period": "timeless",
+    "facts": [
+      {
+        "label": "Bird",
+        "value": "The common starling"
+      },
+      {
+        "label": "Best time",
+        "value": "Winter dusks"
+      },
+      {
+        "label": "Under pressure",
+        "value": "UK numbers fell by more than 80 percent between 1966 and 2004"
+      }
+    ],
     "story": "Small groups of starlings arrive from different directions before dusk. As they join, the flock can spread into a thin sheet, bunch up and turn almost black. The display ends when the birds settle to roost together.",
     "sections": [
       {
@@ -355,6 +407,10 @@
       {
         "label": "RSPB · Starling murmurations",
         "url": "https://www.rspb.org.uk/whats-happening/news/starlings-murmurations"
+      },
+      {
+        "label": "Wikipedia: Common starling",
+        "url": "https://en.wikipedia.org/wiki/Common_starling"
       }
     ],
     "audio": {
@@ -367,6 +423,7 @@
       "listenFor": "Separate one bird’s chatter from the overlapping calls of the group.",
       "transcoded": true
     },
-    "imageFocus": 4
+    "imageFocus": 4,
+    "when": "Winter, just before dusk"
   }
 ]

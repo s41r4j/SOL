@@ -22,7 +22,7 @@
     ],
     "summary": "An island country where attention to season, craft and ritual runs through ordinary life, from the way a meal is arranged to the way a broken bowl is mended.",
     "image": "images/japan-1.jpg",
-    "imageAlt": "Japan",
+    "imageAlt": "The wooden hall and stage of Kiyomizu-dera in Kyoto above green trees",
     "imageCredit": "Jordy Meow",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -181,7 +181,7 @@
       }
     ],
     "image": "images/sami-1.jpg",
-    "imageAlt": "Sámi people",
+    "imageAlt": "An old photograph of four Sámi people sitting on grass at Lyngen, with mountains behind",
     "imageCredit": "T. Høegh",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -212,7 +212,7 @@
     "summary": "A region on the plains between the Ganges and the Himalayan foothills, divided today by the India–Nepal border, famous for women's wall painting and the poetry of Vidyapati.",
     "image": "images/mithila-1.jpg",
     "imageAlt": "Janaki Mandir in Janakpur, Nepal",
-    "imageCredit": "Abhishek Dutta (http://abhishekdutta.org), fix chromatic aberration by uploader",
+    "imageCredit": "Abhishek Dutta, colour fringing corrected by the uploader",
     "imageLicense": "CC BY 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Janki_Mandir_alt_version.jpg",
@@ -343,7 +343,7 @@
       }
     ],
     "image": "images/warli-1.jpg",
-    "imageAlt": "Warli people",
+    "imageAlt": "An auto-rickshaw passing a roadside wall painted with colourful figures in Warli style",
     "imageCredit": "Prof tpms",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -413,7 +413,7 @@
       },
       {
         "heading": "Festivals",
-        "text": "Nowruz at the spring equinox; Yalda on the longest night of the year, when families stay up eating pomegranates and reading Hafez."
+        "text": "Nowruz at the spring equinox; Yalda on the longest night of the year, when families stay up eating pomegranates and reading Hafez. Tirgān, a summer festival of water and rain, was listed by UNESCO in 2026 together with Armenia’s Vardavar."
       },
       {
         "heading": "Ways of seeing",
@@ -436,10 +436,14 @@
       {
         "label": "Wikipedia: Yalda Night",
         "url": "https://en.wikipedia.org/wiki/Yalda_Night"
+      },
+      {
+        "label": "UNESCO · Tirgān and Vardavar, 2026",
+        "url": "https://ich.unesco.org/en/RL/the-tradition-of-honoring-water-and-rain-tirgn-vardavar-02333"
       }
     ],
     "image": "images/persian-1.jpg",
-    "imageAlt": "Persian culture",
+    "imageAlt": "Naqsh-e Jahan Square in Isfahan under a wide sky, with people sitting on the grass",
     "imageCredit": "احمد جمالی مقدم",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -520,7 +524,7 @@
     "sources": [
       {
         "label": "Taquile and its textile art · UNESCO",
-        "url": "https://ich.unesco.org/en/RL/textile-art-of-taquile-00166"
+        "url": "https://ich.unesco.org/en/RL/taquile-and-its-textile-art-00166"
       },
       {
         "label": "Wikipedia: Quechua people",
@@ -635,6 +639,14 @@
       {
         "label": "UNESCO World Heritage: Osun-Osogbo Sacred Grove",
         "url": "https://whc.unesco.org/en/list/1118"
+      },
+      {
+        "label": "UNESCO · Ifa divination system",
+        "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+      },
+      {
+        "label": "UNESCO · Oral heritage of Gelede",
+        "url": "https://ich.unesco.org/en/RL/oral-heritage-of-gelede-00002"
       }
     ]
   },
@@ -724,7 +736,7 @@
       }
     ],
     "image": "images/mexico-1.jpg",
-    "imageAlt": "Mexico",
+    "imageAlt": "The Pyramid of the Sun at Teotihuacan with visitors at its base",
     "imageCredit": "Malkowo",
     "imageLicense": "CC BY 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
@@ -992,10 +1004,14 @@
       {
         "label": "Wikipedia: Svaneti",
         "url": "https://en.wikipedia.org/wiki/Svaneti"
+      },
+      {
+        "label": "UNESCO · Three writing systems of the Georgian alphabet",
+        "url": "https://ich.unesco.org/en/RL/living-culture-of-three-writing-systems-of-the-georgian-alphabet-01205"
       }
     ],
     "image": "images/georgia-1.jpg",
-    "imageAlt": "Georgia",
+    "imageAlt": "Stone towers and houses in a Svaneti village on a green mountainside",
     "imageCredit": "Florian Pinel",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -1090,10 +1106,14 @@
       {
         "label": "Wikipedia: Yennayer",
         "url": "https://en.wikipedia.org/wiki/Yennayer"
+      },
+      {
+        "label": "UNESCO · Couscous",
+        "url": "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602"
       }
     ],
     "image": "images/amazigh-1.jpg",
-    "imageAlt": "Amazigh peoples",
+    "imageAlt": "A square earthen building at the top of a stony hill, reached by a flight of steps",
     "imageCredit": "jjmusgrove from Glen Allen, VA, United States",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -1223,11 +1243,15 @@
       },
       {
         "heading": "Food",
-        "text": "At a tonir oven, the person stretching the dough works in time with the person baking it. Warm lavash wraps easily around herbs and cheese."
+        "text": "At a tonir oven, the person stretching the dough works in time with the person baking it. Warm lavash wraps easily around herbs and cheese. In the south, the winemaking of the Areni community joined UNESCO’s list in 2026."
       },
       {
         "heading": "Architecture & place",
         "text": "In the upper Azat Valley, rooms at Geghard extend into the cliff. The monastery once housed a school and a place for copying manuscripts."
+      },
+      {
+        "heading": "Festivals",
+        "text": "At Vardavar, in summer, strangers empty buckets of water over one another and nobody stays dry for long. UNESCO listed it in 2026 together with Tirgān, an Iranian festival that also honours water and rain."
       }
     ],
     "period": "ancient",
@@ -1261,11 +1285,19 @@
       },
       {
         "label": "UNESCO · Armenian cross-stones",
-        "url": "https://ich.unesco.org/en/lists?RL=00434"
+        "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434"
       },
       {
         "label": "UNESCO · Geghard and the Upper Azat Valley",
         "url": "https://whc.unesco.org/en/list/960"
+      },
+      {
+        "label": "UNESCO · Tirgān and Vardavar, 2026",
+        "url": "https://ich.unesco.org/en/RL/the-tradition-of-honoring-water-and-rain-tirgn-vardavar-02333"
+      },
+      {
+        "label": "UNESCO · Winemaking in the Areni community, 2026",
+        "url": "https://ich.unesco.org/en/RL/tradition-of-winemaking-in-the-areni-community-02405"
       }
     ]
   },
@@ -1286,8 +1318,16 @@
         "text": "In 1446 a manuscript issued under King Sejong introduced the Korean alphabet now widely known as Hangul. Its letters combine into syllable blocks. In the title 아리랑, three blocks give you the three sounds of Arirang."
       },
       {
+        "heading": "Art & craft",
+        "text": "Minhwa painters gave tigers a grin and magpies the upper hand. Many worked on hanji, a strong paper made by hand from the bark of the paper mulberry. The knowledge of making it joined UNESCO’s list in 2026."
+      },
+      {
         "heading": "Music & dance",
         "text": "Arirang travels through short verses that anyone can change. Pansori takes the other direction, asking one voice to hold an audience through a long story. Both leave room for a listener to answer."
+      },
+      {
+        "heading": "Food",
+        "text": "During kimjang, households prepare and share kimchi for winter. The work brings neighbours and generations together, with local tastes finding their way into the seasoning."
       },
       {
         "heading": "Architecture & place",
@@ -1300,10 +1340,6 @@
       {
         "heading": "Scope",
         "text": "These chapters follow particular traditions, with several examples from South Korea. They offer starting points for exploring a wider peninsula and its diaspora."
-      },
-      {
-        "heading": "Food",
-        "text": "During kimjang, households prepare and share kimchi for winter. The work brings neighbours and generations together, with local tastes finding their way into the seasoning."
       }
     ],
     "period": "ancient",
@@ -1347,6 +1383,10 @@
       {
         "label": "UNESCO · Kimjang",
         "url": "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881"
+      },
+      {
+        "label": "UNESCO · Hanji paper-making, 2026",
+        "url": "https://ich.unesco.org/en/RL/traditional-knowledge-and-skills-associated-with-the-production-of-hanji-and-related-cultural-practices-in-the-republic-of-korea-02264"
       }
     ]
   },
@@ -1363,12 +1403,16 @@
     ],
     "sections": [
       {
+        "heading": "Art & craft",
+        "text": "A batik maker draws or stamps in wax to keep dye away from selected areas of cloth. A wayang kulit maker cuts openings in hide to let light through a figure. In both, the pattern depends on what is left untouched."
+      },
+      {
         "heading": "Music & dance",
         "text": "A Javanese gamelan brings layers of struck metal into a cycle marked by gongs. In a West Javanese angklung ensemble, the pitches of a melody might instead be distributed among dozens of hands."
       },
       {
-        "heading": "Art & craft",
-        "text": "A batik maker draws or stamps in wax to keep dye away from selected areas of cloth. A wayang kulit maker cuts openings in hide to let light through a figure. In both, the pattern depends on what is left untouched."
+        "heading": "Food",
+        "text": "Tempe begins with cooked soybeans and a mould that knits them into a firm cake within a day or two. It comes from Java and is now eaten across the country. UNESCO listed the culture of tempe in 2026."
       },
       {
         "heading": "Architecture & place",
@@ -1402,19 +1446,23 @@
       },
       {
         "label": "UNESCO · Indonesian batik",
-        "url": "https://ich.unesco.org/en/RL/batik-of-indonesia-a-living-tradition-00170"
+        "url": "https://ich.unesco.org/en/RL/indonesian-batik-00170"
       },
       {
         "label": "UNESCO · Indonesian angklung",
-        "url": "https://ich.unesco.org/en/RL/angklung-00393"
+        "url": "https://ich.unesco.org/en/RL/indonesian-angklung-00393"
       },
       {
         "label": "UNESCO · Wayang puppet theatre",
-        "url": "https://ich.unesco.org/en/RL/wayang-kulit-00063"
+        "url": "https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063"
       },
       {
         "label": "UNESCO · Borobudur Temple Compounds",
         "url": "https://whc.unesco.org/en/list/592/"
+      },
+      {
+        "label": "UNESCO · Culture of Tempe, 2026",
+        "url": "https://ich.unesco.org/en/RL/culture-of-tempe-01970"
       }
     ]
   },
@@ -1445,7 +1493,7 @@
       },
       {
         "heading": "Festivals",
-        "text": "In Recife, small coloured umbrellas fly above the fast steps of frevo dancers. Their street choreography follows the sharp turns of a brass band."
+        "text": "In Recife, small coloured umbrellas fly above the fast steps of frevo dancers. Their street choreography follows the sharp turns of a brass band. Pernambuco is also home to maracatu nação, where drums and song accompany a royal procession. UNESCO listed it in 2026."
       }
     ],
     "regions": [
@@ -1480,12 +1528,16 @@
         "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
       },
       {
-        "label": "Bahia heritage institute · Baianas de acarajé (Portuguese)",
-        "url": "https://www.ba.gov.br/ipac/oficio-das-baianas-do-acaraje"
+        "label": "Brazilian Ministry of Culture · Baianas de acarajé (Portuguese)",
+        "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/oficio-das-baianas-de-acaraje-mantem-vivos-saberes-de-matriz-africana-transmitidos-entre-geracoes"
       },
       {
         "label": "UNESCO · Frevo at Carnival",
         "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+      },
+      {
+        "label": "UNESCO · Maracatu Nação, 2026",
+        "url": "https://ich.unesco.org/en/RL/musicality-devotional-practices-and-artistic-ritual-performances-of-the-maracatu-nacao-in-pernambuco-brazil-02445"
       }
     ]
   }

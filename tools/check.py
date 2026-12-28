@@ -3,11 +3,14 @@
 Checks the whole site before you push: every file named in json/sol.json exists and is valid JSON,
 ids are unique, links between entries point somewhere, and every photograph and recording is in its folder.
 
-    python3 tools/check.py
+    python3 tools/check.py            the check itself
+    python3 tools/check.py -v         also lists small notes, such as a photograph without a description
+    python3 tools/check.py --links    also looks for source pages that no longer exist (needs the internet)
 
 Problems are listed with the file they are in. Nothing is changed.
 """
-import json, os, sys
+import json, os, sys, urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sol_json import ROOT, path, read, main_file, listed
 
@@ -63,6 +66,12 @@ for e in entries:
         elif not os.path.exists(path(img.replace("images/", "images/thumbs/", 1))):
             note(w, "no small copy in images/thumbs yet (run: python3 tools/upgrade_media.py --thumbs)")
     else: note(w, "has no photograph")
+    if img and e.get("imageAlt", e.get("title")) == e.get("title"): note(w, "imageAlt should say what the photograph shows")
+    if any(x in (e.get("imageCredit") or "") for x in ("{", "mw-parser", "machine-readable")): bad(w, "imageCredit holds leftover page code instead of a name")
+    if e.get("type") != "culture" and not e.get("facts"): note(w, "has no facts")
+    links = [s.get("url") for s in e.get("sources") or []]
+    if not links: note(w, "has no sources")
+    if len(set(links)) != len(links): bad(w, "lists the same source twice")
     a = e.get("audio")
     if a and a.get("src") and not os.path.exists(path(a["src"])):
         bad(w, f'recording {a["src"]} is missing from the music folder')
@@ -104,6 +113,28 @@ for i in (settings.get("lifetime") or {}).get("ahead") or []:
     if i not in ids: bad("settings lifetime", f'"{i}" is not an entry id')
 m = settings.get("music") or {}
 if m.get("src") and not os.path.exists(path(m["src"])): bad("settings music", f'{m["src"]} is missing')
+
+def gone(url):
+    """True when the server says the page does not exist, False when it opens, None when it refuses or does not answer.
+    Many museums refuse automated visits, which proves nothing either way."""
+    try:
+        req = urllib.request.Request(urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%"), headers={"User-Agent": "Mozilla/5.0 (link check)"})
+        urllib.request.urlopen(req, timeout=12).close()
+    except urllib.error.HTTPError as err: return True if err.code in (404, 410) else None
+    except Exception: return None
+    return False
+
+if "--links" in sys.argv:
+    cited = {}
+    for e in entries:
+        for s in e.get("sources") or []: cited.setdefault(s["url"], []).append(e["id"])
+    unsure = []
+    with ThreadPoolExecutor(12) as pool:
+        for url, dead in zip(cited, pool.map(gone, cited)):
+            if dead: bad(", ".join(cited[url]), f"source no longer exists: {url}")
+            if dead is None: unsure.append(url)
+    print(f"{len(cited)} source addresses checked, {len(unsure)} would not answer an automated visit (add -v to list them).")
+    for url in unsure: note("source not confirmed", url)
 
 print(f"{len(entries)} entries in {len(listed(main.get('entries')))} files, "
       f"{sum(1 for e in entries if e.get('image'))} with an image, {len(recorded)} with audio.")

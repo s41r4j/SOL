@@ -16,7 +16,7 @@
     "when": "1 and 2 November",
     "summary": "On 1 and 2 November, families welcome the souls of the dead home with altars (ofrendas) and vigils at the graves.",
     "image": "images/day-of-the-dead-1.jpg",
-    "imageAlt": "Día de Muertos",
+    "imageAlt": "A Día de Muertos altar with marigolds, painted skulls and paper skeletons",
     "imageCredit": "Paolaricaurte",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -35,7 +35,7 @@
         "value": "UNESCO, 2008"
       }
     ],
-    "story": "UNESCO recognised it in 2008.\n\nDeath is met with memory, food and colour rather than fear.",
+    "story": "Death is met with memory, food and colour rather than fear.",
     "sections": [
       {
         "heading": "What you will see",
@@ -56,8 +56,8 @@
         "url": "https://en.wikipedia.org/wiki/Day_of_the_Dead"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Indigenous festivity dedicated to the dead",
+        "url": "https://ich.unesco.org/en/RL/indigenous-festivity-dedicated-to-the-dead-00054"
       }
     ]
   },
@@ -87,10 +87,6 @@
       {
         "label": "Origin",
         "value": "North India, especially Braj"
-      },
-      {
-        "label": "When",
-        "value": "Phalguna full moon"
       }
     ],
     "story": "For a day, social distinctions loosen as everyone is coloured alike. The night before, Holika Dahan bonfires mark the triumph of good over evil.",
@@ -115,7 +111,7 @@
       }
     ],
     "image": "images/holi-1.jpg",
-    "imageAlt": "Holi",
+    "imageAlt": "Sacks of bright coloured powder for sale before Holi",
     "imageCredit": "Kamalakanta777",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -136,10 +132,10 @@
     "lat": 25.6,
     "lng": 85.14,
     "period": "ancient",
-    "when": "October or November",
+    "when": "October or November, six days after Diwali",
     "summary": "A four-day festival devoted to the sun god Surya and Chhathi Maiya, held six days after Diwali.",
     "image": "images/chhath-1.jpg",
-    "imageAlt": "Chhath",
+    "imageAlt": "Crowds in bright saris at the edge of the water during Chhath",
     "imageCredit": "Steffen Gauger",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -152,10 +148,6 @@
       {
         "label": "Origin",
         "value": "Bihar and the Nepal Terai"
-      },
-      {
-        "label": "When",
-        "value": "Six days after Diwali"
       }
     ],
     "story": "Devotees fast, many without water, and stand in rivers to make offerings to the setting and then the rising sun, surrounded by family and song.",
@@ -210,10 +202,10 @@
       },
       {
         "label": "Recognition",
-        "value": "UNESCO, 2009; UN International Day of Nowruz, 2010"
+        "value": "UNESCO, 2009, extended in 2016 and 2024; UN International Day of Nowruz, 2010"
       }
     ],
-    "story": "Recognised by UNESCO and celebrated by twelve countries on its list.\n\nRenewal: houses are cleaned, families visit, and the last Wednesday before is marked by jumping over fires.",
+    "story": "Nowruz is about renewal. Houses are cleaned, families visit, and in Iran the last Wednesday before is marked by jumping over fires.\n\nSeven countries first brought it to UNESCO in 2009. Since Mongolia joined in 2024 the listing has named thirteen.",
     "sections": [
       {
         "heading": "What you will see",
@@ -234,12 +226,12 @@
         "url": "https://en.wikipedia.org/wiki/Nowruz"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Nowruz, 2024 listing",
+        "url": "https://ich.unesco.org/en/RL/nawrouz-novruz-nowrouz-nowrouz-nawrouz-nauryz-nooruz-nowruz-navruz-nevruz-nowruz-navruz-02097"
       }
     ],
     "image": "images/nowruz-1.jpg",
-    "imageAlt": "Nowruz",
+    "imageAlt": "A Nowruz table with painted eggs, sprouted wheat, apples, spices and a goldfish bowl",
     "imageCredit": "Babak Habibi",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:HaftSin-Iran.jpg"
@@ -261,7 +253,7 @@
     "when": "24 June",
     "summary": "The Inca festival of the sun at the June (winter) solstice.",
     "image": "images/inti-raymi-1.jpg",
-    "imageAlt": "Inti Raymi",
+    "imageAlt": "Performers in Inca costume carry a litter across the field at Sacsayhuamán, watched by crowds",
     "imageCredit": "Cyntia Motta",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -373,7 +365,7 @@
     "when": "19 January (20 in leap years)",
     "summary": "The Ethiopian Orthodox celebration of Epiphany, recognised by UNESCO in 2019.",
     "image": "images/timkat-1.jpg",
-    "imageAlt": "Timkat",
+    "imageAlt": "Worshippers in white around the tower and pool of Fasilides’ Bath in Gondar",
     "imageCredit": "Jialiang Gao www.peace-on-earth.org",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
@@ -409,8 +401,8 @@
         "url": "https://en.wikipedia.org/wiki/Timkat"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Ethiopian epiphany",
+        "url": "https://ich.unesco.org/en/RL/ethiopian-epiphany-01491"
       }
     ]
   },
@@ -466,7 +458,7 @@
       }
     ],
     "image": "images/osun-osogbo-1.jpg",
-    "imageAlt": "Ọ̀ṣun-Òṣogbo Festival",
+    "imageAlt": "The Ọ̀ṣun river running brown through the trees of the sacred grove",
     "imageCredit": "Obibillion1",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -562,6 +554,10 @@
       {
         "label": "Holiday",
         "value": "New Zealand public holiday since 2022"
+      },
+      {
+        "label": "Next dates",
+        "value": "Friday 25 June 2027 and Friday 14 July 2028"
       }
     ],
     "story": "A time to remember the dead, celebrate the present and plan for the year ahead. Some iwi mark the new year by the star Puanga instead. A public holiday since 2022, its date set by the maramataka, the lunar calendar.",
@@ -579,10 +575,14 @@
       {
         "label": "Wikipedia: Matariki",
         "url": "https://en.wikipedia.org/wiki/Matariki"
+      },
+      {
+        "label": "Matariki Advisory Group · Dates 2022 to 2052",
+        "url": "https://www.mbie.govt.nz/assets/matariki-dates-2022-to-2052-matariki-advisory-group.pdf"
       }
     ],
     "image": "images/matariki-1.jpg",
-    "imageAlt": "Matariki",
+    "imageAlt": "The blue-white stars of the Pleiades, known in Māori as Matariki",
     "imageCredit": "Yaumgui24",
     "imageLicense": "CC BY 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
@@ -609,7 +609,7 @@
     "when": "January",
     "summary": "Musicians gather on the Kaveri bank to sing his five Pancharatna kritis together.",
     "image": "images/thyagaraja-aradhana-1.jpg",
-    "imageAlt": "Thyagaraja Aradhana",
+    "imageAlt": "A dark stone image garlanded and dressed in red beneath a golden arch in a shrine",
     "imageCredit": "Msvamsi",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -626,10 +626,6 @@
       {
         "label": "Began",
         "value": "Commemorations after Thyagaraja's death in 1847"
-      },
-      {
-        "label": "Where",
-        "value": "Thiruvaiyaru, on the Kaveri"
       },
       {
         "label": "Key figure",
@@ -665,7 +661,7 @@
     "when": "Mid-January",
     "summary": "New rice boiled in milk until it overflows the pot, to the cry of 'Pongalo Pongal!'",
     "image": "images/pongal-1.jpg",
-    "imageAlt": "Pongal",
+    "imageAlt": "A woman stands beside a steaming clay pot as the Pongal rice boils over",
     "imageCredit": "Saral Shots",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -673,7 +669,7 @@
     "facts": [
       {
         "label": "Where",
-        "value": "The Kaveri delta and all of Tamil Nadu, Tamil Nadu"
+        "value": "The Kaveri delta and all of Tamil Nadu"
       },
       {
         "label": "Region",
@@ -686,10 +682,6 @@
       {
         "label": "Days",
         "value": "Bhogi, Thai Pongal, Mattu Pongal, Kaanum Pongal"
-      },
-      {
-        "label": "When",
-        "value": "Mid-January"
       }
     ],
     "story": "Pongal marks the end of the harvest and the start of the Tamil month of Thai, usually on 14 or 15 January. The word means 'to boil over'. New rice is cooked with milk and jaggery in a new pot, outdoors and facing the sun, and everyone cries 'Pongalo Pongal!' as it overflows.\n\nThe festival runs over four days. Bhogi clears out the old, Thai Pongal thanks the sun, Mattu Pongal honours the cattle with painted horns and garlands, and Kaanum Pongal is for visiting family and friends. Homes are washed and decorated with large kolams.",
@@ -721,7 +713,7 @@
     "when": "Every dawn; larger during the month of Margazhi",
     "summary": "Patterns drawn at the threshold each morning in rice flour, which also feeds ants and birds.",
     "image": "images/kolam-1.jpg",
-    "imageAlt": "Kolam",
+    "imageAlt": "A large white kolam with red edging drawn on the ground",
     "imageCredit": "SKsiddhartthan",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -776,7 +768,7 @@
     "when": "Roughly October to May",
     "summary": "Performers become deities by firelight, in towering headdresses and painted faces.",
     "image": "images/theyyam-1.jpg",
-    "imageAlt": "Theyyam",
+    "imageAlt": "A Theyyam performer in red with a tall round headdress beside a blazing fire",
     "imageCredit": "Uajith",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -828,7 +820,7 @@
     "when": "September or October",
     "summary": "The whole city becomes a gallery of pandals and sculpted images for five days.",
     "image": "images/durga-puja-1.jpg",
-    "imageAlt": "Durga Puja",
+    "imageAlt": "An image of the ten-armed goddess Durga with her lion, set in an ornate white pandal",
     "imageCredit": "Subhrajyoti07",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -856,6 +848,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Durga_Puja"
+      },
+      {
+        "label": "UNESCO · Durga Puja in Kolkata",
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
       }
     ]
   },
@@ -867,6 +863,24 @@
     "culture": "korea",
     "related": [
       "pansori"
+    ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Described by the scholar Heo Gyun, who saw it in 1603"
+      },
+      {
+        "label": "Where",
+        "value": "Gangneung, Gangwon Province"
+      },
+      {
+        "label": "Peak",
+        "value": "Dano, the fifth day of the fifth lunar month"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO masterpiece, 2005; Representative List, 2008"
+      }
     ],
     "story": "The festival links Gangneung with Daegwallyeong Ridge, where rituals honour the mountain deity and local guardians. Down in town, the programme includes Gwanno mask drama and Odokddegi folk songs. The Nanjang market draws a different kind of crowd.",
     "sections": [
@@ -883,6 +897,7 @@
     ],
     "lat": 37.75,
     "lng": 128.9,
+    "period": "early-modern",
     "summary": "A mountain rite, a mask play and an open-air market come together each year on Korea’s east coast.",
     "image": "images/gangneung-danoje-1.jpg",
     "imageAlt": "Participants in ceremonial dress arranging ritual vessels at Gangneung Danoje",
@@ -899,7 +914,8 @@
         "label": "Wikipedia · Gangneung Danoje",
         "url": "https://en.wikipedia.org/wiki/Gangneung_Danoje"
       }
-    ]
+    ],
+    "when": "Around the fifth day of the fifth lunar month, usually June"
   },
   {
     "id": "frevo",
@@ -914,6 +930,24 @@
       "steelpan"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "End of the 19th century, among military bands and Carnival crowds"
+      },
+      {
+        "label": "Origin",
+        "value": "Recife, Pernambuco"
+      },
+      {
+        "label": "Name",
+        "value": "From ferver, to boil"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2012"
+      }
+    ],
     "story": "Frevo brings the momentum of marching bands together with Brazilian tango, polka and other dance music. The accompanying dance is called passo. Its low bends and leaps owe something to the agility of capoeira players.",
     "sections": [
       {
@@ -945,6 +979,7 @@
         "label": "Wikipedia · Frevo",
         "url": "https://en.wikipedia.org/wiki/Frevo"
       }
-    ]
+    ],
+    "when": "Carnival, February or March"
   }
 ]

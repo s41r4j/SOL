@@ -15,7 +15,7 @@
     "period": "ancient",
     "summary": "Founded by Zeno of Citium in Athens around 300 BCE and named after the Stoa Poikile, the painted porch where he taught.",
     "image": "images/stoicism-1.jpg",
-    "imageAlt": "Stoicism",
+    "imageAlt": "The rebuilt Stoa of Attalos in Athens, a long two-storey colonnade among trees",
     "imageCredit": "A.Savin",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -34,7 +34,7 @@
         "value": "Seneca, Epictetus, Marcus Aurelius"
       }
     ],
-    "story": "Focus on what is in your control, your judgements and actions, and accept the rest. Epictetus, a former slave, and the emperor Marcus Aurelius both taught it.",
+    "story": "Focus on what is in your control, your judgements and actions, and accept the rest. Epictetus, a former slave, and the emperor Marcus Aurelius both taught it.\n\nThe painted porch itself lies mostly buried in modern Athens. The long colonnade in the photograph is a neighbour, the Stoa of Attalos, rebuilt in the 1950s. It shows what such a porch was like.",
     "sections": [
       {
         "heading": "In practice",
@@ -53,6 +53,10 @@
       {
         "label": "Wikipedia: Meditations",
         "url": "https://en.wikipedia.org/wiki/Meditations"
+      },
+      {
+        "label": "Wikipedia: Stoa of Attalos",
+        "url": "https://en.wikipedia.org/wiki/Stoa_of_Attalos"
       }
     ]
   },
@@ -103,7 +107,7 @@
       }
     ],
     "image": "images/ikigai-1.jpg",
-    "imageAlt": "Ikigai",
+    "imageAlt": "A potter with clay-covered hands shaping a pot on a wheel",
     "imageCredit": "U.S. Air Force photo by Airman 1st Class Zachary Kee",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Japanese_potter.JPG"
@@ -155,7 +159,7 @@
       }
     ],
     "image": "images/ubuntu-1.jpg",
-    "imageAlt": "Ubuntu",
+    "imageAlt": "People gathered in the shade of a great baobab tree",
     "imageCredit": "Namibaxab",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -177,7 +181,7 @@
     "period": "early-modern",
     "summary": "An aesthetic rooted in Zen and the tea ceremony.",
     "image": "images/wabi-sabi-1.jpg",
-    "imageAlt": "Wabi-sabi",
+    "imageAlt": "The raked gravel and mossy stones of the garden at Ryōan-ji in Kyoto",
     "imageCredit": "663highland",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -236,7 +240,7 @@
     "period": "timeless",
     "summary": "A Quechua phrase usually translated as good living: a life in balance with community and nature, rather than endless accumulation.",
     "image": "images/sumak-kawsay-1.jpg",
-    "imageAlt": "Sumak kawsay",
+    "imageAlt": "The snow-covered peak of Chimborazo above the high grassland of Ecuador",
     "imageCredit": "Dick Culbert from Gibsons, B.C., Canada",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -347,6 +351,24 @@
       "stoicism"
     ],
     "period": "ancient",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "About 306 BCE"
+      },
+      {
+        "label": "Founder",
+        "value": "Epicurus (341 to 270 BCE)"
+      },
+      {
+        "label": "Place",
+        "value": "The Garden, between the Stoa and the Academy in Athens"
+      },
+      {
+        "label": "Read",
+        "value": "His Letter to Menoeceus, a few pages on how to live"
+      }
+    ],
     "story": "Epicurus taught in a garden in Athens around 300 BCE. He asked what different desires cost us. Hunger can be satisfied with simple food. The desire to be admired has no obvious stopping point. Friendship matters in part because it gives people confidence in one another.",
     "sections": [
       {
@@ -372,6 +394,10 @@
       {
         "label": "Stanford Encyclopedia of Philosophy · Epicurus",
         "url": "https://plato.stanford.edu/archives/spr2024/entries/epicurus/"
+      },
+      {
+        "label": "Wikipedia: Epicurus",
+        "url": "https://en.wikipedia.org/wiki/Epicurus"
       }
     ]
   }

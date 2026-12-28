@@ -57,7 +57,7 @@
       }
     ],
     "image": "images/kintsugi-1.jpg",
-    "imageAlt": "Kintsugi",
+    "imageAlt": "A dark ceramic bowl seen from above, its cracks mended in branching lines of gold",
     "imageCredit": "D-Kuru",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -137,8 +137,8 @@
         "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
       },
       {
-        "label": "Wikipedia: Mokuhanga",
-        "url": "https://en.wikipedia.org/wiki/Mokuhanga"
+        "label": "Wikipedia: Woodblock printing in Japan",
+        "url": "https://en.wikipedia.org/wiki/Woodblock_printing_in_Japan"
       }
     ],
     "related": [
@@ -169,7 +169,7 @@
     "period": "ancient",
     "summary": "Painted by women on the walls and floors of homes in the Mithila region, especially for weddings, where the kohbar room is covered with images of fertility and union.",
     "image": "images/mithila-painting-1.jpg",
-    "imageAlt": "Mithila painting",
+    "imageAlt": "A Mithila painting with a bright circular design at the centre, a standing figure on each side and rows of deities above and below",
     "imageCredit": "toyin adepoju",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -234,7 +234,7 @@
     "period": "ancient",
     "summary": "White rice-paste painting on red earth walls, made by the Warli for weddings and harvests.",
     "image": "images/warli-painting-1.jpg",
-    "imageAlt": "Warli painting",
+    "imageAlt": "White Warli trees and small figures on a red panel hung on a wall",
     "imageCredit": "Abhishekjoshi",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -296,7 +296,7 @@
     "period": "medieval",
     "summary": "Paintings made to illustrate manuscripts of poetry and history, flourishing under the Timurids in Herat and the Safavids in Tabriz and Isfahan.",
     "image": "images/persian-miniature-1.jpg",
-    "imageAlt": "Persian miniature painting",
+    "imageAlt": "A Persian miniature of a many-roomed tiled palace, with two figures in an upper chamber",
     "imageCredit": "Kamāl ud-Dīn Behzād",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg",
@@ -360,7 +360,7 @@
     "period": "ancient",
     "summary": "Writing with brush and ink, practised for more than two thousand years and recognised by UNESCO.",
     "image": "images/chinese-calligraphy-1.jpg",
-    "imageAlt": "Chinese calligraphy",
+    "imageAlt": "Running-script calligraphy attributed to Wang Xianzhi on brown paper, covered with red collectors’ seals",
     "imageCredit": "Wang Xianzhi（344–386）",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Wang_Xianzhi_Imitation_by_Tang_Dynasty.jpg",
@@ -380,6 +380,10 @@
       {
         "label": "Recognition",
         "value": "UNESCO, 2009"
+      },
+      {
+        "label": "In Japan",
+        "value": "Shodō, Japanese calligraphy, joined the UNESCO list in 2026"
       }
     ],
     "story": "The four treasures of the study are brush, ink, paper and inkstone. The fourth-century master Wang Xizhi's Preface to the Orchid Pavilion (353 CE) is the most admired work in the tradition.",
@@ -407,8 +411,12 @@
         "url": "https://en.wikipedia.org/wiki/Lantingji_Xu"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Chinese calligraphy",
+        "url": "https://ich.unesco.org/en/RL/chinese-calligraphy-00216"
+      },
+      {
+        "label": "UNESCO · Shodo, calligraphy in Japan",
+        "url": "https://ich.unesco.org/en/RL/shodo-calligraphy-in-japan-02263"
       }
     ]
   },
@@ -566,7 +574,7 @@
     "period": "ancient",
     "summary": "Sámi handicraft: knives with antler handles, birch-burl cups called guksi, leather bags, woven bands and pewter embroidery.",
     "image": "images/duodji-1.jpg",
-    "imageAlt": "Duodji",
+    "imageAlt": "A carved wooden Sámi cup, a guksi, with a leather strap through its handle",
     "imageCredit": "—Estormiz 06:41, 10 September 2006 (UTC)",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Kuksa_2006_09_09.JPG",
@@ -624,7 +632,7 @@
     "period": "early-modern",
     "summary": "Cloth patterned by drawing hot wax with a small copper pen (canting) or stamp (cap), then dyeing; the wax resists the dye.",
     "image": "images/batik-1.jpg",
-    "imageAlt": "Batik",
+    "imageAlt": "Folded batik cloth stacked on shelves beside a display of patterned lengths",
     "imageCredit": "Fpangestuphotographer",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -643,7 +651,7 @@
         "value": "UNESCO, 2009; National Batik Day is 2 October"
       }
     ],
-    "story": "Indonesian batik is recognised by UNESCO.\n\nBatik marks life events from birth to burial. In the Javanese courts some patterns, such as parang, were once reserved for royalty.",
+    "story": "Batik marks life events from birth to burial. In the Javanese courts some patterns, such as parang, were once reserved for royalty.",
     "sections": [
       {
         "heading": "What to look for",
@@ -660,8 +668,8 @@
         "url": "https://en.wikipedia.org/wiki/Batik"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Indonesian Batik",
+        "url": "https://ich.unesco.org/en/RL/indonesian-batik-00170"
       }
     ],
     "culture": "indonesia"
@@ -685,7 +693,7 @@
     "period": "early-modern",
     "summary": "Cloth woven by the Asante and Ewe peoples in narrow strips on a horizontal treadle loom, then sewn edge to edge.",
     "image": "images/kente-1.jpg",
-    "imageAlt": "Kente",
+    "imageAlt": "Rolls of kente cloth in yellow, green, blue and red geometric patterns",
     "imageCredit": "Bottracker",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -702,9 +710,13 @@
       {
         "label": "First known",
         "value": "Legend names two Bonwire weavers, Kurugu and Ameyaw"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2024; protected as a geographical indication of Ghana since 2025"
       }
     ],
-    "story": "Each pattern has a name, often a proverb or a historical reference, and kente is worn at the most important occasions.",
+    "story": "Each pattern has a name, often a proverb or a historical reference, and kente is worn at the most important occasions. In December 2024 it became part of UNESCO’s list of living heritage.",
     "sections": [
       {
         "heading": "What to look for",
@@ -723,6 +735,10 @@
       {
         "label": "Wikipedia: Kente cloth",
         "url": "https://en.wikipedia.org/wiki/Kente_cloth"
+      },
+      {
+        "label": "UNESCO · Craftsmanship of traditional woven textile Kente",
+        "url": "https://ich.unesco.org/en/RL/craftsmanship-of-traditional-woven-textile-kente-02130"
       }
     ]
   },
@@ -745,8 +761,8 @@
     "period": "early-modern",
     "summary": "Tatreez, cross-stitch embroidery traditionally sewn by women on dresses (thobes), cushions and shawls.",
     "image": "images/tatreez-1.jpg",
-    "imageAlt": "Palestinian embroidery",
-    "imageCredit": "Taken either by the American Colony Photo Department or its successor, the Matson Photo Service.",
+    "imageAlt": "A hand-coloured portrait of a woman in an embroidered Palestinian dress and long veil",
+    "imageCredit": "American Colony Photo Department or its successor, the Matson Photo Service",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Ramallah_woman_15029v.jpg",
     "facts": [
@@ -763,7 +779,7 @@
         "value": "UNESCO, 2021"
       }
     ],
-    "story": "It was added to UNESCO's list in 2021.\n\nMotifs and colours once told which village or region a woman came from. Today tatreez is a living record of places and families.",
+    "story": "Motifs and colours once told which village or region a woman came from. Today tatreez is a living record of places and families.",
     "sections": [
       {
         "heading": "What to look for",
@@ -780,8 +796,8 @@
         "url": "https://en.wikipedia.org/wiki/Palestinian_embroidery"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · The art of embroidery in Palestine",
+        "url": "https://ich.unesco.org/en/RL/the-art-of-embroidery-in-palestine-practices-skills-knowledge-and-rituals-01722"
       }
     ]
   },
@@ -805,7 +821,7 @@
     "period": "early-modern",
     "summary": "Devotional panels raised with gesso and finished in gold leaf and coloured glass.",
     "image": "images/tanjore-painting-1.jpg",
-    "imageAlt": "Tanjore painting",
+    "imageAlt": "A Tanjore painting of Krishna and Radha embracing under an arch of raised gold",
     "imageCredit": "Klien rai",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -833,7 +849,7 @@
       },
       {
         "label": "Recognition",
-        "value": "GI tag"
+        "value": "GI tag, 2007 to 2008"
       }
     ],
     "story": "Tanjore painting grew in Thanjavur under the Nayak rulers and reached its height at the Maratha court, where painters made devotional panels for shrines, palaces and homes. A wooden board is covered in cloth and a paste of chalk and glue, built up into raised areas that are then covered in gold leaf and set with glass or semi-precious stones.\n\nThe figures are calm, rounded and frontal: Krishna as a child, Rama's court, Lakshmi and Saraswati. The rich surfaces were designed to glow in lamplight. Today Thanjavur and Tiruchirappalli families still paint them, and the style carries a Geographical Indication tag.",
@@ -864,7 +880,7 @@
     "summary": "Icons modelled in wax, coated in Kaveri clay, then cast in bronze.",
     "image": "images/swamimalai-bronze-1.jpg",
     "imageAlt": "A Chola-period bronze Nataraja, cast by the same lost-wax method",
-    "imageCredit": "Unknown",
+    "imageCredit": "Los Angeles County Museum of Art",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
     "facts": [
@@ -890,7 +906,7 @@
       },
       {
         "label": "Recognition",
-        "value": "GI tag"
+        "value": "GI tag, 2008 to 2009"
       }
     ],
     "story": "Swamimalai continues the lost-wax casting of the Chola bronzes, among the most admired metal sculptures in the world. A figure is modelled in beeswax and resin, coated in fine clay from the Kaveri's banks, then heated so the wax runs out and molten metal can take its place.\n\nEach mould is used once. The Sthapathi families who do this work follow proportions set down in old treatises, and finish each icon by hand with chisels and files. The craft carries a GI tag.",
@@ -921,7 +937,7 @@
     "period": "medieval",
     "summary": "Heavy mulberry-silk saris whose contrasting borders are interlocked into the body by hand.",
     "image": "images/kanchipuram-silk-1.jpg",
-    "imageAlt": "Kanchipuram silk",
+    "imageAlt": "Folded silk saris in orange, green, purple and maroon with gold borders",
     "imageCredit": "Kamal Venkit",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -994,17 +1010,21 @@
       {
         "label": "Made by",
         "value": "Hand, poured on glass and cured in water"
+      },
+      {
+        "label": "Recognition",
+        "value": "A GI tag was applied for in 2022"
       }
     ],
     "story": "Athangudi tiles are named after the village near Karaikudi where they are made by hand. A pattern frame is laid on a sheet of glass and filled with coloured cement, then covered with a backing of sand and cement.\n\nThe tiles are cured in water rather than fired in a kiln, and the glass gives them a natural gloss that deepens with use. They became a signature of Chettinad mansions and are popular again in new homes.",
     "sources": [
       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Athangudi_tiles"
+        "label": "DT Next · Athangudi tiles and the GI application",
+        "url": "https://www.dtnext.in/news/chennai/athangudi-tiles-may-soon-get-gi-tag"
       }
     ],
     "image": "images/athangudi-tiles-1.jpg",
-    "imageAlt": "Athangudi tiles",
+    "imageAlt": "Stacks of patterned cement tiles in a workshop, resting on sand",
     "imageCredit": "Saif Arash",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1054,12 +1074,12 @@
     "story": "The Toda are a small pastoral community of the Nilgiri hills. Toda women embroider the puthukuli, a white cotton shawl with red and black bands, in a technique the community calls pukhoor.\n\nThe patterns are geometric and counted thread by thread, with no drawing beforehand, and the work looks the same on both sides. Toda embroidery was given a GI tag in 2013, and women's cooperatives sell it directly.",
     "sources": [
       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Toda_embroidery"
+        "label": "Wikipedia: Toda embroidery",
+        "url": "https://en.wikipedia.org/wiki/Toda_Embroidery"
       }
     ],
     "image": "images/toda-embroidery-1.jpg",
-    "imageAlt": "Toda embroidery",
+    "imageAlt": "A museum display of Indian embroidery, with a white cloth banded in red and black at the right",
     "imageCredit": "Niranjan Ramamurthy",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1083,7 +1103,7 @@
     "period": "early-modern",
     "summary": "Turned wooden toys, coloured with lacquer and vegetable dyes.",
     "image": "images/channapatna-toys-1.jpg",
-    "imageAlt": "Channapatna toys",
+    "imageAlt": "A market stall crowded with brightly lacquered wooden toys",
     "imageCredit": "Pratheepps",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -1137,7 +1157,7 @@
     "period": "ancient",
     "summary": "Silk saris with peacocks and lotuses woven into gold borders.",
     "image": "images/paithani-1.jpg",
-    "imageAlt": "Paithani",
+    "imageAlt": "The end piece of an old Paithani sari, woven with three flowering plants inside patterned borders",
     "imageCredit": "Los Angeles County Museum of Art",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Paithani_Bridal_Sari_LACMA_M.75.4.23_(2_of_2).jpg",
@@ -1156,7 +1176,7 @@
       },
       {
         "label": "Recognition",
-        "value": "GI tag"
+        "value": "GI tag, 2010"
       }
     ],
     "story": "Paithani saris are named after Paithan, an ancient town on the Godavari, though most are woven today in Yeola near Nashik. They are made of fine silk with borders and end pieces in zari.\n\nThe weavers use a tapestry technique to create motifs such as peacocks, parrots and lotuses, so the design looks almost the same on both sides. A single sari can take weeks or months to weave, and it is often a treasured wedding garment.",
@@ -1185,7 +1205,7 @@
     "period": "early-modern",
     "summary": "Fine winter wool, spun and woven by hand into shawls light enough to pass through a ring.",
     "image": "images/pashmina-1.jpg",
-    "imageAlt": "Pashmina",
+    "imageAlt": "Close view of a Kashmir shawl with curling paisley forms in red, pink and cream",
     "imageCredit": "Unknown Kashmiri weaver, c. 1840",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Mandala_Chandar,_Kashmir_1840.jpg",
@@ -1234,7 +1254,7 @@
     "period": "medieval",
     "summary": "Cloth painting in natural colours, with fine borders and stories of Krishna and Jagannath.",
     "image": "images/pattachitra-1.jpg",
-    "imageAlt": "Pattachitra",
+    "imageAlt": "A Pattachitra painting of a flute-playing Krishna on a lotus, framed by dense borders",
     "imageCredit": "Satya Narayan Baral",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1254,7 +1274,7 @@
       },
       {
         "label": "Recognition",
-        "value": "GI tag"
+        "value": "GI tag for Odisha Pattachitra, 2008"
       }
     ],
     "story": "Pattachitra, 'painting on cloth', is a tradition of Odisha closely tied to the Jagannath temple in Puri. Painters prepare cloth with chalk and gum, then paint with colours made from stones, shells and lamp-black.\n\nThe village of Raghurajpur is entirely given to the craft, with painters working in their homes. Pictures show Jagannath, Krishna and the epics, framed by fine decorative borders. The form also appears on palm leaves, wood and walls.",
@@ -1279,6 +1299,24 @@
       "book-of-kells"
     ],
     "period": "medieval",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "9th century; the oldest with a known date was carved in 879"
+      },
+      {
+        "label": "Origin",
+        "value": "Armenia"
+      },
+      {
+        "label": "Surviving",
+        "value": "About 40,000"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2010"
+      }
+    ],
     "story": "A carver draws out a cross, sometimes above a wheel or rosette, and cuts the surrounding field into leaves, knots and tiny interlaced bands. A stone might commemorate a person or mark an event. Its inscription often tells you which.",
     "sections": [
       {
@@ -1304,7 +1342,7 @@
     "sources": [
       {
         "label": "UNESCO · Armenian cross-stones",
-        "url": "https://ich.unesco.org/en/lists?RL=00434"
+        "url": "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434"
       },
       {
         "label": "Wikipedia · Khachkar",
@@ -1326,6 +1364,24 @@
       "warli-painting"
     ],
     "period": "early-modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Its present form dates from the 17th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Joseon Korea"
+      },
+      {
+        "label": "Made by",
+        "value": "Mostly unnamed and travelling painters"
+      },
+      {
+        "label": "Name",
+        "value": "Folk painting; the word was introduced by the Japanese critic Yanagi Sōetsu in the 20th century"
+      }
+    ],
     "story": "Minhwa is a broad name for Korean folk painting. The tiger and magpie are a favourite pairing. Artists gave the tiger very different expressions, so that a powerful animal can look almost comically unsure of itself.",
     "sections": [
       {
@@ -1356,6 +1412,10 @@
       {
         "label": "Korea.net · Wishes in Korean folk painting",
         "url": "https://www.korea.net/Events/Overseas/view?articleId=25442"
+      },
+      {
+        "label": "Wikipedia: Minhwa",
+        "url": "https://en.wikipedia.org/wiki/Minhwa"
       }
     ],
     "imageFocus": 28
@@ -1372,11 +1432,29 @@
     "related": [
       "gamelan"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "By the 10th century; Javanese inscriptions of the period mention it"
+      },
+      {
+        "label": "Origin",
+        "value": "Java"
+      },
+      {
+        "label": "Led by",
+        "value": "The dalang, puppeteer and storyteller"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO masterpiece, 2003; Representative List, 2008"
+      }
+    ],
     "story": "The dalang holds the puppet rods, voices a cast of characters and signals changes to the musicians. Stories can draw on the Mahabharata and Ramayana, while comic figures make room for pointed jokes about the present. Other forms of wayang use three-dimensional wooden puppets.",
     "sections": [
       {
         "heading": "Two sides of a screen",
-        "text": "If the performance allows it, watch for a time from the musicians’ side. Find the small turn of a wrist that makes a shadow appear to hesitate."
+        "text": "If the performance allows it, watch for a time from the musicians’ side. Find the small turn of a wrist that makes a shadow appear to hesitate. A related shadow theatre lives across the water in Kelantan, Malaysia. UNESCO listed it in 2026."
       }
     ],
     "regions": [
@@ -1387,6 +1465,7 @@
     ],
     "lat": -7.57,
     "lng": 110.82,
+    "period": "medieval",
     "summary": "A perforated leather figure moves between a lamp and a screen. On the other side, a character comes to life.",
     "image": "images/wayang-1.jpg",
     "imageAlt": "A puppeteer lifting jointed leather figures against a lit screen",
@@ -1397,7 +1476,7 @@
     "sources": [
       {
         "label": "UNESCO · Wayang puppet theatre",
-        "url": "https://ich.unesco.org/en/RL/wayang-kulit-00063"
+        "url": "https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063"
       },
       {
         "label": "UNESCO · Gamelan",
@@ -1406,6 +1485,10 @@
       {
         "label": "Wikipedia · Wayang",
         "url": "https://en.wikipedia.org/wiki/Wayang"
+      },
+      {
+        "label": "UNESCO · Kelantanese shadow puppetry, 2026",
+        "url": "https://ich.unesco.org/en/RL/kelantanese-shadow-puppetry-02270"
       }
     ]
   },
@@ -1422,11 +1505,33 @@
       "timbuktu-manuscripts"
     ],
     "period": "medieval",
+    "facts": [
+      {
+        "label": "Made",
+        "value": "About 800 CE, in Ireland or Scotland"
+      },
+      {
+        "label": "Size",
+        "value": "340 leaves, 680 pages, bound in four volumes since 1953"
+      },
+      {
+        "label": "Kept at",
+        "value": "Trinity College Dublin since 1661"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO Memory of the World, 2011"
+      }
+    ],
     "story": "The four Gospels are written in Latin on prepared calfskin. Scribes and artists filled the margins with animals and faces. Exactly where the work began remains uncertain. The book takes its name from the monastery at Kells and is now kept at Trinity College Dublin.",
     "sections": [
       {
         "heading": "Find the first word",
         "text": "Enlarge the opening of John’s Gospel shown here. Try tracing the letters of In principio. Where does a pen stroke become a border, and where does it turn back into a letter?"
+      },
+      {
+        "heading": "Before you go",
+        "text": "The Old Library and its Long Room are due to close at the end of 2027 for several years of conservation. Trinity plans to show the manuscript in its Printing House during the work. Check before you travel."
       }
     ],
     "regions": [
@@ -1452,6 +1557,14 @@
       {
         "label": "Wikipedia · Book of Kells",
         "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+      },
+      {
+        "label": "Trinity College Dublin · Old Library conservation",
+        "url": "https://www.tcd.ie/old-library-campaign/"
+      },
+      {
+        "label": "University Times · Printing House to hold the Book of Kells",
+        "url": "https://universitytimes.ie/2026/03/printing-house-restored-to-house-book-of-kells/"
       }
     ]
   },
@@ -1467,6 +1580,24 @@
       "haiku"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "1842"
+      },
+      {
+        "label": "Inventor",
+        "value": "Sir John Herschel"
+      },
+      {
+        "label": "Key figure",
+        "value": "Anna Atkins (1799 to 1871), whose book of algae began to appear in October 1843"
+      },
+      {
+        "label": "First",
+        "value": "Often called the first book illustrated with photographs"
+      }
+    ],
     "story": "In the 1840s the botanist Anna Atkins laid specimens of algae directly on sensitised paper. Sunlight reached the open areas. A wash in water revealed a record fine enough to distinguish one branching form from another. She assembled these prints into a book on British algae.",
     "sections": [
       {
@@ -1497,6 +1628,10 @@
       {
         "label": "Wikipedia · Cyanotype",
         "url": "https://en.wikipedia.org/wiki/Cyanotype"
+      },
+      {
+        "label": "Wikipedia: Anna Atkins",
+        "url": "https://en.wikipedia.org/wiki/Anna_Atkins"
       }
     ]
   },
@@ -1514,6 +1649,24 @@
       "hanami"
     ],
     "period": "medieval",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Its first formal styles date from the 15th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Kyoto"
+      },
+      {
+        "label": "Also called",
+        "value": "Kadō, the way of flowers"
+      },
+      {
+        "label": "Place",
+        "value": "The tokonoma, an alcove for a scroll and flowers"
+      }
+    ],
     "story": "Buddhist flower offerings and the display of flowers in a room helped shape ikebana in Japan. The Ikenobō school in Kyoto traces its practice to Rokkakudō temple. Different schools and styles make different demands on the arrangement.",
     "sections": [
       {
@@ -1558,6 +1711,24 @@
       "batik",
       "kalamkari"
     ],
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Ajrakhpur and Dhamadka in Kutch; Sindh"
+      },
+      {
+        "label": "Kept by",
+        "value": "Khatri families of printers and dyers"
+      },
+      {
+        "label": "Colours",
+        "value": "Indigo and crimson, with white and black"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag for Kutch Ajrakh, 2024"
+      }
+    ],
     "story": "In Kutch and Sindh, printers align carved blocks across the length of the cloth. One impression lays down an outline. Others protect selected areas from dye or prepare a pattern to take colour. An indigo bath can change the entire ground while leaving fine pale lines intact.",
     "sections": [
       {
@@ -1589,6 +1760,10 @@
       {
         "label": "Wikipedia · Ajrak",
         "url": "https://en.wikipedia.org/wiki/Ajrak"
+      },
+      {
+        "label": "Outlook Traveller · GI tag for Kutch Ajrakh",
+        "url": "https://outlooktraveller.com/experiences/heritage/the-centuries-old-tradition-of-ajrakh-from-kutch-gets-gi-tag"
       }
     ]
   },
@@ -1604,6 +1779,28 @@
     "related": [
       "ajrakh",
       "pattachitra"
+    ],
+    "facts": [
+      {
+        "label": "Where",
+        "value": "Srikalahasti and Machilipatnam, Andhra Pradesh"
+      },
+      {
+        "label": "Name",
+        "value": "Pen work, from kalam and kari"
+      },
+      {
+        "label": "Process",
+        "value": "Twenty-three steps, using natural dyes"
+      },
+      {
+        "label": "Key figure",
+        "value": "Kamaladevi Chattopadhyay, who championed its revival"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tags: Srikalahasti, 2005; Machilipatnam, 2008"
+      }
     ],
     "story": "In Srikalahasti, artists use a pen called a kalam to draw by hand. Around Machilipatnam, carved blocks often establish the design. Both traditions depend on knowing how cloth will take colour over repeated stages of treatment and washing.",
     "sections": [
