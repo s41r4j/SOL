@@ -74,7 +74,7 @@ then open http://localhost:8000. Edit any json file in a text editor (VS Code sh
 Before you push, run the checker:
 
 ```
-python3 tools/check.py        # add -v to also list entries without photos and similar notes
+python3 tools/check.py        # add -v to also list entries without photos and similar notes, --links to find source pages that are gone
 ```
 
 It confirms that every file listed in `sol.json` exists and is valid JSON, that ids are unique, that links between entries point somewhere, and that every photograph and recording is in its folder.

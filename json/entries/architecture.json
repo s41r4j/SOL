@@ -15,7 +15,7 @@
     "period": "ancient",
     "summary": "The ceremonial capital of the Achaemenid Empire, begun by Darius I around 518 BCE and burned by Alexander's army in 330 BCE.",
     "image": "images/persepolis-1.jpg",
-    "imageAlt": "Persepolis",
+    "imageAlt": "Stone doorways and columns of a ruined palace at Persepolis, above a wall carved with rows of figures",
     "imageCredit": "Laurens R. Krol",
     "imageLicense": "CC BY 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
@@ -78,11 +78,11 @@
     "lat": -13.16,
     "lng": -72.54,
     "period": "medieval",
-    "summary": "An Inca estate built around 1450, probably for the ruler Pachacuti, on a ridge above the Urubamba river.",
+    "summary": "An Inca estate of the fifteenth century, probably built for the ruler Pachacuti, on a ridge above the Urubamba river.",
     "facts": [
       {
         "label": "Began",
-        "value": "About 1450"
+        "value": "15th century: traditionally about 1450, though radiocarbon dates point to about 1420"
       },
       {
         "label": "Founder",
@@ -93,7 +93,7 @@
         "value": "World Heritage, 1983"
       }
     ],
-    "story": "Its terraces, temples and water channels fit the mountain so closely that architecture and landscape seem one.",
+    "story": "Its terraces, temples and water channels fit the mountain so closely that architecture and landscape seem one.\n\nIts date used to rest on Spanish chronicles. In 2021 researchers published 26 radiocarbon dates taken from human remains at the site. They suggest people lived there from about 1420 until about 1530.",
     "sections": [
       {
         "heading": "What to look for",
@@ -116,11 +116,15 @@
       {
         "label": "UNESCO World Heritage: Historic Sanctuary of Machu Picchu",
         "url": "https://whc.unesco.org/en/list/274"
+      },
+      {
+        "label": "Antiquity · New AMS dates for Machu Picchu, 2021",
+        "url": "https://doi.org/10.15184/aqy.2021.99"
       }
     ],
     "image": "images/machu-picchu-1.jpg",
-    "imageAlt": "Machu Picchu",
-    "imageCredit": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor",
+    "imageAlt": "Stone terraces and roofless buildings of Machu Picchu below the peak of Huayna Picchu",
+    "imageCredit": "Diego Delso",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG"
@@ -140,7 +144,7 @@
     "period": "medieval",
     "summary": "The present building dates from 1907, on the site of a mosque first built in the thirteenth century.",
     "image": "images/djenne-1.jpg",
-    "imageAlt": "The Great Mosque of Djenné",
+    "imageAlt": "The mud-brick towers of the Great Mosque of Djenné, studded with palm beams, as a person passes with a bicycle",
     "imageCredit": "Ruud Zwart",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
@@ -266,7 +270,7 @@
     "period": "ancient",
     "summary": "The capital of the Nabataeans, carved into rose-coloured sandstone and prosperous from the incense trade around the first century CE.",
     "image": "images/petra-1.jpg",
-    "imageAlt": "Petra",
+    "imageAlt": "The Monastery at Petra, a columned facade cut into a sandstone cliff, with tiny figures at its door",
     "imageCredit": "Azurfrog",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -326,7 +330,7 @@
     "period": "medieval",
     "summary": "A stone city built from the eleventh to the fifteenth century by ancestors of the Shona people, a centre of trade reaching the Indian Ocean.",
     "image": "images/great-zimbabwe-1.jpg",
-    "imageAlt": "Great Zimbabwe",
+    "imageAlt": "The conical tower and curving dry-stone walls of the Great Enclosure, shaded by trees",
     "imageCredit": "Andrew Moore from Johannesburg, South Africa",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
@@ -386,7 +390,7 @@
     "period": "medieval",
     "summary": "Hundreds of thousands of manuscripts, many kept in family libraries, on astronomy, medicine, law, mathematics and poetry, from Timbuktu's centuries as a centre of learning.",
     "image": "images/timbuktu-manuscripts-1.jpg",
-    "imageAlt": "The manuscripts of Timbuktu",
+    "imageAlt": "Two worn manuscript pages with circular diagrams and Arabic script in black and red ink",
     "imageCredit": "Elias Altmimi",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Timbuktu-manuscripts-astronomy-mathematics.jpg",
@@ -402,9 +406,13 @@
       {
         "label": "Saved by",
         "value": "Librarians and families led by Abdel Kader Haidara, 2012 to 2013"
+      },
+      {
+        "label": "Returned",
+        "value": "From August 2025, when the first crates were flown home from Bamako"
       }
     ],
-    "story": "In 2012 and 2013, librarians and families smuggled hundreds of thousands of manuscripts to Bamako to save them from destruction.",
+    "story": "In 2012 and 2013, librarians and families smuggled hundreds of thousands of manuscripts to Bamako to save them from destruction. In August 2025 the state-held collection began the journey home, starting with a flight of more than 200 crates. The damp air of Bamako had become a danger of its own.",
     "sections": [
       {
         "heading": "What to look for",
@@ -423,6 +431,10 @@
       {
         "label": "UNESCO World Heritage: Timbuktu",
         "url": "https://whc.unesco.org/en/list/119"
+      },
+      {
+        "label": "Africanews · The manuscripts return home, 2025",
+        "url": "https://www.africanews.com/2025/08/12/timbuktus-famed-manuscripts-return-home-after-13-years-in-malis-capital"
       }
     ]
   },
@@ -455,7 +467,7 @@
         "value": "2033"
       }
     ],
-    "story": "The main halls are rebuilt every twenty years in the Shikinen Sengū, a practice dating to the seventh century. The 62nd rebuilding took place in 2013; the next is due in 2033. The building is new; the knowledge is ancient.",
+    "story": "The main halls are rebuilt every twenty years in the Shikinen Sengū, a practice dating to the seventh century. The 62nd rebuilding took place in 2013; the next is due in 2033. The rites and timber-cutting for it began in May 2025. The building is new; the knowledge is ancient.",
     "sections": [
       {
         "heading": "What to look for",
@@ -470,10 +482,14 @@
       {
         "label": "Wikipedia: Ise Grand Shrine",
         "url": "https://en.wikipedia.org/wiki/Ise_Grand_Shrine"
+      },
+      {
+        "label": "Ise tourism · The 63rd Shikinen Sengu",
+        "url": "https://en.ise-kanko.jp/shikinen-sengu-63/"
       }
     ],
     "image": "images/ise-1.jpg",
-    "imageAlt": "The Grand Shrine at Ise",
+    "imageAlt": "Thatched shrine roofs with crossed finials rising above a wooden fence at Ise, with forest behind",
     "imageCredit": "N yotarou",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -526,7 +542,7 @@
       }
     ],
     "image": "images/budj-bim-1.jpg",
-    "imageAlt": "Budj Bim",
+    "imageAlt": "A still green lake below a wooded volcanic ridge at Budj Bim",
     "imageCredit": "Dhx1",
     "imageLicense": "CC0",
     "imageLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -549,7 +565,7 @@
     "period": "medieval",
     "summary": "Fourteen gateway towers covered in thousands of painted figures.",
     "image": "images/meenakshi-temple-1.jpg",
-    "imageAlt": "Meenakshi Temple",
+    "imageAlt": "A gateway tower of the Meenakshi Temple, covered from base to top in painted figures",
     "imageCredit": "Kumar Appaiah",
     "imageLicense": "CC BY-SA 2.5",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
@@ -570,10 +586,6 @@
       {
         "label": "Builders",
         "value": "The Nayak rulers, above all Thirumalai Nayak (1623 to 1659)"
-      },
-      {
-        "label": "Where",
-        "value": "Madurai"
       }
     ],
     "story": "The Meenakshi Temple at the heart of Madurai is dedicated to the goddess Meenakshi and her consort Sundareswarar. A shrine stood here in ancient times, but most of what we see was built from the 16th century under the Nayak rulers, especially Thirumalai Nayak.\n\nFourteen gopurams, gateway towers, rise above the city, covered in thousands of brightly painted figures of gods, demons and animals. Inside are pillared halls, including the Hall of a Thousand Pillars, and the sacred Golden Lotus Tank. The temple is the centre of Madurai's life and festivals.",
@@ -600,7 +612,7 @@
     "period": "modern",
     "summary": "Courtyard mansions of Burma teak pillars, Italian marble and local handmade tiles.",
     "image": "images/chettinad-mansions-1.jpg",
-    "imageAlt": "Chettinad mansions",
+    "imageAlt": "A long white Chettinad mansion with balustrades and an ornate upper storey",
     "imageCredit": "Karthick jack",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -623,7 +635,7 @@
         "value": "Nattukottai Chettiar merchant families"
       },
       {
-        "label": "Where",
+        "label": "Extent",
         "value": "73 villages around Karaikudi"
       }
     ],
@@ -646,6 +658,20 @@
       "petra"
     ],
     "period": "medieval",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "4th century, by tradition under Gregory the Illuminator; main church 1215"
+      },
+      {
+        "label": "Name",
+        "value": "Geghard means spear, after a relic once kept here"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 2000"
+      }
+    ],
     "story": "From the courtyard, the church has a familiar roofline. Further in, a chamber with pillars and vaults has been cut from the living rock. Much of the complex took shape in the thirteenth century, when the community also maintained a library and a scriptorium.",
     "sections": [
       {
@@ -688,6 +714,24 @@
     "related": [
       "chettinad-mansions"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Its traditional form was settled in the Joseon period"
+      },
+      {
+        "label": "Origin",
+        "value": "Korea"
+      },
+      {
+        "label": "Features",
+        "value": "Ondol heated floors, maru wooden floors and giwa roof tiles"
+      },
+      {
+        "label": "Placing",
+        "value": "Ideally a mountain behind and water in front"
+      }
+    ],
     "story": "In an ondol room, heat traditionally travelled beneath the floor from a fire. A maru is a raised wooden space where air circulates. Family life can move between the warmth of one and the shade of the other as the seasons change.",
     "sections": [
       {
@@ -703,6 +747,7 @@
     ],
     "lat": 37.58,
     "lng": 126.98,
+    "period": "early-modern",
     "summary": "A Korean house can offer two answers to the weather within a few steps of each other.",
     "image": "images/hanok-1.jpg",
     "imageAlt": "A tiled hanok with a raised wooden veranda opening onto a sunny yard",
@@ -731,6 +776,28 @@
       "wayang"
     ],
     "period": "medieval",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "8th to 9th century"
+      },
+      {
+        "label": "Builders",
+        "value": "The Sailendra dynasty"
+      },
+      {
+        "label": "Size",
+        "value": "Nine platforms, 2,672 relief panels and originally 504 Buddhas"
+      },
+      {
+        "label": "Restored",
+        "value": "With UNESCO, completed in 1983"
+      },
+      {
+        "label": "Recognition",
+        "value": "World Heritage, 1991"
+      }
+    ],
     "story": "Built in the eighth and ninth centuries, Borobudur arranges passages of carved relief around a hill. Above those dense narratives sit rows of perforated stupas. Inside many of them a Buddha figure is just visible through the openings.",
     "sections": [
       {

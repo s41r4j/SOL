@@ -32,7 +32,7 @@
         "value": "UNESCO masterpiece, 2001; Chakrulo flew on Voyager in 1977"
       }
     ],
-    "story": "UNESCO proclaimed it a masterpiece of intangible heritage in 2001.\n\nVoices weave independent lines with dissonances that sound startling and then inevitable. Chakrulo, a feast song, was sent into space on the Voyager Golden Record in 1977.",
+    "story": "Voices weave independent lines with dissonances that sound startling and then inevitable. Chakrulo, a feast song, was sent into space on the Voyager Golden Record in 1977.",
     "sections": [
       {
         "heading": "What to listen for",
@@ -45,16 +45,20 @@
     ],
     "sources": [
       {
-        "label": "Wikipedia: Georgian polyphony",
-        "url": "https://en.wikipedia.org/wiki/Georgian_polyphony"
+        "label": "Wikipedia: Music of Georgia",
+        "url": "https://en.wikipedia.org/wiki/Music_of_Georgia_(country)"
       },
       {
         "label": "Wikipedia: Voyager Golden Record",
         "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+      },
+      {
+        "label": "UNESCO · Georgian polyphonic singing",
+        "url": "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008"
       }
     ],
     "image": "images/georgian-polyphony-1.jpg",
-    "imageAlt": "Georgian polyphonic singing",
+    "imageAlt": "A men’s choir in dark red Georgian coats singing in a pool of light on a stage",
     "imageCredit": "Anukitskvito",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -127,7 +131,7 @@
       }
     ],
     "image": "images/joik-1.jpg",
-    "imageAlt": "Joik",
+    "imageAlt": "An audience on grass facing a wooden outdoor stage at a summer festival",
     "imageCredit": "John Sears",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -153,8 +157,8 @@
     "period": "medieval",
     "summary": "An hourglass-shaped drum whose two heads are linked by cords.",
     "image": "images/talking-drum-1.jpg",
-    "imageAlt": "Dùndún, the talking drum",
-    "imageCredit": "Unknown",
+    "imageAlt": "An hourglass-shaped talking drum with its curved beater",
+    "imageCredit": "っ, Wikimedia Commons",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "imageLink": "https://commons.wikimedia.org/wiki/File:TalkingDrum.jpg",
@@ -231,7 +235,7 @@
         "value": "UNESCO, 2019; Essaouira festival since 1998"
       }
     ],
-    "story": "Recognised by UNESCO in 2019.\n\nThe lila is an all-night ceremony of music, colour and trance meant for healing.",
+    "story": "The lila is an all-night ceremony of music, colour and trance meant for healing.",
     "sections": [
       {
         "heading": "What to listen for",
@@ -248,12 +252,12 @@
         "url": "https://en.wikipedia.org/wiki/Gnawa_music"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Gnawa",
+        "url": "https://ich.unesco.org/en/RL/gnawa-01170"
       }
     ],
     "image": "images/gnawa-1.jpg",
-    "imageAlt": "Gnawa",
+    "imageAlt": "A long-necked guembri and iron castanets in a museum case",
     "imageCredit": "Sguastevi",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -290,7 +294,7 @@
     "period": "medieval",
     "summary": "A one-stringed bowed instrument of the Tuareg, made from a gourd covered in skin with a string of horsehair.",
     "image": "images/imzad-1.jpg",
-    "imageAlt": "Imzad",
+    "imageAlt": "An imzad with a round painted skin body, shown beside its curved bow",
     "imageCredit": "Terry Ballard from Merrick, New York, USA",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -326,8 +330,8 @@
         "url": "https://en.wikipedia.org/wiki/Imzad"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · The imzad of the Tuareg",
+        "url": "https://ich.unesco.org/en/RL/practices-and-knowledge-linked-to-the-imzad-of-the-tuareg-communities-of-algeria-mali-and-niger-00891"
       }
     ]
   },
@@ -350,8 +354,8 @@
     "period": "modern",
     "summary": "Song (cante), guitar (toque) and dance (baile) from Andalusia, shaped above all by its Gitano (Roma) communities among many influences.",
     "image": "images/flamenco-1.jpg",
-    "imageAlt": "Flamenco",
-    "imageCredit": "Unknown",
+    "imageAlt": "The dancer Belén Maya in a ruffled red dress, arms folded, looking over her shoulder",
+    "imageCredit": "Gilles Larrain",
     "imageLicense": "Attribution",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Belen_maya.jpg",
     "facts": [
@@ -372,7 +376,7 @@
         "value": "UNESCO, 2010"
       }
     ],
-    "story": "UNESCO listed it in 2010.\n\nFlamenco gives form to grief, pride and joy, and it lives in families and neighbourhoods as much as on stages.",
+    "story": "Flamenco gives form to grief, pride and joy, and it lives in families and neighbourhoods as much as on stages.",
     "sections": [
       {
         "heading": "What to listen for",
@@ -389,8 +393,8 @@
         "url": "https://en.wikipedia.org/wiki/Flamenco"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Flamenco",
+        "url": "https://ich.unesco.org/en/RL/flamenco-00363"
       }
     ],
     "audio": {
@@ -433,10 +437,10 @@
       },
       {
         "label": "Recognition",
-        "value": "UNESCO, 2010 (Mongolia)"
+        "value": "UNESCO, 2009 (China) and 2010 (Mongolia)"
       }
     ],
-    "story": "Mongolian khöömei is recognised by UNESCO.\n\nSingers describe imitating wind, water and animals of the steppe.",
+    "story": "Singers describe imitating wind, water and animals of the steppe.",
     "sections": [
       {
         "heading": "What to listen for",
@@ -455,10 +459,18 @@
       {
         "label": "Wikipedia: Throat singing",
         "url": "https://en.wikipedia.org/wiki/Throat_singing"
+      },
+      {
+        "label": "UNESCO · Mongolian traditional art of Khöömei",
+        "url": "https://ich.unesco.org/en/RL/mongolian-traditional-art-of-khoomei-00396"
+      },
+      {
+        "label": "UNESCO · Mongolian art of singing, Khoomei",
+        "url": "https://ich.unesco.org/en/RL/mongolian-art-of-singing-khoomei-00210"
       }
     ],
     "image": "images/khoomei-1.jpg",
-    "imageAlt": "Throat singing of Mongolia and Tuva",
+    "imageAlt": "Four musicians in Tuvan dress with fiddles, a lute and a large frame drum",
     "imageCredit": "Johanna Kovitz",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Alash-5x5-300dpi.jpg"
@@ -481,7 +493,7 @@
     "period": "medieval",
     "summary": "Ensembles of bronze gongs and metallophones with drums, flute and voice, from Java and Bali.",
     "image": "images/gamelan-1.jpg",
-    "imageAlt": "Gamelan",
+    "imageAlt": "A musician strikes a row of bronze gongs in a Javanese gamelan",
     "imageCredit": "Gunawan Kartapranata",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -500,7 +512,7 @@
         "value": "UNESCO, 2021"
       }
     ],
-    "story": "Inscribed by UNESCO in 2021.\n\nGamelan is communal: no instrument is the star, and the music is a single interlocking whole. Debussy heard it at the 1889 Paris Exposition and never forgot it.",
+    "story": "Gamelan is communal: no instrument is the star, and the music is a single interlocking whole. Debussy heard it at the 1889 Paris Exposition and never forgot it.",
     "sections": [
       {
         "heading": "What to listen for",
@@ -517,8 +529,8 @@
         "url": "https://en.wikipedia.org/wiki/Gamelan"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Gamelan",
+        "url": "https://ich.unesco.org/en/RL/gamelan-01607"
       }
     ],
     "audio": {
@@ -585,10 +597,6 @@
         "url": "https://danceinteractive.jacobspillow.org/themes-essays/what-is-dance/contemporary-bharatanatyam-at-jacobs-pillow/"
       },
       {
-        "label": "The varnam · Centre for Cultural Resources and Training",
-        "url": "https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_Dance_Bharatnatyam.pdf#page=5"
-      },
-      {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bharatanatyam"
       }
@@ -636,7 +644,7 @@
     "period": "early-modern",
     "summary": "A long double-reed wind instrument, played with the thavil drum at every auspicious moment.",
     "image": "images/nadaswaram-1.jpg",
-    "imageAlt": "Nadaswaram",
+    "imageAlt": "A nadaswaram, a long dark wooden pipe with a flared bell, on its purple cloth case",
     "imageCredit": "Thamizhpparithi Maari",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -661,6 +669,10 @@
       {
         "label": "Key figure",
         "value": "T. N. Rajarathinam Pillai (1898 to 1956), its most celebrated master"
+      },
+      {
+        "label": "Recognition",
+        "value": "GI tag for the Narasinganpettai instrument, 2022"
       }
     ],
     "story": "The nadaswaram is a double-reed wind instrument with a long wooden body and a flared bell, among the loudest acoustic instruments without brass. In Tamil Nadu it is considered auspicious: it opens temple processions and accompanies the tying of the wedding thali, always paired with the thavil drum.\n\nNarasinganpettai, a village near Kumbakonam, is known for making the instruments by hand from aged wood. The 20th-century master T. N. Rajarathinam Pillai showed how expressive it could be on the concert stage.",
@@ -668,6 +680,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nadaswaram"
+      },
+      {
+        "label": "Deccan Herald · GI tag for the Narasinganpettai nagaswaram",
+        "url": "https://www.deccanherald.com/india/tamil-nadus-narasinghapettai-nagaswarm-gets-gi-tag-1093312.html"
       }
     ],
     "audio": {
@@ -702,7 +718,7 @@
     "when": "Temple festivals, often through the night",
     "summary": "All-night Mahabharata episodes with song, drums and towering costumes.",
     "image": "images/therukoothu-1.jpg",
-    "imageAlt": "Therukoothu",
+    "imageAlt": "Close portrait of a Therukoothu actor with a face painted in green, red, yellow and white",
     "imageCredit": "TAPAS KUMAR HALDER",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -756,7 +772,7 @@
     "period": "early-modern",
     "summary": "Dance-drama of the epics, with painted faces, vast skirts and eyes trained for years.",
     "image": "images/kathakali-1.jpg",
-    "imageAlt": "Kathakali",
+    "imageAlt": "Kathakali actors on stage in wide skirts, painted faces and tall round headdresses",
     "imageCredit": "Bhoomi at Malayalam Wikipedia",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -807,7 +823,7 @@
     "when": "Mostly November to May, through the night",
     "summary": "Epic stories told with drums, song, dance and enormous headdresses.",
     "image": "images/yakshagana-1.jpg",
-    "imageAlt": "Yakshagana",
+    "imageAlt": "Two Yakshagana performers in gold ornaments and towering headdresses",
     "imageCredit": "Raguks, English Wikipedia",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -861,7 +877,7 @@
     "period": "early-modern",
     "summary": "Fast, powerful song and dance to the dholki drum, performed in nine-yard saris.",
     "image": "images/lavani-1.jpg",
-    "imageAlt": "Lavani",
+    "imageAlt": "Four dancers on stage in bright saris, holding cloths stretched above their heads",
     "imageCredit": "Ramesh Lalwani",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -911,7 +927,7 @@
     "period": "medieval",
     "summary": "Martial, acrobatic dance; the Purulia and Seraikela styles are masked.",
     "image": "images/chhau-1.jpg",
-    "imageAlt": "Chhau",
+    "imageAlt": "Masked Chhau dancers with fan-shaped headdresses on a dark stage",
     "imageCredit": "Suyash Dwivedi",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -939,6 +955,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chhau_dance"
+      },
+      {
+        "label": "UNESCO · Chhau dance",
+        "url": "https://ich.unesco.org/en/RL/chhau-dance-00337"
       }
     ]
   },
@@ -960,7 +980,7 @@
     "period": "medieval",
     "summary": "Swirling black skirts and serpentine movement to the been and dafli.",
     "image": "images/kalbelia-1.jpg",
-    "imageAlt": "Kalbelia",
+    "imageAlt": "Kalbelia dancers in black, mirror-trimmed skirts performing in a street",
     "imageCredit": "Siddharth 36",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -968,7 +988,7 @@
     "facts": [
       {
         "label": "Where",
-        "value": "Pushkar and across Rajasthan, Rajasthan"
+        "value": "Pushkar and across Rajasthan"
       },
       {
         "label": "Began",
@@ -988,6 +1008,10 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kalbelia"
+      },
+      {
+        "label": "UNESCO · Kalbelia folk songs and dances",
+        "url": "https://ich.unesco.org/en/RL/kalbelia-folk-songs-and-dances-of-rajasthan-00340"
       }
     ]
   },
@@ -1010,7 +1034,7 @@
     "period": "medieval",
     "summary": "Classical dance of the monasteries, long performed by monks.",
     "image": "images/sattriya-1.jpg",
-    "imageAlt": "Sattriya",
+    "imageAlt": "Drummers and a cymbal player in white dress and caps performing Sattriya music",
     "imageCredit": "Ramesh Lalwani",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -1278,7 +1302,7 @@
       }
     ],
     "image": "images/kora-1.jpg",
-    "imageAlt": "Kora",
+    "imageAlt": "Four koras with calabash bodies and long necks leaning against a wall",
     "imageCredit": "Mathaz",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1329,7 +1353,7 @@
       },
       {
         "label": "Recognition",
-        "value": "UNESCO, 2022 (Iran and Syria)"
+        "value": "UNESCO, 2022 (Iran and Syria) and 2026 (sixteen Arab countries, from Iraq to Mauritania)"
       }
     ],
     "story": "The oud has a deep, rounded back built from many thin ribs of wood, a short neck without frets and usually eleven strings in pairs. Without frets, the player can find the microtones of the Arabic maqam system, the melodic modes that give the music its colour.\n\nThe word al-ʿūd passed into European languages as 'lute', and the instrument travelled with musicians through Islamic Spain into Europe. Baghdad, Damascus, Cairo and Istanbul each developed their own schools of oud playing and making.",
@@ -1339,8 +1363,12 @@
         "url": "https://en.wikipedia.org/wiki/Oud"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Crafting and playing the Oud, 2022",
+        "url": "https://ich.unesco.org/en/RL/crafting-and-playing-the-oud-01867"
+      },
+      {
+        "label": "UNESCO · Oud instrument, 2026",
+        "url": "https://ich.unesco.org/en/RL/oud-instrument-practices-skills-and-performing-arts-02245"
       }
     ],
     "audio": {
@@ -1458,7 +1486,7 @@
       }
     ],
     "image": "images/carnatic-music-1.jpg",
-    "imageAlt": "Carnatic music",
+    "imageAlt": "A Carnatic singer in white at a microphone",
     "imageCredit": "Vinayaraj",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1521,7 +1549,7 @@
       }
     ],
     "image": "images/hindustani-music-1.jpg",
-    "imageAlt": "Hindustani classical music",
+    "imageAlt": "Two tanpuras, long-necked drone lutes with inlaid gourds, standing against a sofa",
     "imageCredit": "Martin spaink",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -1579,10 +1607,14 @@
       {
         "label": "Wikipedia: Gagaku",
         "url": "https://en.wikipedia.org/wiki/Gagaku"
+      },
+      {
+        "label": "UNESCO · Gagaku",
+        "url": "https://ich.unesco.org/en/RL/gagaku-00265"
       }
     ],
     "image": "images/gagaku-1.jpg",
-    "imageAlt": "Gagaku",
+    "imageAlt": "Gagaku musicians in court robes playing outdoors on a red-railed platform in front of a crowd",
     "imageCredit": "Miya.m",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -1642,12 +1674,12 @@
         "url": "https://en.wikipedia.org/wiki/Persian_traditional_music"
       },
       {
-        "label": "UNESCO Intangible Cultural Heritage lists",
-        "url": "https://ich.unesco.org/en/lists"
+        "label": "UNESCO · Radif of Iranian music",
+        "url": "https://ich.unesco.org/en/RL/radif-of-iranian-music-00279"
       }
     ],
     "image": "images/persian-radif-1.jpg",
-    "imageAlt": "Persian classical music",
+    "imageAlt": "A Qajar-era painting of a woman playing the santur",
     "imageCredit": "Ahmad",
     "imageLicense": "Public domain",
     "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -1703,10 +1735,14 @@
       {
         "label": "Wikipedia: Fado",
         "url": "https://en.wikipedia.org/wiki/Fado"
+      },
+      {
+        "label": "UNESCO · Fado, urban popular song of Portugal",
+        "url": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563"
       }
     ],
     "image": "images/fado-1.jpg",
-    "imageAlt": "Fado",
+    "imageAlt": "A blue and white tile panel of a fado singer and guitarist, titled O Fado",
     "imageCredit": "Pedro Simões from Lisboa, Portugal",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -1768,7 +1804,7 @@
       }
     ],
     "image": "images/qawwali-1.jpg",
-    "imageAlt": "Qawwali",
+    "imageAlt": "Qawwali singers seated with a harmonium among listeners in the courtyard of a shrine",
     "imageCredit": "Saswat swarup mishra",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1784,6 +1820,24 @@
     "related": [
       "djembe",
       "kora"
+    ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Metal-tined instruments appeared in the Zambezi valley around 1,300 years ago"
+      },
+      {
+        "label": "Origin",
+        "value": "Shona and neighbouring peoples of southern Africa"
+      },
+      {
+        "label": "Key figure",
+        "value": "Dumisani Maraire, who taught the instrument in the United States from 1968"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2020 (Malawi and Zimbabwe)"
+      }
     ],
     "story": "Makers fix a row or several ranks of shaped metal keys to a board. In parts of Malawi and Zimbabwe even a spoon handle can become a key. Some players fit the board into a resonator called a deze. The particular instrument pictured here is a Zimbabwean mbira dzavadzimu.",
     "sections": [
@@ -1801,6 +1855,7 @@
     ],
     "lat": -17.83,
     "lng": 31.05,
+    "period": "medieval",
     "summary": "A thumb releases a metal tongue. A hollow gourd makes the little note fill a room.",
     "image": "images/mbira-1.jpg",
     "imageAlt": "A wooden soundboard and staggered metal keys inside a round resonator",
@@ -1842,6 +1897,28 @@
       "georgian-polyphony",
       "nadaswaram"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient; Armenian tradition dates its music to the reign of Tigran the Great, 95 to 55 BCE"
+      },
+      {
+        "label": "Origin",
+        "value": "Armenia, with close relatives across the Caucasus and Middle East"
+      },
+      {
+        "label": "Made from",
+        "value": "Apricot wood, with a large double reed"
+      },
+      {
+        "label": "Key figure",
+        "value": "Djivan Gasparyan (1928 to 2021)"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO masterpiece, 2005; Representative List, 2008"
+      }
+    ],
     "story": "In a common Armenian pairing, one musician carries the melody while a second keeps a continuous note beneath it. The second player takes air through the nose while the cheeks supply the reed. It takes two kinds of phrasing to make that apparently effortless line.",
     "sections": [
       {
@@ -1857,6 +1934,7 @@
     ],
     "lat": 40.18,
     "lng": 44.51,
+    "period": "ancient",
     "summary": "An apricot-wood pipe with a broad double reed and a sound close to a low singing voice.",
     "image": "images/duduk-1.jpg",
     "imageAlt": "Two young musicians playing duduks under a tree",
@@ -1868,6 +1946,14 @@
       {
         "label": "UNESCO · Duduk and its music",
         "url": "https://ich.unesco.org/en/RL/duduk-and-its-music-00092"
+      },
+      {
+        "label": "Wikipedia: Duduk",
+        "url": "https://en.wikipedia.org/wiki/Duduk"
+      },
+      {
+        "label": "Wikipedia: Djivan Gasparyan",
+        "url": "https://en.wikipedia.org/wiki/Djivan_Gasparyan"
       }
     ],
     "audio": {
@@ -1893,6 +1979,28 @@
       "duduk"
     ],
     "period": "early-modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Early 18th century; the oldest surviving sets date from its second half"
+      },
+      {
+        "label": "Origin",
+        "value": "Ireland, with ideas traded between Irish, Scottish and English makers"
+      },
+      {
+        "label": "Name",
+        "value": "From the Irish for elbow; earlier players called them union pipes"
+      },
+      {
+        "label": "Key figure",
+        "value": "Séamus Ennis (1919 to 1982), piper and collector"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2017"
+      }
+    ],
     "story": "Air goes from the bellows into a bag under the opposite arm. The fingers play the tune on the chanter. A player with a full set can also brush keys on extra pipes called regulators with the wrist to add chords.",
     "sections": [
       {
@@ -1923,6 +2031,10 @@
       {
         "label": "Wikipedia · Uilleann pipes",
         "url": "https://en.wikipedia.org/wiki/Uilleann_pipes"
+      },
+      {
+        "label": "Wikipedia: Séamus Ennis",
+        "url": "https://en.wikipedia.org/wiki/Séamus_Ennis"
       }
     ],
     "audio": {
@@ -1951,6 +2063,28 @@
       "erhu"
     ],
     "period": "ancient",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Named in Chinese writings from nearly 3,000 years ago; tomb finds from about 2,500"
+      },
+      {
+        "label": "Origin",
+        "value": "China"
+      },
+      {
+        "label": "Marked by",
+        "value": "Thirteen inlaid dots, the hui, that show where harmonics lie"
+      },
+      {
+        "label": "In space",
+        "value": "Guan Pinghu’s Liu Shui, Flowing Streams, flew on the Voyager Golden Record in 1977"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO masterpiece, 2003; Representative List, 2008"
+      }
+    ],
     "story": "There are three different ways into a note. Pluck an open string and let it ring. Stop it against the board to move the pitch. Touch it lightly at a marked point and release it to bring out a high, clear harmonic.",
     "sections": [
       {
@@ -1981,6 +2115,10 @@
       {
         "label": "Wikipedia · Guqin",
         "url": "https://en.wikipedia.org/wiki/Guqin"
+      },
+      {
+        "label": "Wikipedia: Contents of the Voyager Golden Record",
+        "url": "https://en.wikipedia.org/wiki/Contents_of_the_Voyager_Golden_Record"
       }
     ],
     "audio": {
@@ -2010,6 +2148,24 @@
       "bansuri"
     ],
     "period": "early-modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "The flute played today developed from the 16th century; an older type came from China in the Nara period"
+      },
+      {
+        "label": "Origin",
+        "value": "Japan"
+      },
+      {
+        "label": "Kept by",
+        "value": "The komusō monks of the Fuke school, until it was abolished after 1868"
+      },
+      {
+        "label": "Name",
+        "value": "Its traditional length, one shaku and eight sun, about 54.5 cm"
+      }
+    ],
     "story": "A traditional shakuhachi retains the root end of the bamboo. During Japan’s Edo period, wandering komusō monks of the Fuke school used the flute as an aid to meditation. The basket hat in the photograph is closely associated with those players.",
     "sections": [
       {
@@ -2060,6 +2216,24 @@
       "mridangam"
     ],
     "period": "early-modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "18th century"
+      },
+      {
+        "label": "Origin",
+        "value": "North India"
+      },
+      {
+        "label": "Key figures",
+        "value": "Alla Rakha and his son Zakir Hussain (1951 to 2024)"
+      },
+      {
+        "label": "Taught in",
+        "value": "Gharanas, family schools with their own repertoire and touch"
+      }
+    ],
     "story": "The smaller wooden drum usually carries the higher pitch. On the wider bass drum a player can press and release the heel of the hand, bending a note even as it sounds. The dark circles on the skins are layers of tuning paste.",
     "sections": [
       {
@@ -2091,6 +2265,10 @@
       {
         "label": "Wikipedia · Tabla",
         "url": "https://en.wikipedia.org/wiki/Tabla"
+      },
+      {
+        "label": "Wikipedia: Zakir Hussain",
+        "url": "https://en.wikipedia.org/wiki/Zakir_Hussain_(musician)"
       }
     ],
     "audio": {
@@ -2102,6 +2280,10 @@
       "link": "https://commons.wikimedia.org/wiki/File:Tabla_drums_demo.webm",
       "listenFor": "Follow the bass drum. Can you hear a note bend while the smaller drum keeps speaking?",
       "transcoded": true
+    },
+    "folklore": {
+      "told": "The 13th-century poet Amir Khusrau is said to have made the first tabla by cutting a drum in half.",
+      "record": "The drums and their schools can be traced to the 18th century. The legend may have attached itself to a later musician with a similar name."
     }
   },
   {
@@ -2116,6 +2298,28 @@
       "frevo"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "1930s and 1940s"
+      },
+      {
+        "label": "Origin",
+        "value": "Trinidad"
+      },
+      {
+        "label": "Key figures",
+        "value": "Winston “Spree” Simon and Ellie Mannette, pioneer makers"
+      },
+      {
+        "label": "Celebrated",
+        "value": "World Steelpan Day, 11 August, declared by the UN in 2023"
+      },
+      {
+        "label": "Recognition",
+        "value": "National instrument of Trinidad and Tobago"
+      }
+    ],
     "story": "In twentieth-century Trinidad, Carnival musicians turned from bamboo percussion to tins and steel containers. Makers learned to shape and tune distinct areas in the surface. A steel orchestra now divides musical roles across instruments of very different sizes.",
     "sections": [
       {
@@ -2162,6 +2366,28 @@
       "flamenco"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "1880s"
+      },
+      {
+        "label": "Origin",
+        "value": "Buenos Aires and Montevideo"
+      },
+      {
+        "label": "Key figures",
+        "value": "Carlos Gardel, singer; Astor Piazzolla, composer and bandoneonist"
+      },
+      {
+        "label": "The instrument",
+        "value": "Named after the German dealer Heinrich Band (1821 to 1860)"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2009 (Argentina and Uruguay)"
+      }
+    ],
     "story": "In the working neighbourhoods of Buenos Aires and Montevideo, Afro-descendant communities, criollos and immigrants from Europe shaped tango together. The bandoneón became one of its signature voices. Two boxes of buttons move apart and together on pleated bellows.",
     "sections": [
       {
@@ -2193,6 +2419,10 @@
       {
         "label": "Wikipedia · Bandoneon",
         "url": "https://en.wikipedia.org/wiki/Bandoneon"
+      },
+      {
+        "label": "Wikipedia: Tango",
+        "url": "https://en.wikipedia.org/wiki/Tango"
       }
     ],
     "audio": {
@@ -2219,6 +2449,24 @@
       "choro"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Around 1895 to 1917"
+      },
+      {
+        "label": "Origin",
+        "value": "Black communities of New Orleans"
+      },
+      {
+        "label": "Key figures",
+        "value": "Buddy Bolden, cornetist, who led bands there from 1895 to 1906; Louis Armstrong"
+      },
+      {
+        "label": "First release",
+        "value": "Livery Stable Blues, by the Original Dixieland Jass Band, 1917"
+      }
+    ],
     "story": "Black musicians in New Orleans drew on brass band music, blues, ragtime and the rhythms of local parades and dances. In a familiar front line the cornet outlines the tune, the clarinet curls around it and the trombone answers below.",
     "sections": [
       {
@@ -2245,6 +2493,14 @@
       {
         "label": "National Park Service · A New Orleans jazz history",
         "url": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm"
+      },
+      {
+        "label": "Wikipedia: Buddy Bolden",
+        "url": "https://en.wikipedia.org/wiki/Buddy_Bolden"
+      },
+      {
+        "label": "Wikipedia: Jazz",
+        "url": "https://en.wikipedia.org/wiki/Jazz"
       }
     ],
     "audio": {
@@ -2269,6 +2525,24 @@
       "fado"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Late 19th century"
+      },
+      {
+        "label": "Origin",
+        "value": "African American communities of the Deep South"
+      },
+      {
+        "label": "Key figures",
+        "value": "Ma Rainey (1886 to 1939) and Bessie Smith"
+      },
+      {
+        "label": "First recorded",
+        "value": "By a Black singer: Mamie Smith’s Crazy Blues, 1920"
+      }
+    ],
     "story": "The blues grew in African American communities across the southern United States. In the 1920s women singers including Ma Rainey, pictured here, and Bessie Smith brought different approaches to phrasing into the recording studio.",
     "sections": [
       {
@@ -2302,6 +2576,14 @@
       {
         "label": "Smithsonian · Restoring Ma Rainey’s recordings",
         "url": "https://www.smithsonianmag.com/smart-news/audio-engineers-restored-hidden-notes-and-revealed-lost-instruments-in-this-new-treasure-trove-of-songs-by-the-pioneering-mother-of-the-blues-180989228/"
+      },
+      {
+        "label": "Wikipedia: Blues",
+        "url": "https://en.wikipedia.org/wiki/Blues"
+      },
+      {
+        "label": "Wikipedia: Ma Rainey",
+        "url": "https://en.wikipedia.org/wiki/Ma_Rainey"
       }
     ],
     "audio": {
@@ -2329,6 +2611,24 @@
       "gamelan",
       "steelpan"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Centuries old; once played to honour Dewi Sri, goddess of rice"
+      },
+      {
+        "label": "Origin",
+        "value": "Sundanese communities of West Java and Banten"
+      },
+      {
+        "label": "Key figure",
+        "value": "Daeng Soetigna, who made the diatonic angklung in 1938"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2010"
+      }
+    ],
     "story": "Craftspeople cut and tune bamboo tubes, then suspend them in frames tied with rattan. In West Java these instruments have accompanied planting and harvest. In 1938 Daeng Soetigna introduced a diatonic version alongside older pentatonic ones.",
     "sections": [
       {
@@ -2354,7 +2654,7 @@
     "sources": [
       {
         "label": "UNESCO · Indonesian angklung",
-        "url": "https://ich.unesco.org/en/RL/angklung-00393"
+        "url": "https://ich.unesco.org/en/RL/indonesian-angklung-00393"
       },
       {
         "label": "Wikipedia · Angklung",
@@ -2385,6 +2685,24 @@
       "pansori",
       "joik"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Older than its written records"
+      },
+      {
+        "label": "Origin",
+        "value": "Korea"
+      },
+      {
+        "label": "Versions",
+        "value": "About 3,600 variations of some 60 songs"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2012 (South Korea) and 2014 (North Korea)"
+      }
+    ],
     "story": "A short verse and a returning refrain give singers a surprisingly open form. A hill, a farewell or an everyday complaint can enter the song. Jeongseon, Jindo and Miryang all have distinctive local versions.",
     "sections": [
       {
@@ -2412,6 +2730,14 @@
       {
         "label": "UNESCO · Arirang in the Republic of Korea",
         "url": "https://ich.unesco.org/en/RL/arirang-lyrical-folk-song-in-the-republic-of-korea-00445"
+      },
+      {
+        "label": "UNESCO · Arirang in the DPRK",
+        "url": "https://ich.unesco.org/en/RL/arirang-folk-song-in-the-democratic-people-s-republic-of-korea-00914"
+      },
+      {
+        "label": "Wikipedia: Arirang",
+        "url": "https://en.wikipedia.org/wiki/Arirang"
       }
     ],
     "audio": {
@@ -2441,6 +2767,24 @@
       "therukoothu"
     ],
     "period": "early-modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Late 17th century"
+      },
+      {
+        "label": "Origin",
+        "value": "Southwestern Korea"
+      },
+      {
+        "label": "Repertoire",
+        "value": "Twelve story cycles by the 18th century; five are still performed"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO masterpiece, 2003; Representative List, 2008"
+      }
+    ],
     "story": "The singer moves from speech to song, using posture and gesture to switch characters. The drummer marks time on a barrel drum and can call encouragement. A complete account of a story may last hours.",
     "sections": [
       {
@@ -2489,6 +2833,24 @@
     "related": [
       "capoeira",
       "djembe"
+    ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "African musical bows reached Brazil with enslaved people"
+      },
+      {
+        "label": "Origin",
+        "value": "Closely related to the mbulumbumba of southwest Angola"
+      },
+      {
+        "label": "Joined capoeira",
+        "value": "In early 20th-century Bahia"
+      },
+      {
+        "label": "Made from",
+        "value": "A wooden bow, steel wire and a hollow gourd"
+      }
     ],
     "story": "A light stick strikes the wire. A stone or coin held against it changes the pitch, while the open mouth of the gourd moves towards and away from the player’s body. A little basket rattle often sounds with the stick.",
     "sections": [
@@ -2549,6 +2911,24 @@
       "new-orleans-jazz"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "1870s, with the flautist Joaquim Callado’s group"
+      },
+      {
+        "label": "Origin",
+        "value": "Rio de Janeiro"
+      },
+      {
+        "label": "Key figures",
+        "value": "Chiquinha Gonzaga; Pixinguinha (1897 to 1973)"
+      },
+      {
+        "label": "Recognition",
+        "value": "Cultural Heritage of Brazil, 2024"
+      }
+    ],
     "story": "A flute or mandolin might take the tune while a small cavaquinho supplies chords and guitars run answering lines beneath it. In a roda de choro, musicians learn a repertoire by playing in close company with one another.",
     "sections": [
       {
@@ -2579,6 +2959,14 @@
       {
         "label": "Wikipedia · Choro",
         "url": "https://en.wikipedia.org/wiki/Choro"
+      },
+      {
+        "label": "Wikipedia: Pixinguinha",
+        "url": "https://en.wikipedia.org/wiki/Pixinguinha"
+      },
+      {
+        "label": "Agência Gov · Choro recognised as Brazilian heritage (Portuguese)",
+        "url": "https://agenciagov.ebc.com.br/noticias/202402/choro-e-reconhecido-como-patrimonio-cultural-brasileiro"
       }
     ],
     "audio": {
@@ -2604,6 +2992,24 @@
       "shakuhachi",
       "hindustani-music"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Ancient; flutes are discussed in the Natya Shastra"
+      },
+      {
+        "label": "Origin",
+        "value": "The Indian subcontinent"
+      },
+      {
+        "label": "Key figures",
+        "value": "Pannalal Ghosh (1911 to 1960), who brought it to the concert stage; Hariprasad Chaurasia"
+      },
+      {
+        "label": "Made from",
+        "value": "One length of bamboo, with six or seven finger holes"
+      }
+    ],
     "story": "The length of a tube sets the register. A bass flute asks the player to reach further between holes. In Hindustani performance, shading a hole gradually lets one note lean into the next, much as a singer might.",
     "sections": [
       {
@@ -2619,6 +3025,7 @@
     ],
     "lat": 25.44,
     "lng": 81.85,
+    "period": "ancient",
     "summary": "A side-blown bamboo flute whose smooth changes of pitch come from fingers rolling across open holes.",
     "image": "images/bansuri-1.jpg",
     "imageAlt": "A seated flautist playing a long bamboo bansuri into a microphone",
@@ -2634,6 +3041,10 @@
       {
         "label": "Wikipedia · Bansuri",
         "url": "https://en.wikipedia.org/wiki/Bansuri"
+      },
+      {
+        "label": "Wikipedia: Pannalal Ghosh",
+        "url": "https://en.wikipedia.org/wiki/Pannalal_Ghosh"
       }
     ],
     "audio": {
@@ -2656,6 +3067,24 @@
     "related": [
       "talking-drum",
       "berimbau"
+    ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Uncertain; linked with the lands of the Mali Empire, founded about 1230"
+      },
+      {
+        "label": "Origin",
+        "value": "Mandinka blacksmiths, the Numu, by general agreement"
+      },
+      {
+        "label": "Carried abroad",
+        "value": "By Les Ballets Africains, founded by Fodéba Keïta in 1952"
+      },
+      {
+        "label": "Key figure",
+        "value": "Mamady Keïta (1950 to 2021)"
+      }
     ],
     "story": "In Mande musical traditions across West Africa, several drummers can play different repeating figures under a lead part. A change of hand shape and striking position gives each player a small vocabulary of contrasting sounds.",
     "sections": [
@@ -2688,6 +3117,10 @@
       {
         "label": "Wikipedia · Djembe",
         "url": "https://en.wikipedia.org/wiki/Djembe"
+      },
+      {
+        "label": "Wikipedia: Mamady Keïta",
+        "url": "https://en.wikipedia.org/wiki/Mamady_Keïta"
       }
     ],
     "audio": {
@@ -2714,6 +3147,24 @@
       "sarangi",
       "guqin"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Its ancestors appeared in China in the Tang dynasty"
+      },
+      {
+        "label": "Origin",
+        "value": "China"
+      },
+      {
+        "label": "Key figures",
+        "value": "Liu Tianhua (1895 to 1932), who made it a solo instrument; Abing, a blind street musician"
+      },
+      {
+        "label": "Made from",
+        "value": "A wooden sound box covered with python skin"
+      }
+    ],
     "story": "The left hand stops a string without pressing it down against a fingerboard. The right hand changes the direction of pressure to move the bow from one string to the other. The result can be very close to the rise and fall of a voice.",
     "sections": [
       {
@@ -2729,6 +3180,7 @@
     ],
     "lat": 31.23,
     "lng": 121.47,
+    "period": "medieval",
     "summary": "On this upright two-string fiddle, the bow hair passes between the strings.",
     "image": "images/erhu-1.jpg",
     "imageAlt": "Profile of an erhu player in Singapore with the long neck of the instrument silhouetted",
@@ -2744,6 +3196,10 @@
       {
         "label": "Wikipedia · Erhu",
         "url": "https://en.wikipedia.org/wiki/Erhu"
+      },
+      {
+        "label": "Wikipedia: Liu Tianhua",
+        "url": "https://en.wikipedia.org/wiki/Liu_Tianhua"
       }
     ],
     "audio": {
@@ -2770,6 +3226,28 @@
       "berimbau",
       "frevo"
     ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "First named in an official document in 1789"
+      },
+      {
+        "label": "Origin",
+        "value": "Enslaved Africans and their descendants in Brazil"
+      },
+      {
+        "label": "Outlawed",
+        "value": "In the penal code of 1890; accepted from the 1930s"
+      },
+      {
+        "label": "Key figures",
+        "value": "Mestre Bimba (1899 to 1974) and Mestre Pastinha"
+      },
+      {
+        "label": "Recognition",
+        "value": "UNESCO, 2014"
+      }
+    ],
     "story": "A master holds the musical thread of the gathering. Players around the rim clap, sing answers and play percussion. The berimbau gives the group a rhythmic cue. People enter and leave the centre while the circle itself continues.",
     "sections": [
       {
@@ -2785,6 +3263,7 @@
     ],
     "lat": -12.96,
     "lng": -38.51,
+    "period": "early-modern",
     "summary": "In an Afro-Brazilian roda, the people around the circle make the music that guides the pair in the middle.",
     "image": "images/capoeira-1.jpg",
     "imageAlt": "Two capoeira players surrounded by a ring of singing and clapping participants",
@@ -2804,6 +3283,10 @@
       {
         "label": "Wikipedia · Culture of Brazil",
         "url": "https://en.wikipedia.org/wiki/Culture_of_Brazil"
+      },
+      {
+        "label": "Wikipedia: Capoeira",
+        "url": "https://en.wikipedia.org/wiki/Capoeira"
       }
     ]
   },
@@ -2821,6 +3304,24 @@
       "pattachitra"
     ],
     "period": "modern",
+    "facts": [
+      {
+        "label": "Began",
+        "value": "Temple dance with old roots; revived for the stage in the 1940s and 1950s"
+      },
+      {
+        "label": "Origin",
+        "value": "Odisha"
+      },
+      {
+        "label": "Key figure",
+        "value": "Kelucharan Mohapatra (1926 to 2004)"
+      },
+      {
+        "label": "Drawn from",
+        "value": "The maharis, temple dancers, and the gotipuas, boys who danced as girls"
+      }
+    ],
     "story": "The stage form took shape in the twentieth century through the work of teachers and performers who drew on mahari and gotipua traditions as well as temple sculpture. Two shapes recur, the square stance of chauka and the three bends of tribhanga.",
     "sections": [
       {
@@ -2851,6 +3352,10 @@
       {
         "label": "Wikipedia · Odissi",
         "url": "https://en.wikipedia.org/wiki/Odissi"
+      },
+      {
+        "label": "Wikipedia: Kelucharan Mohapatra",
+        "url": "https://en.wikipedia.org/wiki/Kelucharan_Mohapatra"
       }
     ],
     "imageFocus": 17
@@ -2867,6 +3372,24 @@
     "related": [
       "tabla",
       "bharatanatyam"
+    ],
+    "facts": [
+      {
+        "label": "Began",
+        "value": "With the kathakars, travelling storytellers; reshaped at the Mughal courts"
+      },
+      {
+        "label": "Origin",
+        "value": "North India"
+      },
+      {
+        "label": "Schools",
+        "value": "Lucknow, Jaipur and Banaras, with a later one at Raigarh"
+      },
+      {
+        "label": "Key figure",
+        "value": "Birju Maharaj (1938 to 2022) of the Lucknow school"
+      }
     ],
     "story": "In North Indian Kathak, tatkar is the sounding of a rhythmic cycle through footwork. A tabla or pakhawaj player can answer the dancer. In passages of storytelling, a small change of gaze can carry the dancer from one role into another.",
     "sections": [
@@ -2898,6 +3421,10 @@
       {
         "label": "Wikipedia · Kathak",
         "url": "https://en.wikipedia.org/wiki/Kathak"
+      },
+      {
+        "label": "Wikipedia: Birju Maharaj",
+        "url": "https://en.wikipedia.org/wiki/Birju_Maharaj"
       }
     ],
     "imageFocus": 26
@@ -2914,6 +3441,24 @@
     "related": [
       "erhu",
       "hindustani-music"
+    ],
+    "facts": [
+      {
+        "label": "Origin",
+        "value": "North India"
+      },
+      {
+        "label": "Role",
+        "value": "Long the companion of singers"
+      },
+      {
+        "label": "Key figure",
+        "value": "Ram Narayan (1927 to 2024), who made it a solo concert instrument"
+      },
+      {
+        "label": "Made from",
+        "value": "A carved wooden body with a skin front and many sympathetic strings"
+      }
     ],
     "story": "In Hindustani music the sarangi can follow the small slides of a singer with remarkable precision. Beneath the playing strings, fine metal strings called tarabs respond by resonance. Their tuning helps give a note its long, shimmering edge.",
     "sections": [
@@ -2946,6 +3491,10 @@
       {
         "label": "Wikipedia · Sarangi",
         "url": "https://en.wikipedia.org/wiki/Sarangi"
+      },
+      {
+        "label": "Wikipedia: Ram Narayan",
+        "url": "https://en.wikipedia.org/wiki/Ram_Narayan"
       }
     ],
     "imageFocus": 22

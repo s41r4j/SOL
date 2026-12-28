@@ -6,6 +6,15 @@
 <title>SOL, Salt of Life</title>
 <meta name="description" content="SOL, Salt of Life: a curated atlas of the world's cultures, art forms, music, food, places, festivals, philosophies and experiences worth living.">
 <meta name="theme-color" content="#F3EDE0">
+<link rel="canonical" href="https://sol.s41r4j.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SOL, Salt of Life">
+<meta property="og:title" content="SOL, Salt of Life">
+<meta property="og:description" content="An atlas of the cultures, arts, places and small human acts that make life worth living.">
+<meta property="og:url" content="https://sol.s41r4j.in/">
+<meta property="og:image" content="https://sol.s41r4j.in/images/angkor-1.jpg">
+<meta property="og:image:alt" content="Angkor Wat, one of the places in the atlas">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23F3EDE0' stroke='%2326231F' stroke-width='2.4'/%3E%3Cpath d='M7 18a9 9 0 0 1 18 0z' fill='%239C7E3C'/%3E%3Cpath d='M5 18h22' stroke='%2326231F' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -460,7 +469,8 @@ main:focus{outline:none}
 .view{animation:viewin .5s ease both}
 @keyframes viewin{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media print{body::after,.site-head,.site-foot,.actions{display:none}}
+@media print{body::after,.site-head,.site-foot,.actions,.entry-nav,.listen,.lmap,.location-line,.related,.section-head{display:none}
+  .narrative,.facts,.lore,.plate{break-inside:auto}h2,h3{break-after:avoid}.sources a::after{content:" " attr(href);font-size:.8em;word-break:break-all}}
 
 
 /* ---------- photographs ---------- */
@@ -613,7 +623,7 @@ body:has(#viewer[open]){overflow:hidden}
   transition:filter .8s ease,transform 1.4s cubic-bezier(.2,.75,.15,1)}
 .cp.on img{filter:none;transform:scale(1)}
 .cp:not(.on):hover img{filter:saturate(.7) brightness(.85)}
-.cp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,15,0) 40%,rgba(20,18,15,.78) 100%);pointer-events:none}
+.cp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,15,0) 22%,rgba(20,18,15,.5) 55%,rgba(20,18,15,.88) 100%);pointer-events:none}
 .cp-tab{position:absolute;left:50%;bottom:1.4rem;z-index:2;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);
   font-family:var(--display);font-size:1.35rem;letter-spacing:.02em;color:var(--ivory);white-space:nowrap;transition:opacity .4s ease}
 .cp.on .cp-tab{opacity:0}
@@ -632,7 +642,7 @@ body:has(#viewer[open]){overflow:hidden}
   .cp{flex:none;height:4.4rem;transition:height .75s cubic-bezier(.2,.75,.15,1)}
   .cp.on{height:min(31rem,118vw)}
   .cp-tab{writing-mode:horizontal-tb;transform:none;left:1.1rem;bottom:auto;top:50%;translate:0 -50%;font-size:1.3rem}
-  .cp::after{background:linear-gradient(180deg,rgba(20,18,15,.15) 0%,rgba(20,18,15,.8) 100%)}
+  .cp::after{background:linear-gradient(180deg,rgba(20,18,15,.12) 0%,rgba(20,18,15,.55) 45%,rgba(20,18,15,.88) 100%)}
 }
 @media (prefers-reduced-motion:reduce){.cp,.cp img,.cp-body{transition:none}}
 
@@ -923,7 +933,7 @@ function index(d,entries){
     e._n=i+1;
     if(!e.palette&&e.culture&&BY[e.culture])e.palette=BY[e.culture].palette;
     e._txt=norm([e.title,e.local,e.also,e.summary,e.story,e.audio?.title,e.audio?.credit,e.audio?.listenFor,e.folklore?.told,e.folklore?.record,(e.places||[]).join(" "),(e.facts||[]).map(f=>f.value).join(" "),
-      (e.sections||[]).map(s=>s.text).join(" "),e.culture&&BY[e.culture]?BY[e.culture].title:"",(TYPES[e.type]||{}).label].join(" "));
+      (e.sections||[]).map(s=>s.heading+" "+s.text).join(" "),(e.tags||[]).join(" "),e.when,e.kind,e.culture&&BY[e.culture]?BY[e.culture].title:"",(TYPES[e.type]||{}).label].join(" "));
   });
 }
 const CULTURES=()=>ALL.filter(e=>e.type==="culture");
@@ -932,6 +942,16 @@ const typeLabel=e=>(TYPES[e.type]||{}).label||"";
 const typeColor=e=>(TYPES[e.type]||{}).color||"#26231F";
 const href=e=>e.type==="culture"?"#/culture/"+e.id:e.type==="experience"?"#/experience/"+e.id:"#/entry/"+e.id;
 const excerpt=e=>e.summary||"";
+/* the language of a local name, read from its script; where scripts are shared, from the entry */
+const SCRIPTS=[[/\p{Script=Tamil}/u,"ta"],[/\p{Script=Malayalam}/u,"ml"],[/\p{Script=Kannada}/u,"kn"],[/\p{Script=Telugu}/u,"te"],[/\p{Script=Oriya}/u,"or"],
+  [/[\u09F0\u09F1]/u,"as"],[/\p{Script=Bengali}/u,"bn"],[/\p{Script=Devanagari}/u,e=>["paithani","lavani","warli-painting"].includes(e.id)?"mr":"hi"],
+  [/\p{Script=Armenian}/u,"hy"],[/\p{Script=Hangul}/u,"ko"],[/\p{Script=Hiragana}|\p{Script=Katakana}/u,"ja"],[/\p{Script=Han}/u,e=>(e.places||[]).includes("China")?"zh":"ja"],
+  [/\p{Script=Arabic}/u,e=>e.culture==="persian"?"fa":e.id==="qawwali"?"ur":"ar"]];
+function localName(e,cls){
+  if(!e.local)return "";
+  const hit=SCRIPTS.find(([re])=>re.test(e.local)),lang=hit?(typeof hit[1]==="function"?hit[1](e):hit[1]):e.id==="brazil"?"pt":"";
+  return `<p class="${cls}"${lang?` lang="${lang}"`:""}>${esc(e.local)}</p>`;
+}
 
 /* ---------- photographs ---------- */
 function imgSrc(p){if(!p)return "";const s=String(p).replace(/^\.?\//,"").replace(/^\//,"");return PREVIEW_IMAGES[s]||s}
@@ -1008,7 +1028,7 @@ function listen(e){
     <p class="credit">${recordingCredit(A)}</p>
     <a class="audio-link" href="#/listen?track=${encodeURIComponent(e.id)}">Listening room ${icon("right")}</a></section>`;
 }
-function fmtDate(d){if(!d)return "";const t=new Date(d);if(isNaN(t))return String(d);return t.toLocaleDateString(undefined,/^\d{4}-\d{2}$/.test(d)?{month:"long",year:"numeric"}:{day:"numeric",month:"long",year:"numeric"})}
+function fmtDate(d){if(!d)return "";const t=new Date(/^\d{4}-\d{2}(-\d{2})?$/.test(d)?d+(d.length===7?"-01":"")+"T12:00":d);if(isNaN(t))return String(d);return t.toLocaleDateString(undefined,/^\d{4}-\d{2}$/.test(d)?{month:"long",year:"numeric"}:{day:"numeric",month:"long",year:"numeric"})}
 
 /* ---------- the sun in the O ---------- */
 let UID=0;
@@ -1276,7 +1296,7 @@ function culturesWheel(){
     <img src="${esc(thumbSrc(cv.image))}" ${FALLBACK} alt="" loading="${i<3?"eager":"lazy"}" draggable="false">
     <span class="cp-tab" aria-hidden="true">${esc(c.title)}</span>
     <div class="cp-body"><p class="cp-kind">${esc(cap(c.kind||""))}${placesShort(c)?`, ${esc(placesShort(c))}`:""}</p>
-      <h3>${esc(c.title)}</h3>${c.local?`<p class="cp-local">${esc(c.local)}</p>`:""}
+      <h3>${esc(c.title)}</h3>${localName(c,"cp-local")}
       <p class="cp-sum">${esc(c.summary||"")}</p>
       <a class="cp-go" href="${href(c)}">Explore ${esc(c.title)}</a></div>
   </article>`}).join("");
@@ -1476,7 +1496,7 @@ function viewCulture(id){
   const exps=EXPERIENCES().filter(x=>(x.related||[]).some(r=>linked.some(l=>l.id===r)));
   return `<article style="--c-bg:${pal[0]};--c-fg:${pal[1]};--c-ac:${accent}">
    <header class="chero photo"><div class="wrap inner">
-     <div><p class="kicker">Culture${c.kind?": "+esc(c.kind):""}</p><h1>${esc(c.title)}</h1>${c.local?`<p class="also" lang="">${esc(c.local)}</p>`:""}<p class="also">${esc(c.also||"")}</p><p class="lede">${esc(c.summary)}</p>
+     <div><p class="kicker">Culture${c.kind?": "+esc(c.kind):""}</p><h1>${esc(c.title)}</h1>${localName(c,"also")}<p class="also">${esc(c.also||"")}</p><p class="lede">${esc(c.summary)}</p>
        <div class="roots" aria-label="Rooted in">${(c.places||[]).map(p=>`<span>${esc(p)}</span>`).join("")}</div></div>
      <div>${plate(c,{capText:c.title,eager:true,hd:true})}</div>
    </div></header>
@@ -1517,7 +1537,7 @@ function viewEntry(id,isExp){
       <header class="entry-intro">
         <a class="eyebrow" href="#/explore?type=${e.type}">${esc(typeLabel(e))}</a>
         <h1>${esc(e.title)}</h1>
-        ${e.local?`<p class="entry-local">${esc(e.local)}</p>`:""}
+        ${localName(e,"entry-local")}
         <p class="lede">${esc(e.summary)}</p>
       </header>
       <div class="entry-story">${listen(e)}${story(e)}</div>
@@ -1994,7 +2014,7 @@ function infoHTML(x,{full=true}={}){
   return `<div class="winfo-in">
       <p class="label">${esc(typeLabel(x))}${cult&&cult.id!==x.id?", "+esc(cult.title):""}</p>
       <h2><a href="${href(x)}">${esc(x.title)}</a></h2>
-      ${x.local?`<p class="wlocal">${esc(x.local)}</p>`:""}
+      ${localName(x,"wlocal")}
       <p class="wsum">${esc(x.summary||"")}</p>
       ${place?`<p class="meta wplace">${esc(place)}</p>`:""}
       <p class="wlinks"><a class="btn solid" href="${href(x)}">Open the page</a>${hasAudio(x)&&!LISTEN.isBad(x.id)?` <button class="btn wl" type="button" data-listen="${esc(x.id)}"><span class="ico" aria-hidden="true"></span><span class="txt">Listen</span></button>`:""}${full&&gmaps(x)?` <a class="btn" href="${gmaps(x)}" target="_blank" rel="noopener">Google Maps</a>`:""}</p>
@@ -2095,7 +2115,8 @@ function viewMissing(){document.title="Not found, SOL";return `<div class="wrap 
 
 /* ---------- router: hash only, so it also works inside sandboxed previews ---------- */
 let MAPS=[],lastPath=null;
-function parse(){const h=location.hash.replace(/^#\/?/,"");const [path,qs]=h.split("?");return {parts:path.split("/").filter(Boolean).map(decodeURIComponent),params:Object.fromEntries(new URLSearchParams(qs||""))}}
+const PAGE_ABOUT=document.querySelector('meta[name="description"]'),SITE_ABOUT=PAGE_ABOUT.content;
+function parse(){const h=location.hash.replace(/^#\/?/,"");const [path,qs]=h.split("?");return {parts:path.split("/").filter(Boolean).map(s=>{try{return decodeURIComponent(s)}catch{return s}}),params:Object.fromEntries(new URLSearchParams(qs||""))}}
 const menu=document.querySelector(".menu-toggle");
 const setMenu=open=>menu.setAttribute("aria-expanded",String(open));
 menu.onclick=()=>setMenu(menu.getAttribute("aria-expanded")!=="true");
@@ -2128,7 +2149,8 @@ function render(){
   else if(a==="lifetime"){html=viewLifetime();bind=bindLifetime}
   else if(a==="about"){html=viewAbout()}
   else html=viewMissing();
-  const path=parts.join("/");
+  const path=parts.join("/"),about=["entry","experience","culture"].includes(a)?BY[b]?.summary:a==="collection"?DATA.collections.find(c=>c.id===b)?.intro:"";
+  PAGE_ABOUT.content=about||SITE_ABOUT;
   main.innerHTML=`<div class="view">${html}</div>`;
   if(bind)Promise.resolve(bind()).catch(err=>console.error(err));
   if(main.querySelector(".transport,.tracklist"))loadWaves();

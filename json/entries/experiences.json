@@ -23,8 +23,8 @@
     "cost": "High",
     "summary": "The aurora: curtains of green, sometimes red and violet light, created when charged particles from the sun meet the upper atmosphere.",
     "image": "images/northern-lights-1.jpg",
-    "imageAlt": "Witness the northern lights",
-    "imageCredit": "United States Air Force photo by Senior Airman Joshua Strang",
+    "imageAlt": "Green aurora sweeping over a snowy landscape and dark trees",
+    "imageCredit": "Senior Airman Joshua Strang, United States Air Force",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
     "facts": [
@@ -89,7 +89,7 @@
     "cost": "Free",
     "summary": "An hour or more under a sky dark enough to see the Milky Way with your own eyes.",
     "image": "images/dark-sky-1.jpg",
-    "imageAlt": "Stargaze under a naturally dark sky",
+    "imageAlt": "The Milky Way above the domes of an observatory, with a thin laser beam pointing to the sky",
     "imageCredit": "ESO/Y. Beletsky",
     "imageLicense": "CC BY 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
@@ -154,7 +154,7 @@
     "summary": "A real letter, on paper, to someone who matters to you, sent by post.",
     "image": "images/handwritten-letter-1.jpg",
     "imageAlt": "A 19th-century painting of a man reading a letter",
-    "imageCredit": "James Campbell (1828 - 1893) (British) Born in Liverpool, England. Died in Birkenhead, England. Details on Google Art Pr",
+    "imageCredit": "James Campbell (1828 to 1893)",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:James_Campbell_-_News_from_My_Lad_-_Google_Art_Project.jpg",
     "facts": [
@@ -212,8 +212,8 @@
     "cost": "Free",
     "summary": "Choose a native tree, plant it, and care for it through its first years.",
     "image": "images/plant-a-tree-1.jpg",
-    "imageAlt": "Plant and nurture a tree",
-    "imageCredit": "The original uploader was Dombackpack at English Wikipedia.",
+    "imageAlt": "A tree planter in a yellow hard hat standing in long grass with a bag of saplings",
+    "imageCredit": "Dombackpack, English Wikipedia",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Treeplanter.jpg",
     "facts": [
@@ -275,7 +275,7 @@
     "cost": "Free",
     "summary": "One full day without phone, screens or internet.",
     "image": "images/day-without-technology-1.jpg",
-    "imageAlt": "Spend a day without technology",
+    "imageAlt": "An empty beach in Bali on Nyepi, the day of silence",
     "imageCredit": "Matt Croxson",
     "imageLicense": "Public domain",
     "imageLink": "https://commons.wikimedia.org/wiki/File:Sanur_Beach.JPG",
@@ -524,7 +524,7 @@
     "cost": "Free",
     "summary": "Take part as a guest in a festival from a culture not your own.",
     "image": "images/another-festival-1.jpg",
-    "imageAlt": "Experience a different culture's festival",
+    "imageAlt": "A Diwali rangoli in red and gold powder, ringed by oil lamps and bowls of petals",
     "imageCredit": "Subharnab Majumdar",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -551,7 +551,7 @@
         "value": "Often."
       }
     ],
-    "story": "A festival shows what a people value, mourn and celebrate, faster than any book.\n\nFestivals are among the most widely shared expressions of human culture; many on this site are recognised by UNESCO.",
+    "story": "A festival shows what a people value, mourn and celebrate, faster than any book.\n\nFestivals are among the most widely shared expressions of human culture; many on this site are recognised by UNESCO. Diwali, the festival of lights in the photograph, joined its list in 2025.",
     "sections": [
       {
         "heading": "Where and how",
@@ -568,6 +568,10 @@
       {
         "label": "UNESCO Intangible Cultural Heritage lists",
         "url": "https://ich.unesco.org/en/lists"
+      },
+      {
+        "label": "UNESCO · Deepavali",
+        "url": "https://ich.unesco.org/en/RL/deepavali-02312"
       }
     ]
   },
@@ -656,7 +660,7 @@
     "cost": "Moderate",
     "summary": "For a few minutes the moon covers the sun completely; day turns to twilight and the corona appears.",
     "image": "images/total-eclipse-1.jpg",
-    "imageAlt": "Stand in the shadow of a total solar eclipse",
+    "imageAlt": "The black disc of the moon covering the sun, surrounded by the white corona",
     "imageCredit": "Luc Viatour",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
@@ -687,7 +691,7 @@
     "sections": [
       {
         "heading": "Where and how",
-        "text": "On 2 August 2027 totality crosses southern Spain, North Africa and Egypt, lasting over six minutes near Luxor. On 22 July 2028 it crosses Australia, including Sydney, and New Zealand."
+        "text": "On 2 August 2027 totality crosses southern Spain, North Africa and Egypt, lasting over six minutes near Luxor. On 22 July 2028 it crosses Australia, with more than three minutes of darkness in Sydney, and then New Zealand."
       }
     ],
     "related": [
@@ -703,6 +707,10 @@
       {
         "label": "NASA: Eclipses",
         "url": "https://science.nasa.gov/eclipses/"
+      },
+      {
+        "label": "Wikipedia: Solar eclipse of July 22, 2028",
+        "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_July_22,_2028"
       }
     ]
   },
@@ -908,8 +916,8 @@
     ],
     "sources": [
       {
-        "label": "Wikipedia: Mosquito Bay",
-        "url": "https://en.wikipedia.org/wiki/Mosquito_Bay"
+        "label": "Wikipedia: Puerto Mosquito",
+        "url": "https://en.wikipedia.org/wiki/Puerto_Mosquito"
       },
       {
         "label": "Wikipedia: Bioluminescence",
@@ -934,7 +942,7 @@
     "cost": "Free",
     "summary": "Be awake and outside, facing east, from first light until the sun clears the horizon.",
     "image": "images/sunrise-1.jpg",
-    "imageAlt": "Watch the sun rise",
+    "imageAlt": "A person walking along a beach with the low sun on the water",
     "imageCredit": "Nick Harris",
     "imageLicense": "CC BY 2.5",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.5",
@@ -1058,7 +1066,7 @@
     "cost": "Free",
     "summary": "Choose one painting, sculpture or object and look at it, without a phone, for an hour.",
     "image": "images/slow-looking-1.jpg",
-    "imageAlt": "Spend an hour with one work of art",
+    "imageAlt": "The Louvre courtyard and its glass pyramid lit at night",
     "imageCredit": "Benh LIEU SONG (Flickr)",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -1089,7 +1097,7 @@
     "sections": [
       {
         "heading": "Where and how",
-        "text": "Many museums are free or have free days; public sculptures, murals and buildings count too."
+        "text": "The next Slow Art Day is 3 April 2027. Many museums are free or have free days; public sculptures, murals and buildings count too."
       }
     ],
     "related": [
@@ -1099,8 +1107,8 @@
     ],
     "sources": [
       {
-        "label": "Wikipedia: Slow Art Day",
-        "url": "https://en.wikipedia.org/wiki/Slow_Art_Day"
+        "label": "Slow Art Day",
+        "url": "https://www.slowartday.com/"
       }
     ]
   },
@@ -1300,7 +1308,7 @@
       }
     ],
     "image": "images/taste-at-origin-1.jpg",
-    "imageAlt": "Taste a dish where it was born",
+    "imageAlt": "Cooks at work in an open street kitchen at night while people eat at small tables",
     "imageCredit": "PattayaPatrol",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
